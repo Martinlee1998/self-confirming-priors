@@ -1,0 +1,329 @@
+{
+  "P1": {
+    "table7": {
+      "2026081911": {
+        "N:full": 4,
+        "ES:full": 4
+      },
+      "2026081912": {
+        "N:none": 4,
+        "ES:none": 4
+      },
+      "2026081913": {
+        "N:full": 4,
+        "ES:none": 2,
+        "ES:full": 2
+      },
+      "2026081914": {
+        "N:full": 2,
+        "ES:none": 4,
+        "N:none": 2
+      }
+    },
+    "adaptive": {
+      "2026081911": {
+        "N": {
+          "full": 4
+        },
+        "E": {
+          "full": 4
+        },
+        "G": {
+          "full": 4
+        },
+        "F": {
+          "full": 4
+        },
+        "GF": {
+          "full": 4
+        }
+      },
+      "2026081912": {
+        "N": {
+          "none": 4
+        },
+        "E": {
+          "none": 4
+        },
+        "G": {
+          "none": 4
+        },
+        "F": {
+          "none": 4
+        },
+        "GF": {
+          "none": 4
+        }
+      },
+      "2026081913": {
+        "N": {
+          "full": 4
+        },
+        "E": {
+          "full": 2,
+          "none": 2
+        },
+        "G": {
+          "full": 4
+        },
+        "F": {
+          "full": 2,
+          "none": 2
+        },
+        "GF": {
+          "full": 4
+        }
+      },
+      "2026081914": {
+        "N": {
+          "none": 4
+        },
+        "E": {
+          "none": 4
+        },
+        "G": {
+          "none": 4
+        },
+        "F": {
+          "none": 4
+        },
+        "GF": {
+          "none": 4
+        }
+      }
+    },
+    "adaptive_contrasts": {
+      "E-N": {
+        "mean": -0.028124999999999997,
+        "ci95": [
+          -0.08437499999999999,
+          0.0
+        ],
+        "unit_values": {
+          "2026081911": 0.0,
+          "2026081912": 0.0,
+          "2026081913": -0.11249999999999999,
+          "2026081914": 0.0
+        },
+        "independent_fit_clusters": 4,
+        "ordered_resamples": 256,
+        "method": "exact enumeration percentile controller cluster bootstrap"
+      },
+      "G-E": {
+        "mean": 0.028124999999999997,
+        "ci95": [
+          0.0,
+          0.08437499999999999
+        ],
+        "unit_values": {
+          "2026081911": 0.0,
+          "2026081912": 0.0,
+          "2026081913": 0.11249999999999999,
+          "2026081914": 0.0
+        },
+        "independent_fit_clusters": 4,
+        "ordered_resamples": 256,
+        "method": "exact enumeration percentile controller cluster bootstrap"
+      },
+      "F-E": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "unit_values": {
+          "2026081911": 0.0,
+          "2026081912": 0.0,
+          "2026081913": 0.0,
+          "2026081914": 0.0
+        },
+        "independent_fit_clusters": 4,
+        "ordered_resamples": 256,
+        "method": "exact enumeration percentile controller cluster bootstrap"
+      },
+      "GF-G": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "unit_values": {
+          "2026081911": 0.0,
+          "2026081912": 0.0,
+          "2026081913": 0.0,
+          "2026081914": 0.0
+        },
+        "independent_fit_clusters": 4,
+        "ordered_resamples": 256,
+        "method": "exact enumeration percentile controller cluster bootstrap"
+      }
+    }
+  },
+  "P2": {
+    "table7": {
+      "2026081911": {
+        "N:none": 4,
+        "ES:full": 2,
+        "ES:partial": 2
+      },
+      "2026081912": {
+        "N:none": 4,
+        "ES:partial": 1,
+        "ES:none": 3
+      },
+      "2026081913": {
+        "N:none": 4,
+        "ES:none": 3,
+        "ES:partial": 1
+      },
+      "2026081914": {
+        "N:none": 4,
+        "ES:none": 4
+      }
+    },
+    "adaptive": {
+      "2026081911": {
+        "N": {
+          "none": 4
+        },
+        "E": {
+          "partial": 2,
+          "full": 2
+        },
+        "G": {
+          "full": 4
+        },
+        "F": {
+          "partial": 2,
+          "full": 2
+        },
+        "GF": {
+          "full": 4
+        }
+      },
+      "2026081912": {
+        "N": {
+          "none": 4
+        },
+        "E": {
+          "partial": 1,
+          "none": 3
+        },
+        "G": {
+          "none": 1,
+          "full": 3
+        },
+        "F": {
+          "partial": 1,
+          "none": 3
+        },
+        "GF": {
+          "none": 1,
+          "full": 3
+        }
+      },
+      "2026081913": {
+        "N": {
+          "none": 4
+        },
+        "E": {
+          "partial": 1,
+          "none": 3
+        },
+        "G": {
+          "full": 4
+        },
+        "F": {
+          "partial": 1,
+          "none": 3
+        },
+        "GF": {
+          "full": 4
+        }
+      },
+      "2026081914": {
+        "N": {
+          "none": 4
+        },
+        "E": {
+          "none": 4
+        },
+        "G": {
+          "full": 4
+        },
+        "F": {
+          "none": 4
+        },
+        "GF": {
+          "full": 4
+        }
+      }
+    },
+    "adaptive_contrasts": {
+      "E-N": {
+        "mean": 0.08437499999999999,
+        "ci95": [
+          0.012124999999999999,
+          0.19499999999999998
+        ],
+        "unit_values": {
+          "2026081911": 0.24549999999999997,
+          "2026081912": 0.0435,
+          "2026081913": 0.048499999999999995,
+          "2026081914": 0.0
+        },
+        "independent_fit_clusters": 4,
+        "ordered_resamples": 256,
+        "method": "exact enumeration percentile controller cluster bootstrap"
+      },
+      "G-E": {
+        "mean": 0.22675,
+        "ci95": [
+          0.13687499999999997,
+          0.3155
+        ],
+        "unit_values": {
+          "2026081911": 0.086,
+          "2026081912": 0.19,
+          "2026081913": 0.2895,
+          "2026081914": 0.34149999999999997
+        },
+        "independent_fit_clusters": 4,
+        "ordered_resamples": 256,
+        "method": "exact enumeration percentile controller cluster bootstrap"
+      },
+      "F-E": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "unit_values": {
+          "2026081911": 0.0,
+          "2026081912": 0.0,
+          "2026081913": 0.0,
+          "2026081914": 0.0
+        },
+        "independent_fit_clusters": 4,
+        "ordered_resamples": 256,
+        "method": "exact enumeration percentile controller cluster bootstrap"
+      },
+      "GF-G": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "unit_values": {
+          "2026081911": 0.0,
+          "2026081912": 0.0,
+          "2026081913": 0.0,
+          "2026081914": 0.0
+        },
+        "independent_fit_clusters": 4,
+        "ordered_resamples": 256,
+        "method": "exact enumeration percentile controller cluster bootstrap"
+      }
+    }
+  }
+}

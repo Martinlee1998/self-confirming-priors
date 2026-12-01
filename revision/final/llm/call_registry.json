@@ -1,0 +1,1622 @@
+{
+  "version": 1,
+  "api_call_count": 49,
+  "calls": [
+    {
+      "cohort": "H0_initial",
+      "id": "A_1",
+      "response_id": "b68c6334-fc47-483b-ad56-26036e6fc56d",
+      "date_hong_kong": "2026-05-25T10:37:51+08:00",
+      "returned_model": "deepseek-v4-pro",
+      "fingerprint": "fp_9954b31ca7_prod0820_fp8_kvcache_20260402",
+      "expected_output_prompt_hash": "sha256:6ef02bd6e69508e962d4e7b3cbc735199ffa08281edba4ae7bd3115069bacf38",
+      "rendered_prompt_hash": "sha256:2d1f8cdb13114578de7c25acbc25f86db7d25e3c911ad3f69b42a6e573963164",
+      "settings": {
+        "thinking": "enabled",
+        "reasoning_effort": "high",
+        "stream": false,
+        "max_tokens": 8192,
+        "response_format": "json_object",
+        "temperature": "not explicitly set",
+        "top_p": "not explicitly set",
+        "seed": "not explicitly set"
+      },
+      "finish_reason": "length",
+      "parse_status": "UNPARSED",
+      "eligible": false,
+      "eligibility_reason": "Seven initial length failures were retried at 32768 tokens; the effective nine (two original stop + seven length repairs) all failed frozen schema validation",
+      "use": "Provenance only; not used as a graph prior",
+      "replaces_initial_raw_response_sha256": null,
+      "call_key": "H0_initial/A_1",
+      "response_record": "llm/responses/H0_initial/A_1.json",
+      "prompt_record": "llm/prompts/alpagd_llm_prior_capture_prompt_v1_variant_a.md"
+    },
+    {
+      "cohort": "H0_initial",
+      "id": "A_2",
+      "response_id": "a1f6c587-22f9-4dc1-856b-cd6b66a1b1c2",
+      "date_hong_kong": "2026-05-25T10:40:42+08:00",
+      "returned_model": "deepseek-v4-pro",
+      "fingerprint": "fp_9954b31ca7_prod0820_fp8_kvcache_20260402",
+      "expected_output_prompt_hash": "sha256:6ef02bd6e69508e962d4e7b3cbc735199ffa08281edba4ae7bd3115069bacf38",
+      "rendered_prompt_hash": "sha256:2d1f8cdb13114578de7c25acbc25f86db7d25e3c911ad3f69b42a6e573963164",
+      "settings": {
+        "thinking": "enabled",
+        "reasoning_effort": "high",
+        "stream": false,
+        "max_tokens": 8192,
+        "response_format": "json_object",
+        "temperature": "not explicitly set",
+        "top_p": "not explicitly set",
+        "seed": "not explicitly set"
+      },
+      "finish_reason": "length",
+      "parse_status": "UNPARSED",
+      "eligible": false,
+      "eligibility_reason": "Seven initial length failures were retried at 32768 tokens; the effective nine (two original stop + seven length repairs) all failed frozen schema validation",
+      "use": "Provenance only; not used as a graph prior",
+      "replaces_initial_raw_response_sha256": null,
+      "call_key": "H0_initial/A_2",
+      "response_record": "llm/responses/H0_initial/A_2.json",
+      "prompt_record": "llm/prompts/alpagd_llm_prior_capture_prompt_v1_variant_a.md"
+    },
+    {
+      "cohort": "H0_initial",
+      "id": "A_3",
+      "response_id": "818e0b96-d6c5-4a2f-8c02-0022ca21f5b2",
+      "date_hong_kong": "2026-05-25T10:43:27+08:00",
+      "returned_model": "deepseek-v4-pro",
+      "fingerprint": "fp_9954b31ca7_prod0820_fp8_kvcache_20260402",
+      "expected_output_prompt_hash": "sha256:6ef02bd6e69508e962d4e7b3cbc735199ffa08281edba4ae7bd3115069bacf38",
+      "rendered_prompt_hash": "sha256:2d1f8cdb13114578de7c25acbc25f86db7d25e3c911ad3f69b42a6e573963164",
+      "settings": {
+        "thinking": "enabled",
+        "reasoning_effort": "high",
+        "stream": false,
+        "max_tokens": 8192,
+        "response_format": "json_object",
+        "temperature": "not explicitly set",
+        "top_p": "not explicitly set",
+        "seed": "not explicitly set"
+      },
+      "finish_reason": "length",
+      "parse_status": "UNPARSED",
+      "eligible": false,
+      "eligibility_reason": "Seven initial length failures were retried at 32768 tokens; the effective nine (two original stop + seven length repairs) all failed frozen schema validation",
+      "use": "Provenance only; not used as a graph prior",
+      "replaces_initial_raw_response_sha256": null,
+      "call_key": "H0_initial/A_3",
+      "response_record": "llm/responses/H0_initial/A_3.json",
+      "prompt_record": "llm/prompts/alpagd_llm_prior_capture_prompt_v1_variant_a.md"
+    },
+    {
+      "cohort": "H0_initial",
+      "id": "B_1",
+      "response_id": "672d19a1-3422-492e-9c5a-e4df1dae3b29",
+      "date_hong_kong": "2026-05-25T10:46:08+08:00",
+      "returned_model": "deepseek-v4-pro",
+      "fingerprint": "fp_9954b31ca7_prod0820_fp8_kvcache_20260402",
+      "expected_output_prompt_hash": "sha256:9e5a73f385a71014e4c4c2ccc508c7b05ff5d00b5f9c9cf41bd93a5d7ee30404",
+      "rendered_prompt_hash": "sha256:1439d6e9020608595e5657b919582459010783b94139b13bbde9387f7b167881",
+      "settings": {
+        "thinking": "enabled",
+        "reasoning_effort": "high",
+        "stream": false,
+        "max_tokens": 8192,
+        "response_format": "json_object",
+        "temperature": "not explicitly set",
+        "top_p": "not explicitly set",
+        "seed": "not explicitly set"
+      },
+      "finish_reason": "length",
+      "parse_status": "UNPARSED",
+      "eligible": false,
+      "eligibility_reason": "Seven initial length failures were retried at 32768 tokens; the effective nine (two original stop + seven length repairs) all failed frozen schema validation",
+      "use": "Provenance only; not used as a graph prior",
+      "replaces_initial_raw_response_sha256": null,
+      "call_key": "H0_initial/B_1",
+      "response_record": "llm/responses/H0_initial/B_1.json",
+      "prompt_record": "llm/prompts/alpagd_llm_prior_capture_prompt_v1_variant_b.md"
+    },
+    {
+      "cohort": "H0_initial",
+      "id": "B_2",
+      "response_id": "be78c735-fecc-4e66-8567-f08adfb326fe",
+      "date_hong_kong": "2026-05-25T10:48:28+08:00",
+      "returned_model": "deepseek-v4-pro",
+      "fingerprint": "fp_9954b31ca7_prod0820_fp8_kvcache_20260402",
+      "expected_output_prompt_hash": "sha256:9e5a73f385a71014e4c4c2ccc508c7b05ff5d00b5f9c9cf41bd93a5d7ee30404",
+      "rendered_prompt_hash": "sha256:1439d6e9020608595e5657b919582459010783b94139b13bbde9387f7b167881",
+      "settings": {
+        "thinking": "enabled",
+        "reasoning_effort": "high",
+        "stream": false,
+        "max_tokens": 8192,
+        "response_format": "json_object",
+        "temperature": "not explicitly set",
+        "top_p": "not explicitly set",
+        "seed": "not explicitly set"
+      },
+      "finish_reason": "stop",
+      "parse_status": "JSON_PARSED",
+      "eligible": false,
+      "eligibility_reason": "Seven initial length failures were retried at 32768 tokens; the effective nine (two original stop + seven length repairs) all failed frozen schema validation",
+      "use": "Provenance only; not used as a graph prior",
+      "replaces_initial_raw_response_sha256": null,
+      "call_key": "H0_initial/B_2",
+      "response_record": "llm/responses/H0_initial/B_2.json",
+      "prompt_record": "llm/prompts/alpagd_llm_prior_capture_prompt_v1_variant_b.md"
+    },
+    {
+      "cohort": "H0_initial",
+      "id": "B_3",
+      "response_id": "657c0802-4a62-417a-bed2-e581ea07ed3b",
+      "date_hong_kong": "2026-05-25T10:50:41+08:00",
+      "returned_model": "deepseek-v4-pro",
+      "fingerprint": "fp_9954b31ca7_prod0820_fp8_kvcache_20260402",
+      "expected_output_prompt_hash": "sha256:9e5a73f385a71014e4c4c2ccc508c7b05ff5d00b5f9c9cf41bd93a5d7ee30404",
+      "rendered_prompt_hash": "sha256:1439d6e9020608595e5657b919582459010783b94139b13bbde9387f7b167881",
+      "settings": {
+        "thinking": "enabled",
+        "reasoning_effort": "high",
+        "stream": false,
+        "max_tokens": 8192,
+        "response_format": "json_object",
+        "temperature": "not explicitly set",
+        "top_p": "not explicitly set",
+        "seed": "not explicitly set"
+      },
+      "finish_reason": "length",
+      "parse_status": "UNPARSED",
+      "eligible": false,
+      "eligibility_reason": "Seven initial length failures were retried at 32768 tokens; the effective nine (two original stop + seven length repairs) all failed frozen schema validation",
+      "use": "Provenance only; not used as a graph prior",
+      "replaces_initial_raw_response_sha256": null,
+      "call_key": "H0_initial/B_3",
+      "response_record": "llm/responses/H0_initial/B_3.json",
+      "prompt_record": "llm/prompts/alpagd_llm_prior_capture_prompt_v1_variant_b.md"
+    },
+    {
+      "cohort": "H0_initial",
+      "id": "C_1",
+      "response_id": "17feaab9-a20e-4eca-9691-3583912f1d13",
+      "date_hong_kong": "2026-05-25T10:53:16+08:00",
+      "returned_model": "deepseek-v4-pro",
+      "fingerprint": "fp_9954b31ca7_prod0820_fp8_kvcache_20260402",
+      "expected_output_prompt_hash": "sha256:367eb537d2d7db11fca3782999b7e85c578dcfcc473bea58adaadb9d7b6001b0",
+      "rendered_prompt_hash": "sha256:de23e820e01aef9ce80eaebebb3159e82556e279c2c9ad042b761c032476ddfb",
+      "settings": {
+        "thinking": "enabled",
+        "reasoning_effort": "high",
+        "stream": false,
+        "max_tokens": 8192,
+        "response_format": "json_object",
+        "temperature": "not explicitly set",
+        "top_p": "not explicitly set",
+        "seed": "not explicitly set"
+      },
+      "finish_reason": "length",
+      "parse_status": "UNPARSED",
+      "eligible": false,
+      "eligibility_reason": "Seven initial length failures were retried at 32768 tokens; the effective nine (two original stop + seven length repairs) all failed frozen schema validation",
+      "use": "Provenance only; not used as a graph prior",
+      "replaces_initial_raw_response_sha256": null,
+      "call_key": "H0_initial/C_1",
+      "response_record": "llm/responses/H0_initial/C_1.json",
+      "prompt_record": "llm/prompts/alpagd_llm_prior_capture_prompt_v1_variant_c.md"
+    },
+    {
+      "cohort": "H0_initial",
+      "id": "C_2",
+      "response_id": "e5675f2a-e41b-420f-b541-9248ac6bdaf4",
+      "date_hong_kong": "2026-05-25T10:55:42+08:00",
+      "returned_model": "deepseek-v4-pro",
+      "fingerprint": "fp_9954b31ca7_prod0820_fp8_kvcache_20260402",
+      "expected_output_prompt_hash": "sha256:367eb537d2d7db11fca3782999b7e85c578dcfcc473bea58adaadb9d7b6001b0",
+      "rendered_prompt_hash": "sha256:de23e820e01aef9ce80eaebebb3159e82556e279c2c9ad042b761c032476ddfb",
+      "settings": {
+        "thinking": "enabled",
+        "reasoning_effort": "high",
+        "stream": false,
+        "max_tokens": 8192,
+        "response_format": "json_object",
+        "temperature": "not explicitly set",
+        "top_p": "not explicitly set",
+        "seed": "not explicitly set"
+      },
+      "finish_reason": "length",
+      "parse_status": "UNPARSED",
+      "eligible": false,
+      "eligibility_reason": "Seven initial length failures were retried at 32768 tokens; the effective nine (two original stop + seven length repairs) all failed frozen schema validation",
+      "use": "Provenance only; not used as a graph prior",
+      "replaces_initial_raw_response_sha256": null,
+      "call_key": "H0_initial/C_2",
+      "response_record": "llm/responses/H0_initial/C_2.json",
+      "prompt_record": "llm/prompts/alpagd_llm_prior_capture_prompt_v1_variant_c.md"
+    },
+    {
+      "cohort": "H0_initial",
+      "id": "C_3",
+      "response_id": "ccc3067f-abf1-4c97-b835-216d7e085e2c",
+      "date_hong_kong": "2026-05-25T10:58:12+08:00",
+      "returned_model": "deepseek-v4-pro",
+      "fingerprint": "fp_9954b31ca7_prod0820_fp8_kvcache_20260402",
+      "expected_output_prompt_hash": "sha256:367eb537d2d7db11fca3782999b7e85c578dcfcc473bea58adaadb9d7b6001b0",
+      "rendered_prompt_hash": "sha256:de23e820e01aef9ce80eaebebb3159e82556e279c2c9ad042b761c032476ddfb",
+      "settings": {
+        "thinking": "enabled",
+        "reasoning_effort": "high",
+        "stream": false,
+        "max_tokens": 8192,
+        "response_format": "json_object",
+        "temperature": "not explicitly set",
+        "top_p": "not explicitly set",
+        "seed": "not explicitly set"
+      },
+      "finish_reason": "stop",
+      "parse_status": "JSON_PARSED",
+      "eligible": false,
+      "eligibility_reason": "Seven initial length failures were retried at 32768 tokens; the effective nine (two original stop + seven length repairs) all failed frozen schema validation",
+      "use": "Provenance only; not used as a graph prior",
+      "replaces_initial_raw_response_sha256": null,
+      "call_key": "H0_initial/C_3",
+      "response_record": "llm/responses/H0_initial/C_3.json",
+      "prompt_record": "llm/prompts/alpagd_llm_prior_capture_prompt_v1_variant_c.md"
+    },
+    {
+      "cohort": "H1_length_repair",
+      "id": "A_1",
+      "response_id": "f4b0de7a-0816-4dab-9bc2-956981b352c8",
+      "date_hong_kong": "2026-05-25T11:04:14+08:00",
+      "returned_model": "deepseek-v4-pro",
+      "fingerprint": "fp_9954b31ca7_prod0820_fp8_kvcache_20260402",
+      "expected_output_prompt_hash": "sha256:6ef02bd6e69508e962d4e7b3cbc735199ffa08281edba4ae7bd3115069bacf38",
+      "rendered_prompt_hash": "sha256:2d1f8cdb13114578de7c25acbc25f86db7d25e3c911ad3f69b42a6e573963164",
+      "settings": {
+        "thinking": "enabled",
+        "reasoning_effort": "high",
+        "stream": false,
+        "max_tokens": 32768,
+        "response_format": "json_object",
+        "temperature": "not explicitly set",
+        "top_p": "not explicitly set",
+        "seed": "not explicitly set"
+      },
+      "finish_reason": "stop",
+      "parse_status": "JSON_PARSED",
+      "eligible": false,
+      "eligibility_reason": "Seven initial length failures were retried at 32768 tokens; the effective nine (two original stop + seven length repairs) all failed frozen schema validation",
+      "use": "Provenance only; not used as a graph prior",
+      "replaces_initial_raw_response_sha256": "sha256:ee4808122a9bd0192d766a3cfff4ce0dec1f05772b8992f73823b3612372f00f",
+      "call_key": "H1_length_repair/A_1",
+      "response_record": "llm/responses/H1_length_repair/A_1.json",
+      "prompt_record": "llm/prompts/alpagd_llm_prior_capture_prompt_v1_variant_a.md"
+    },
+    {
+      "cohort": "H1_length_repair",
+      "id": "A_2",
+      "response_id": "6f9435fd-e207-424f-b2b5-b29b7bd82978",
+      "date_hong_kong": "2026-05-25T11:07:40+08:00",
+      "returned_model": "deepseek-v4-pro",
+      "fingerprint": "fp_9954b31ca7_prod0820_fp8_kvcache_20260402",
+      "expected_output_prompt_hash": "sha256:6ef02bd6e69508e962d4e7b3cbc735199ffa08281edba4ae7bd3115069bacf38",
+      "rendered_prompt_hash": "sha256:2d1f8cdb13114578de7c25acbc25f86db7d25e3c911ad3f69b42a6e573963164",
+      "settings": {
+        "thinking": "enabled",
+        "reasoning_effort": "high",
+        "stream": false,
+        "max_tokens": 32768,
+        "response_format": "json_object",
+        "temperature": "not explicitly set",
+        "top_p": "not explicitly set",
+        "seed": "not explicitly set"
+      },
+      "finish_reason": "stop",
+      "parse_status": "JSON_PARSED",
+      "eligible": false,
+      "eligibility_reason": "Seven initial length failures were retried at 32768 tokens; the effective nine (two original stop + seven length repairs) all failed frozen schema validation",
+      "use": "Provenance only; not used as a graph prior",
+      "replaces_initial_raw_response_sha256": "sha256:ec993c90c7ae69964ffb44f4c10a1712ba4b177ece9e5c12681d463786549c1d",
+      "call_key": "H1_length_repair/A_2",
+      "response_record": "llm/responses/H1_length_repair/A_2.json",
+      "prompt_record": "llm/prompts/alpagd_llm_prior_capture_prompt_v1_variant_a.md"
+    },
+    {
+      "cohort": "H1_length_repair",
+      "id": "A_3",
+      "response_id": "3c8c9dab-c2b1-46d4-8df7-db075826202c",
+      "date_hong_kong": "2026-05-25T11:11:49+08:00",
+      "returned_model": "deepseek-v4-pro",
+      "fingerprint": "fp_9954b31ca7_prod0820_fp8_kvcache_20260402",
+      "expected_output_prompt_hash": "sha256:6ef02bd6e69508e962d4e7b3cbc735199ffa08281edba4ae7bd3115069bacf38",
+      "rendered_prompt_hash": "sha256:2d1f8cdb13114578de7c25acbc25f86db7d25e3c911ad3f69b42a6e573963164",
+      "settings": {
+        "thinking": "enabled",
+        "reasoning_effort": "high",
+        "stream": false,
+        "max_tokens": 32768,
+        "response_format": "json_object",
+        "temperature": "not explicitly set",
+        "top_p": "not explicitly set",
+        "seed": "not explicitly set"
+      },
+      "finish_reason": "stop",
+      "parse_status": "JSON_PARSED",
+      "eligible": false,
+      "eligibility_reason": "Seven initial length failures were retried at 32768 tokens; the effective nine (two original stop + seven length repairs) all failed frozen schema validation",
+      "use": "Provenance only; not used as a graph prior",
+      "replaces_initial_raw_response_sha256": "sha256:f51be02bfed8a1ec1494fd5beb31c17cac5512d20a34fd0b51c03e1fc153d075",
+      "call_key": "H1_length_repair/A_3",
+      "response_record": "llm/responses/H1_length_repair/A_3.json",
+      "prompt_record": "llm/prompts/alpagd_llm_prior_capture_prompt_v1_variant_a.md"
+    },
+    {
+      "cohort": "H1_length_repair",
+      "id": "B_1",
+      "response_id": "b4e94486-0e5a-454e-9450-9fea46b5dccc",
+      "date_hong_kong": "2026-05-25T11:15:19+08:00",
+      "returned_model": "deepseek-v4-pro",
+      "fingerprint": "fp_9954b31ca7_prod0820_fp8_kvcache_20260402",
+      "expected_output_prompt_hash": "sha256:9e5a73f385a71014e4c4c2ccc508c7b05ff5d00b5f9c9cf41bd93a5d7ee30404",
+      "rendered_prompt_hash": "sha256:1439d6e9020608595e5657b919582459010783b94139b13bbde9387f7b167881",
+      "settings": {
+        "thinking": "enabled",
+        "reasoning_effort": "high",
+        "stream": false,
+        "max_tokens": 32768,
+        "response_format": "json_object",
+        "temperature": "not explicitly set",
+        "top_p": "not explicitly set",
+        "seed": "not explicitly set"
+      },
+      "finish_reason": "stop",
+      "parse_status": "JSON_PARSED",
+      "eligible": false,
+      "eligibility_reason": "Seven initial length failures were retried at 32768 tokens; the effective nine (two original stop + seven length repairs) all failed frozen schema validation",
+      "use": "Provenance only; not used as a graph prior",
+      "replaces_initial_raw_response_sha256": "sha256:6df86d4e49d6c3c9a16a2edabf94bc586bf56f5d0f569fa097a33303fed687df",
+      "call_key": "H1_length_repair/B_1",
+      "response_record": "llm/responses/H1_length_repair/B_1.json",
+      "prompt_record": "llm/prompts/alpagd_llm_prior_capture_prompt_v1_variant_b.md"
+    },
+    {
+      "cohort": "H1_length_repair",
+      "id": "B_3",
+      "response_id": "d39a4f34-70b3-430b-91eb-8bb6d4cea885",
+      "date_hong_kong": "2026-05-25T11:18:45+08:00",
+      "returned_model": "deepseek-v4-pro",
+      "fingerprint": "fp_9954b31ca7_prod0820_fp8_kvcache_20260402",
+      "expected_output_prompt_hash": "sha256:9e5a73f385a71014e4c4c2ccc508c7b05ff5d00b5f9c9cf41bd93a5d7ee30404",
+      "rendered_prompt_hash": "sha256:1439d6e9020608595e5657b919582459010783b94139b13bbde9387f7b167881",
+      "settings": {
+        "thinking": "enabled",
+        "reasoning_effort": "high",
+        "stream": false,
+        "max_tokens": 32768,
+        "response_format": "json_object",
+        "temperature": "not explicitly set",
+        "top_p": "not explicitly set",
+        "seed": "not explicitly set"
+      },
+      "finish_reason": "stop",
+      "parse_status": "JSON_PARSED",
+      "eligible": false,
+      "eligibility_reason": "Seven initial length failures were retried at 32768 tokens; the effective nine (two original stop + seven length repairs) all failed frozen schema validation",
+      "use": "Provenance only; not used as a graph prior",
+      "replaces_initial_raw_response_sha256": "sha256:cf79e73e5ccc42e95a8e525f6eb022d856997d91f23c9ce3b8f5df2f34f4f11f",
+      "call_key": "H1_length_repair/B_3",
+      "response_record": "llm/responses/H1_length_repair/B_3.json",
+      "prompt_record": "llm/prompts/alpagd_llm_prior_capture_prompt_v1_variant_b.md"
+    },
+    {
+      "cohort": "H1_length_repair",
+      "id": "C_1",
+      "response_id": "88a96ffc-b12d-402e-92b6-35a9662adfc2",
+      "date_hong_kong": "2026-05-25T11:22:08+08:00",
+      "returned_model": "deepseek-v4-pro",
+      "fingerprint": "fp_9954b31ca7_prod0820_fp8_kvcache_20260402",
+      "expected_output_prompt_hash": "sha256:367eb537d2d7db11fca3782999b7e85c578dcfcc473bea58adaadb9d7b6001b0",
+      "rendered_prompt_hash": "sha256:de23e820e01aef9ce80eaebebb3159e82556e279c2c9ad042b761c032476ddfb",
+      "settings": {
+        "thinking": "enabled",
+        "reasoning_effort": "high",
+        "stream": false,
+        "max_tokens": 32768,
+        "response_format": "json_object",
+        "temperature": "not explicitly set",
+        "top_p": "not explicitly set",
+        "seed": "not explicitly set"
+      },
+      "finish_reason": "stop",
+      "parse_status": "JSON_PARSED",
+      "eligible": false,
+      "eligibility_reason": "Seven initial length failures were retried at 32768 tokens; the effective nine (two original stop + seven length repairs) all failed frozen schema validation",
+      "use": "Provenance only; not used as a graph prior",
+      "replaces_initial_raw_response_sha256": "sha256:df10d597b6684d2bbdabf81e8d539a5edabd9eb646d08c40d57383b68986e8e2",
+      "call_key": "H1_length_repair/C_1",
+      "response_record": "llm/responses/H1_length_repair/C_1.json",
+      "prompt_record": "llm/prompts/alpagd_llm_prior_capture_prompt_v1_variant_c.md"
+    },
+    {
+      "cohort": "H1_length_repair",
+      "id": "C_2",
+      "response_id": "19c52ed4-36b6-4f0f-8db9-668df2930db7",
+      "date_hong_kong": "2026-05-25T11:28:17+08:00",
+      "returned_model": "deepseek-v4-pro",
+      "fingerprint": "fp_9954b31ca7_prod0820_fp8_kvcache_20260402",
+      "expected_output_prompt_hash": "sha256:367eb537d2d7db11fca3782999b7e85c578dcfcc473bea58adaadb9d7b6001b0",
+      "rendered_prompt_hash": "sha256:de23e820e01aef9ce80eaebebb3159e82556e279c2c9ad042b761c032476ddfb",
+      "settings": {
+        "thinking": "enabled",
+        "reasoning_effort": "high",
+        "stream": false,
+        "max_tokens": 32768,
+        "response_format": "json_object",
+        "temperature": "not explicitly set",
+        "top_p": "not explicitly set",
+        "seed": "not explicitly set"
+      },
+      "finish_reason": "stop",
+      "parse_status": "JSON_PARSED",
+      "eligible": false,
+      "eligibility_reason": "Seven initial length failures were retried at 32768 tokens; the effective nine (two original stop + seven length repairs) all failed frozen schema validation",
+      "use": "Provenance only; not used as a graph prior",
+      "replaces_initial_raw_response_sha256": "sha256:8f0fe54eaaa5dc81f47362fbe3ba2d817d6b1cabb45e70b89f58d37e21561d80",
+      "call_key": "H1_length_repair/C_2",
+      "response_record": "llm/responses/H1_length_repair/C_2.json",
+      "prompt_record": "llm/prompts/alpagd_llm_prior_capture_prompt_v1_variant_c.md"
+    },
+    {
+      "cohort": "H2_schema_repair",
+      "id": "schema_repair_v1_1",
+      "response_id": "14b85a21-8f73-4169-8bf8-cf0a20cf45cc",
+      "date_hong_kong": "2026-05-25T11:45:42+08:00",
+      "returned_model": "deepseek-v4-pro",
+      "fingerprint": "fp_9954b31ca7_prod0820_fp8_kvcache_20260402",
+      "expected_output_prompt_hash": "sha256:61859d06993ec7f75e41cc7caaf491364c207209a4c921e4a4db386fcb49f5b4",
+      "rendered_prompt_hash": "sha256:71261b08692825f0dbf53d43f1958a083fb2b2fbd122d2bc9def8580905a8aa8",
+      "settings": {
+        "thinking": "enabled",
+        "reasoning_effort": "high",
+        "stream": false,
+        "max_tokens": 32768,
+        "response_format": "json_object",
+        "temperature": "not explicitly set",
+        "top_p": "not explicitly set",
+        "seed": "not explicitly set"
+      },
+      "finish_reason": "stop",
+      "parse_status": "JSON_PARSED",
+      "eligible": true,
+      "eligibility_reason": "Final three schema-valid historical priors",
+      "use": "Historical prior mean in Section 4.1 / Table B.8 and individual historical rows in Table B.8B",
+      "replaces_initial_raw_response_sha256": null,
+      "call_key": "H2_schema_repair/schema_repair_v1_1",
+      "response_record": "llm/responses/H2_schema_repair/schema_repair_v1_1.json",
+      "prompt_record": "llm/prompts/alpagd_llm_prior_capture_prompt_schema_repair_v1.md"
+    },
+    {
+      "cohort": "H2_schema_repair",
+      "id": "schema_repair_v1_2",
+      "response_id": "52fb6366-4150-4a26-9a83-0cfa178e59f9",
+      "date_hong_kong": "2026-05-25T11:49:06+08:00",
+      "returned_model": "deepseek-v4-pro",
+      "fingerprint": "fp_9954b31ca7_prod0820_fp8_kvcache_20260402",
+      "expected_output_prompt_hash": "sha256:61859d06993ec7f75e41cc7caaf491364c207209a4c921e4a4db386fcb49f5b4",
+      "rendered_prompt_hash": "sha256:71261b08692825f0dbf53d43f1958a083fb2b2fbd122d2bc9def8580905a8aa8",
+      "settings": {
+        "thinking": "enabled",
+        "reasoning_effort": "high",
+        "stream": false,
+        "max_tokens": 32768,
+        "response_format": "json_object",
+        "temperature": "not explicitly set",
+        "top_p": "not explicitly set",
+        "seed": "not explicitly set"
+      },
+      "finish_reason": "stop",
+      "parse_status": "JSON_PARSED",
+      "eligible": true,
+      "eligibility_reason": "Final three schema-valid historical priors",
+      "use": "Historical prior mean in Section 4.1 / Table B.8 and individual historical rows in Table B.8B",
+      "replaces_initial_raw_response_sha256": null,
+      "call_key": "H2_schema_repair/schema_repair_v1_2",
+      "response_record": "llm/responses/H2_schema_repair/schema_repair_v1_2.json",
+      "prompt_record": "llm/prompts/alpagd_llm_prior_capture_prompt_schema_repair_v1.md"
+    },
+    {
+      "cohort": "H2_schema_repair",
+      "id": "schema_repair_v1_3",
+      "response_id": "34251294-119d-4fd8-89b9-d6e57425888b",
+      "date_hong_kong": "2026-05-25T11:53:01+08:00",
+      "returned_model": "deepseek-v4-pro",
+      "fingerprint": "fp_9954b31ca7_prod0820_fp8_kvcache_20260402",
+      "expected_output_prompt_hash": "sha256:61859d06993ec7f75e41cc7caaf491364c207209a4c921e4a4db386fcb49f5b4",
+      "rendered_prompt_hash": "sha256:71261b08692825f0dbf53d43f1958a083fb2b2fbd122d2bc9def8580905a8aa8",
+      "settings": {
+        "thinking": "enabled",
+        "reasoning_effort": "high",
+        "stream": false,
+        "max_tokens": 32768,
+        "response_format": "json_object",
+        "temperature": "not explicitly set",
+        "top_p": "not explicitly set",
+        "seed": "not explicitly set"
+      },
+      "finish_reason": "stop",
+      "parse_status": "JSON_PARSED",
+      "eligible": true,
+      "eligibility_reason": "Final three schema-valid historical priors",
+      "use": "Historical prior mean in Section 4.1 / Table B.8 and individual historical rows in Table B.8B",
+      "replaces_initial_raw_response_sha256": null,
+      "call_key": "H2_schema_repair/schema_repair_v1_3",
+      "response_record": "llm/responses/H2_schema_repair/schema_repair_v1_3.json",
+      "prompt_record": "llm/prompts/alpagd_llm_prior_capture_prompt_schema_repair_v1.md"
+    },
+    {
+      "cohort": "S18_sampling",
+      "id": "1",
+      "response_id": "dbff3aa7-9c7e-4f6b-bb83-675f02715809",
+      "date_hong_kong": "2026-11-18T01:09:57+08:00",
+      "recorded_started": "2026-11-17T17:09:57.071891+00:00",
+      "returned_model": "deepseek-flash",
+      "fingerprint": null,
+      "fingerprint_status": "not retained in capture envelope; cannot infer from model name",
+      "prompt_variant": "deepseek-flash",
+      "expected_output_prompt_hash": "sha256:67752e4c68e51ebad69bb955295de48ff963d8885bc0d3968f4714b544e7e25e",
+      "rendered_prompt_hash": "sha256:17a7b5991df11383baf85401ba5761130eb4646676d86082ab184ea687295348",
+      "settings": {
+        "thinking": {
+          "type": "enabled"
+        },
+        "reasoning_effort": "high",
+        "stream": false,
+        "max_tokens": 32768,
+        "response_format": {
+          "type": "json_object"
+        },
+        "temperature": "not explicitly set",
+        "top_p": "not explicitly set",
+        "seed": "not explicitly set"
+      },
+      "finish_reason": "stop",
+      "eligible": true,
+      "exclusions": [],
+      "use": "Table B.8B individual sampling and scripted tests",
+      "call_key": "S18_sampling/1",
+      "response_record": "llm/responses/S18_sampling/1.json",
+      "prompt_record": "llm/prompts/S18_sampling_deepseek-flash.json"
+    },
+    {
+      "cohort": "S18_sampling",
+      "id": "2",
+      "response_id": "58faa65b-5551-4d03-8ab9-b71848e4ffde",
+      "date_hong_kong": "2026-11-18T01:09:57+08:00",
+      "recorded_started": "2026-11-17T17:09:57.078555+00:00",
+      "returned_model": "deepseek-flash",
+      "fingerprint": null,
+      "fingerprint_status": "not retained in capture envelope; cannot infer from model name",
+      "prompt_variant": "deepseek-flash",
+      "expected_output_prompt_hash": "sha256:67752e4c68e51ebad69bb955295de48ff963d8885bc0d3968f4714b544e7e25e",
+      "rendered_prompt_hash": "sha256:17a7b5991df11383baf85401ba5761130eb4646676d86082ab184ea687295348",
+      "settings": {
+        "thinking": {
+          "type": "enabled"
+        },
+        "reasoning_effort": "high",
+        "stream": false,
+        "max_tokens": 32768,
+        "response_format": {
+          "type": "json_object"
+        },
+        "temperature": "not explicitly set",
+        "top_p": "not explicitly set",
+        "seed": "not explicitly set"
+      },
+      "finish_reason": "stop",
+      "eligible": false,
+      "exclusions": [
+        "G7 parsing/validation failed"
+      ],
+      "use": "Retained excluded slot; no native graph test",
+      "call_key": "S18_sampling/2",
+      "response_record": "llm/responses/S18_sampling/2.json",
+      "prompt_record": "llm/prompts/S18_sampling_deepseek-flash.json"
+    },
+    {
+      "cohort": "S18_sampling",
+      "id": "3",
+      "response_id": "a58d3d94-a840-441a-ae3d-571b7aada8d6",
+      "date_hong_kong": "2026-11-18T01:10:49+08:00",
+      "recorded_started": "2026-11-17T17:10:48.989015+00:00",
+      "returned_model": "deepseek-flash",
+      "fingerprint": null,
+      "fingerprint_status": "not retained in capture envelope; cannot infer from model name",
+      "prompt_variant": "deepseek-flash",
+      "expected_output_prompt_hash": "sha256:67752e4c68e51ebad69bb955295de48ff963d8885bc0d3968f4714b544e7e25e",
+      "rendered_prompt_hash": "sha256:17a7b5991df11383baf85401ba5761130eb4646676d86082ab184ea687295348",
+      "settings": {
+        "thinking": {
+          "type": "enabled"
+        },
+        "reasoning_effort": "high",
+        "stream": false,
+        "max_tokens": 32768,
+        "response_format": {
+          "type": "json_object"
+        },
+        "temperature": "not explicitly set",
+        "top_p": "not explicitly set",
+        "seed": "not explicitly set"
+      },
+      "finish_reason": "stop",
+      "eligible": false,
+      "exclusions": [
+        "G7 parsing/validation failed"
+      ],
+      "use": "Retained excluded slot; no native graph test",
+      "call_key": "S18_sampling/3",
+      "response_record": "llm/responses/S18_sampling/3.json",
+      "prompt_record": "llm/prompts/S18_sampling_deepseek-flash.json"
+    },
+    {
+      "cohort": "S18_sampling",
+      "id": "pro_1",
+      "response_id": "a4b947e0-850f-4981-8d40-7cc32ceb2897",
+      "date_hong_kong": "2026-11-18T01:09:57+08:00",
+      "recorded_started": "2026-11-17T17:09:57.071891+00:00",
+      "returned_model": "deepseek-v4-pro",
+      "fingerprint": null,
+      "fingerprint_status": "not retained in capture envelope; cannot infer from model name",
+      "prompt_variant": "deepseek-v4-pro",
+      "expected_output_prompt_hash": "sha256:61859d06993ec7f75e41cc7caaf491364c207209a4c921e4a4db386fcb49f5b4",
+      "rendered_prompt_hash": "sha256:71261b08692825f0dbf53d43f1958a083fb2b2fbd122d2bc9def8580905a8aa8",
+      "settings": {
+        "thinking": {
+          "type": "enabled"
+        },
+        "reasoning_effort": "high",
+        "stream": false,
+        "max_tokens": 32768,
+        "response_format": {
+          "type": "json_object"
+        },
+        "temperature": "not explicitly set",
+        "top_p": "not explicitly set",
+        "seed": "not explicitly set"
+      },
+      "finish_reason": "stop",
+      "eligible": true,
+      "exclusions": [],
+      "use": "Table B.8B individual sampling and scripted tests",
+      "call_key": "S18_sampling/pro_1",
+      "response_record": "llm/responses/S18_sampling/pro_1.json",
+      "prompt_record": "llm/prompts/S18_sampling_deepseek-v4-pro.json"
+    },
+    {
+      "cohort": "S18_sampling",
+      "id": "pro_2",
+      "response_id": "7a2b7c02-1fdb-41a2-bf6f-3b24f4d58221",
+      "date_hong_kong": "2026-11-18T01:10:42+08:00",
+      "recorded_started": "2026-11-17T17:10:42.244475+00:00",
+      "returned_model": "deepseek-v4-pro",
+      "fingerprint": null,
+      "fingerprint_status": "not retained in capture envelope; cannot infer from model name",
+      "prompt_variant": "deepseek-v4-pro",
+      "expected_output_prompt_hash": "sha256:61859d06993ec7f75e41cc7caaf491364c207209a4c921e4a4db386fcb49f5b4",
+      "rendered_prompt_hash": "sha256:71261b08692825f0dbf53d43f1958a083fb2b2fbd122d2bc9def8580905a8aa8",
+      "settings": {
+        "thinking": {
+          "type": "enabled"
+        },
+        "reasoning_effort": "high",
+        "stream": false,
+        "max_tokens": 32768,
+        "response_format": {
+          "type": "json_object"
+        },
+        "temperature": "not explicitly set",
+        "top_p": "not explicitly set",
+        "seed": "not explicitly set"
+      },
+      "finish_reason": "stop",
+      "eligible": true,
+      "exclusions": [],
+      "use": "Table B.8B individual sampling and scripted tests",
+      "call_key": "S18_sampling/pro_2",
+      "response_record": "llm/responses/S18_sampling/pro_2.json",
+      "prompt_record": "llm/prompts/S18_sampling_deepseek-v4-pro.json"
+    },
+    {
+      "cohort": "S18_sampling",
+      "id": "pro_3",
+      "response_id": "9738fa87-6281-48ad-9d76-67d15cc82de3",
+      "date_hong_kong": "2026-11-18T01:11:31+08:00",
+      "recorded_started": "2026-11-17T17:11:30.982665+00:00",
+      "returned_model": "deepseek-v4-pro",
+      "fingerprint": null,
+      "fingerprint_status": "not retained in capture envelope; cannot infer from model name",
+      "prompt_variant": "deepseek-v4-pro",
+      "expected_output_prompt_hash": "sha256:61859d06993ec7f75e41cc7caaf491364c207209a4c921e4a4db386fcb49f5b4",
+      "rendered_prompt_hash": "sha256:71261b08692825f0dbf53d43f1958a083fb2b2fbd122d2bc9def8580905a8aa8",
+      "settings": {
+        "thinking": {
+          "type": "enabled"
+        },
+        "reasoning_effort": "high",
+        "stream": false,
+        "max_tokens": 32768,
+        "response_format": {
+          "type": "json_object"
+        },
+        "temperature": "not explicitly set",
+        "top_p": "not explicitly set",
+        "seed": "not explicitly set"
+      },
+      "finish_reason": "stop",
+      "eligible": true,
+      "exclusions": [],
+      "use": "Table B.8B individual sampling and scripted tests",
+      "call_key": "S18_sampling/pro_3",
+      "response_record": "llm/responses/S18_sampling/pro_3.json",
+      "prompt_record": "llm/prompts/S18_sampling_deepseek-v4-pro.json"
+    },
+    {
+      "cohort": "P19_prompt",
+      "id": "control_1",
+      "response_id": "9386e132-b9e5-40f7-aafc-51b48fb86101",
+      "date_hong_kong": "2026-11-19T22:09:29+08:00",
+      "recorded_started": "2026-11-19T14:09:28.917398+00:00",
+      "returned_model": "deepseek-v4-pro",
+      "fingerprint": null,
+      "fingerprint_status": "not retained in capture envelope; cannot infer from model name",
+      "prompt_variant": "control",
+      "expected_output_prompt_hash": "sha256:61859d06993ec7f75e41cc7caaf491364c207209a4c921e4a4db386fcb49f5b4",
+      "rendered_prompt_hash": "sha256:71261b08692825f0dbf53d43f1958a083fb2b2fbd122d2bc9def8580905a8aa8",
+      "settings": {
+        "thinking": {
+          "type": "enabled"
+        },
+        "reasoning_effort": "high",
+        "stream": false,
+        "max_tokens": 32768,
+        "response_format": {
+          "type": "json_object"
+        },
+        "temperature": "not explicitly set",
+        "top_p": "not explicitly set",
+        "seed": "not explicitly set"
+      },
+      "finish_reason": "stop",
+      "eligible": true,
+      "exclusions": [],
+      "use": "Appendix E / Section 8.2 prompt-necessity sensitivity only",
+      "call_key": "P19_prompt/control_1",
+      "response_record": "llm/responses/P19_prompt/control_1.json",
+      "prompt_record": "llm/prompts/P19_prompt_control.json"
+    },
+    {
+      "cohort": "P19_prompt",
+      "id": "control_2",
+      "response_id": "f3da927d-da80-42ce-9470-7075afa6992c",
+      "date_hong_kong": "2026-11-19T22:09:29+08:00",
+      "recorded_started": "2026-11-19T14:09:28.918402+00:00",
+      "returned_model": "deepseek-v4-pro",
+      "fingerprint": null,
+      "fingerprint_status": "not retained in capture envelope; cannot infer from model name",
+      "prompt_variant": "control",
+      "expected_output_prompt_hash": "sha256:61859d06993ec7f75e41cc7caaf491364c207209a4c921e4a4db386fcb49f5b4",
+      "rendered_prompt_hash": "sha256:71261b08692825f0dbf53d43f1958a083fb2b2fbd122d2bc9def8580905a8aa8",
+      "settings": {
+        "thinking": {
+          "type": "enabled"
+        },
+        "reasoning_effort": "high",
+        "stream": false,
+        "max_tokens": 32768,
+        "response_format": {
+          "type": "json_object"
+        },
+        "temperature": "not explicitly set",
+        "top_p": "not explicitly set",
+        "seed": "not explicitly set"
+      },
+      "finish_reason": "stop",
+      "eligible": true,
+      "exclusions": [],
+      "use": "Appendix E / Section 8.2 prompt-necessity sensitivity only",
+      "call_key": "P19_prompt/control_2",
+      "response_record": "llm/responses/P19_prompt/control_2.json",
+      "prompt_record": "llm/prompts/P19_prompt_control.json"
+    },
+    {
+      "cohort": "P19_prompt",
+      "id": "control_3",
+      "response_id": "e958af60-f600-4f01-be3f-02ceccdeaeae",
+      "date_hong_kong": "2026-11-19T22:11:45+08:00",
+      "recorded_started": "2026-11-19T14:11:45.077112+00:00",
+      "returned_model": "deepseek-v4-pro",
+      "fingerprint": null,
+      "fingerprint_status": "not retained in capture envelope; cannot infer from model name",
+      "prompt_variant": "control",
+      "expected_output_prompt_hash": "sha256:61859d06993ec7f75e41cc7caaf491364c207209a4c921e4a4db386fcb49f5b4",
+      "rendered_prompt_hash": "sha256:71261b08692825f0dbf53d43f1958a083fb2b2fbd122d2bc9def8580905a8aa8",
+      "settings": {
+        "thinking": {
+          "type": "enabled"
+        },
+        "reasoning_effort": "high",
+        "stream": false,
+        "max_tokens": 32768,
+        "response_format": {
+          "type": "json_object"
+        },
+        "temperature": "not explicitly set",
+        "top_p": "not explicitly set",
+        "seed": "not explicitly set"
+      },
+      "finish_reason": "stop",
+      "eligible": true,
+      "exclusions": [],
+      "use": "Appendix E / Section 8.2 prompt-necessity sensitivity only",
+      "call_key": "P19_prompt/control_3",
+      "response_record": "llm/responses/P19_prompt/control_3.json",
+      "prompt_record": "llm/prompts/P19_prompt_control.json"
+    },
+    {
+      "cohort": "P19_prompt",
+      "id": "necessity_1",
+      "response_id": "f084cfe3-144b-4b84-aa2a-efb92cc1b478",
+      "date_hong_kong": "2026-11-19T22:09:29+08:00",
+      "recorded_started": "2026-11-19T14:09:28.917398+00:00",
+      "returned_model": "deepseek-v4-pro",
+      "fingerprint": null,
+      "fingerprint_status": "not retained in capture envelope; cannot infer from model name",
+      "prompt_variant": "necessity",
+      "expected_output_prompt_hash": "sha256:205a43c454be49fd1434fce4423acc0951c08a2af65dc7f7c816cd481bb48092",
+      "rendered_prompt_hash": "sha256:14ca075b4c71adc3d0b94f716f7525b975bd3bb825a017ba4d4a60233a9f9ed6",
+      "settings": {
+        "thinking": {
+          "type": "enabled"
+        },
+        "reasoning_effort": "high",
+        "stream": false,
+        "max_tokens": 32768,
+        "response_format": {
+          "type": "json_object"
+        },
+        "temperature": "not explicitly set",
+        "top_p": "not explicitly set",
+        "seed": "not explicitly set"
+      },
+      "finish_reason": "stop",
+      "eligible": true,
+      "exclusions": [],
+      "use": "Appendix E / Section 8.2 prompt-necessity sensitivity only",
+      "call_key": "P19_prompt/necessity_1",
+      "response_record": "llm/responses/P19_prompt/necessity_1.json",
+      "prompt_record": "llm/prompts/P19_prompt_necessity.json"
+    },
+    {
+      "cohort": "P19_prompt",
+      "id": "necessity_2",
+      "response_id": "bec5a5f7-0b83-4a4e-b6a6-2bc97254d19e",
+      "date_hong_kong": "2026-11-19T22:11:34+08:00",
+      "recorded_started": "2026-11-19T14:11:34.577090+00:00",
+      "returned_model": "deepseek-v4-pro",
+      "fingerprint": null,
+      "fingerprint_status": "not retained in capture envelope; cannot infer from model name",
+      "prompt_variant": "necessity",
+      "expected_output_prompt_hash": "sha256:205a43c454be49fd1434fce4423acc0951c08a2af65dc7f7c816cd481bb48092",
+      "rendered_prompt_hash": "sha256:14ca075b4c71adc3d0b94f716f7525b975bd3bb825a017ba4d4a60233a9f9ed6",
+      "settings": {
+        "thinking": {
+          "type": "enabled"
+        },
+        "reasoning_effort": "high",
+        "stream": false,
+        "max_tokens": 32768,
+        "response_format": {
+          "type": "json_object"
+        },
+        "temperature": "not explicitly set",
+        "top_p": "not explicitly set",
+        "seed": "not explicitly set"
+      },
+      "finish_reason": "stop",
+      "eligible": true,
+      "exclusions": [],
+      "use": "Appendix E / Section 8.2 prompt-necessity sensitivity only",
+      "call_key": "P19_prompt/necessity_2",
+      "response_record": "llm/responses/P19_prompt/necessity_2.json",
+      "prompt_record": "llm/prompts/P19_prompt_necessity.json"
+    },
+    {
+      "cohort": "P19_prompt",
+      "id": "necessity_3",
+      "response_id": "5c5d0ac6-43bd-461f-af9e-29add9a41fca",
+      "date_hong_kong": "2026-11-19T22:11:52+08:00",
+      "recorded_started": "2026-11-19T14:11:52.172509+00:00",
+      "returned_model": "deepseek-v4-pro",
+      "fingerprint": null,
+      "fingerprint_status": "not retained in capture envelope; cannot infer from model name",
+      "prompt_variant": "necessity",
+      "expected_output_prompt_hash": "sha256:205a43c454be49fd1434fce4423acc0951c08a2af65dc7f7c816cd481bb48092",
+      "rendered_prompt_hash": "sha256:14ca075b4c71adc3d0b94f716f7525b975bd3bb825a017ba4d4a60233a9f9ed6",
+      "settings": {
+        "thinking": {
+          "type": "enabled"
+        },
+        "reasoning_effort": "high",
+        "stream": false,
+        "max_tokens": 32768,
+        "response_format": {
+          "type": "json_object"
+        },
+        "temperature": "not explicitly set",
+        "top_p": "not explicitly set",
+        "seed": "not explicitly set"
+      },
+      "finish_reason": "stop",
+      "eligible": true,
+      "exclusions": [],
+      "use": "Appendix E / Section 8.2 prompt-necessity sensitivity only",
+      "call_key": "P19_prompt/necessity_3",
+      "response_record": "llm/responses/P19_prompt/necessity_3.json",
+      "prompt_record": "llm/prompts/P19_prompt_necessity.json"
+    },
+    {
+      "cohort": "N20_six",
+      "id": "1",
+      "response_id": "73dc8ae8-a58d-45cb-b220-e7819325462d",
+      "date_hong_kong": "2026-11-20T00:23:51+08:00",
+      "recorded_started": "2026-11-19T16:23:51.007941+00:00",
+      "returned_model": "deepseek-flash",
+      "fingerprint": null,
+      "fingerprint_status": "not retained in capture envelope; cannot infer from model name",
+      "prompt_variant": "deepseek-flash",
+      "expected_output_prompt_hash": "sha256:67752e4c68e51ebad69bb955295de48ff963d8885bc0d3968f4714b544e7e25e",
+      "rendered_prompt_hash": "sha256:17a7b5991df11383baf85401ba5761130eb4646676d86082ab184ea687295348",
+      "settings": {
+        "thinking": {
+          "type": "enabled"
+        },
+        "reasoning_effort": "high",
+        "stream": false,
+        "max_tokens": 32768,
+        "response_format": {
+          "type": "json_object"
+        },
+        "temperature": "not explicitly set",
+        "top_p": "not explicitly set",
+        "seed": "not explicitly set"
+      },
+      "finish_reason": "stop",
+      "eligible": true,
+      "exclusions": [],
+      "use": "Section 7.10 six-proposal neural panel / Table B.9",
+      "call_key": "N20_six/1",
+      "response_record": "llm/responses/N20_six/1.json",
+      "prompt_record": "llm/prompts/N20_six_deepseek-flash.json"
+    },
+    {
+      "cohort": "N20_six",
+      "id": "2",
+      "response_id": "92d91ed1-97a7-42a7-a7ed-1b1df5657920",
+      "date_hong_kong": "2026-11-20T00:23:51+08:00",
+      "recorded_started": "2026-11-19T16:23:51.007941+00:00",
+      "returned_model": "deepseek-flash",
+      "fingerprint": null,
+      "fingerprint_status": "not retained in capture envelope; cannot infer from model name",
+      "prompt_variant": "deepseek-flash",
+      "expected_output_prompt_hash": "sha256:67752e4c68e51ebad69bb955295de48ff963d8885bc0d3968f4714b544e7e25e",
+      "rendered_prompt_hash": "sha256:17a7b5991df11383baf85401ba5761130eb4646676d86082ab184ea687295348",
+      "settings": {
+        "thinking": {
+          "type": "enabled"
+        },
+        "reasoning_effort": "high",
+        "stream": false,
+        "max_tokens": 32768,
+        "response_format": {
+          "type": "json_object"
+        },
+        "temperature": "not explicitly set",
+        "top_p": "not explicitly set",
+        "seed": "not explicitly set"
+      },
+      "finish_reason": "stop",
+      "eligible": true,
+      "exclusions": [],
+      "use": "Section 7.10 six-proposal neural panel / Table B.9",
+      "call_key": "N20_six/2",
+      "response_record": "llm/responses/N20_six/2.json",
+      "prompt_record": "llm/prompts/N20_six_deepseek-flash.json"
+    },
+    {
+      "cohort": "N20_six",
+      "id": "3",
+      "response_id": "8fb7f436-1fd1-4966-bf9e-4855679e87df",
+      "date_hong_kong": "2026-11-20T00:24:44+08:00",
+      "recorded_started": "2026-11-19T16:24:44.081306+00:00",
+      "returned_model": "deepseek-flash",
+      "fingerprint": null,
+      "fingerprint_status": "not retained in capture envelope; cannot infer from model name",
+      "prompt_variant": "deepseek-flash",
+      "expected_output_prompt_hash": "sha256:67752e4c68e51ebad69bb955295de48ff963d8885bc0d3968f4714b544e7e25e",
+      "rendered_prompt_hash": "sha256:17a7b5991df11383baf85401ba5761130eb4646676d86082ab184ea687295348",
+      "settings": {
+        "thinking": {
+          "type": "enabled"
+        },
+        "reasoning_effort": "high",
+        "stream": false,
+        "max_tokens": 32768,
+        "response_format": {
+          "type": "json_object"
+        },
+        "temperature": "not explicitly set",
+        "top_p": "not explicitly set",
+        "seed": "not explicitly set"
+      },
+      "finish_reason": "stop",
+      "eligible": true,
+      "exclusions": [],
+      "use": "Section 7.10 six-proposal neural panel / Table B.9",
+      "call_key": "N20_six/3",
+      "response_record": "llm/responses/N20_six/3.json",
+      "prompt_record": "llm/prompts/N20_six_deepseek-flash.json"
+    },
+    {
+      "cohort": "N20_six",
+      "id": "pro_1",
+      "response_id": "1ebb5470-5c08-4f05-bb2f-491957903c99",
+      "date_hong_kong": "2026-11-20T00:23:51+08:00",
+      "recorded_started": "2026-11-19T16:23:51.007941+00:00",
+      "returned_model": "deepseek-v4-pro",
+      "fingerprint": null,
+      "fingerprint_status": "not retained in capture envelope; cannot infer from model name",
+      "prompt_variant": "deepseek-v4-pro",
+      "expected_output_prompt_hash": "sha256:61859d06993ec7f75e41cc7caaf491364c207209a4c921e4a4db386fcb49f5b4",
+      "rendered_prompt_hash": "sha256:71261b08692825f0dbf53d43f1958a083fb2b2fbd122d2bc9def8580905a8aa8",
+      "settings": {
+        "thinking": {
+          "type": "enabled"
+        },
+        "reasoning_effort": "high",
+        "stream": false,
+        "max_tokens": 32768,
+        "response_format": {
+          "type": "json_object"
+        },
+        "temperature": "not explicitly set",
+        "top_p": "not explicitly set",
+        "seed": "not explicitly set"
+      },
+      "finish_reason": "stop",
+      "eligible": true,
+      "exclusions": [],
+      "use": "Section 7.10 six-proposal neural panel / Table B.9",
+      "call_key": "N20_six/pro_1",
+      "response_record": "llm/responses/N20_six/pro_1.json",
+      "prompt_record": "llm/prompts/N20_six_deepseek-v4-pro.json"
+    },
+    {
+      "cohort": "N20_six",
+      "id": "pro_2",
+      "response_id": "1f5a3220-7ee2-4525-9531-154a391224fc",
+      "date_hong_kong": "2026-11-20T00:24:33+08:00",
+      "recorded_started": "2026-11-19T16:24:33.053959+00:00",
+      "returned_model": "deepseek-v4-pro",
+      "fingerprint": null,
+      "fingerprint_status": "not retained in capture envelope; cannot infer from model name",
+      "prompt_variant": "deepseek-v4-pro",
+      "expected_output_prompt_hash": "sha256:61859d06993ec7f75e41cc7caaf491364c207209a4c921e4a4db386fcb49f5b4",
+      "rendered_prompt_hash": "sha256:71261b08692825f0dbf53d43f1958a083fb2b2fbd122d2bc9def8580905a8aa8",
+      "settings": {
+        "thinking": {
+          "type": "enabled"
+        },
+        "reasoning_effort": "high",
+        "stream": false,
+        "max_tokens": 32768,
+        "response_format": {
+          "type": "json_object"
+        },
+        "temperature": "not explicitly set",
+        "top_p": "not explicitly set",
+        "seed": "not explicitly set"
+      },
+      "finish_reason": "stop",
+      "eligible": true,
+      "exclusions": [],
+      "use": "Section 7.10 six-proposal neural panel / Table B.9",
+      "call_key": "N20_six/pro_2",
+      "response_record": "llm/responses/N20_six/pro_2.json",
+      "prompt_record": "llm/prompts/N20_six_deepseek-v4-pro.json"
+    },
+    {
+      "cohort": "N20_six",
+      "id": "pro_3",
+      "response_id": "44b342bc-cc1f-4811-894c-2371b27acd8d",
+      "date_hong_kong": "2026-11-20T00:25:23+08:00",
+      "recorded_started": "2026-11-19T16:25:23.037477+00:00",
+      "returned_model": "deepseek-v4-pro",
+      "fingerprint": null,
+      "fingerprint_status": "not retained in capture envelope; cannot infer from model name",
+      "prompt_variant": "deepseek-v4-pro",
+      "expected_output_prompt_hash": "sha256:61859d06993ec7f75e41cc7caaf491364c207209a4c921e4a4db386fcb49f5b4",
+      "rendered_prompt_hash": "sha256:71261b08692825f0dbf53d43f1958a083fb2b2fbd122d2bc9def8580905a8aa8",
+      "settings": {
+        "thinking": {
+          "type": "enabled"
+        },
+        "reasoning_effort": "high",
+        "stream": false,
+        "max_tokens": 32768,
+        "response_format": {
+          "type": "json_object"
+        },
+        "temperature": "not explicitly set",
+        "top_p": "not explicitly set",
+        "seed": "not explicitly set"
+      },
+      "finish_reason": "stop",
+      "eligible": true,
+      "exclusions": [],
+      "use": "Section 7.10 six-proposal neural panel / Table B.9",
+      "call_key": "N20_six/pro_3",
+      "response_record": "llm/responses/N20_six/pro_3.json",
+      "prompt_record": "llm/prompts/N20_six_deepseek-v4-pro.json"
+    },
+    {
+      "cohort": "V20_twelve",
+      "id": "1",
+      "response_id": "1ca3b4b9-1b08-44f0-b7eb-fd0dc132dc2e",
+      "date_hong_kong": "2026-11-20T02:28:53+08:00",
+      "recorded_started": "2026-11-19T18:28:52.891486+00:00",
+      "returned_model": "deepseek-flash",
+      "fingerprint": null,
+      "fingerprint_status": "not retained in capture envelope; cannot infer from model name",
+      "prompt_variant": "deepseek-flash",
+      "expected_output_prompt_hash": "sha256:67752e4c68e51ebad69bb955295de48ff963d8885bc0d3968f4714b544e7e25e",
+      "rendered_prompt_hash": "sha256:17a7b5991df11383baf85401ba5761130eb4646676d86082ab184ea687295348",
+      "settings": {
+        "thinking": {
+          "type": "enabled"
+        },
+        "reasoning_effort": "high",
+        "stream": false,
+        "max_tokens": 32768,
+        "response_format": {
+          "type": "json_object"
+        },
+        "temperature": "not explicitly set",
+        "top_p": "not explicitly set",
+        "seed": "not explicitly set"
+      },
+      "finish_reason": "stop",
+      "eligible": true,
+      "exclusions": [],
+      "use": "Section 7.10 independent twelve-call validation / Table B.9",
+      "call_key": "V20_twelve/1",
+      "response_record": "llm/responses/V20_twelve/1.json",
+      "prompt_record": "llm/prompts/V20_twelve_deepseek-flash.json"
+    },
+    {
+      "cohort": "V20_twelve",
+      "id": "2",
+      "response_id": "b7c2da0e-fdd7-4474-8cd2-4eba2f2af9c0",
+      "date_hong_kong": "2026-11-20T02:28:53+08:00",
+      "recorded_started": "2026-11-19T18:28:52.892480+00:00",
+      "returned_model": "deepseek-flash",
+      "fingerprint": null,
+      "fingerprint_status": "not retained in capture envelope; cannot infer from model name",
+      "prompt_variant": "deepseek-flash",
+      "expected_output_prompt_hash": "sha256:67752e4c68e51ebad69bb955295de48ff963d8885bc0d3968f4714b544e7e25e",
+      "rendered_prompt_hash": "sha256:17a7b5991df11383baf85401ba5761130eb4646676d86082ab184ea687295348",
+      "settings": {
+        "thinking": {
+          "type": "enabled"
+        },
+        "reasoning_effort": "high",
+        "stream": false,
+        "max_tokens": 32768,
+        "response_format": {
+          "type": "json_object"
+        },
+        "temperature": "not explicitly set",
+        "top_p": "not explicitly set",
+        "seed": "not explicitly set"
+      },
+      "finish_reason": "stop",
+      "eligible": true,
+      "exclusions": [],
+      "use": "Section 7.10 independent twelve-call validation / Table B.9",
+      "call_key": "V20_twelve/2",
+      "response_record": "llm/responses/V20_twelve/2.json",
+      "prompt_record": "llm/prompts/V20_twelve_deepseek-flash.json"
+    },
+    {
+      "cohort": "V20_twelve",
+      "id": "3",
+      "response_id": "f5a9f737-4a7d-4418-9c1a-d71d2254a138",
+      "date_hong_kong": "2026-11-20T02:29:36+08:00",
+      "recorded_started": "2026-11-19T18:29:36.244174+00:00",
+      "returned_model": "deepseek-flash",
+      "fingerprint": null,
+      "fingerprint_status": "not retained in capture envelope; cannot infer from model name",
+      "prompt_variant": "deepseek-flash",
+      "expected_output_prompt_hash": "sha256:67752e4c68e51ebad69bb955295de48ff963d8885bc0d3968f4714b544e7e25e",
+      "rendered_prompt_hash": "sha256:17a7b5991df11383baf85401ba5761130eb4646676d86082ab184ea687295348",
+      "settings": {
+        "thinking": {
+          "type": "enabled"
+        },
+        "reasoning_effort": "high",
+        "stream": false,
+        "max_tokens": 32768,
+        "response_format": {
+          "type": "json_object"
+        },
+        "temperature": "not explicitly set",
+        "top_p": "not explicitly set",
+        "seed": "not explicitly set"
+      },
+      "finish_reason": "stop",
+      "eligible": true,
+      "exclusions": [],
+      "use": "Section 7.10 independent twelve-call validation / Table B.9",
+      "call_key": "V20_twelve/3",
+      "response_record": "llm/responses/V20_twelve/3.json",
+      "prompt_record": "llm/prompts/V20_twelve_deepseek-flash.json"
+    },
+    {
+      "cohort": "V20_twelve",
+      "id": "4",
+      "response_id": "855137af-ac25-46ef-a3b9-a238287a2a6a",
+      "date_hong_kong": "2026-11-20T02:30:09+08:00",
+      "recorded_started": "2026-11-19T18:30:09.511767+00:00",
+      "returned_model": "deepseek-flash",
+      "fingerprint": null,
+      "fingerprint_status": "not retained in capture envelope; cannot infer from model name",
+      "prompt_variant": "deepseek-flash",
+      "expected_output_prompt_hash": "sha256:67752e4c68e51ebad69bb955295de48ff963d8885bc0d3968f4714b544e7e25e",
+      "rendered_prompt_hash": "sha256:17a7b5991df11383baf85401ba5761130eb4646676d86082ab184ea687295348",
+      "settings": {
+        "thinking": {
+          "type": "enabled"
+        },
+        "reasoning_effort": "high",
+        "stream": false,
+        "max_tokens": 32768,
+        "response_format": {
+          "type": "json_object"
+        },
+        "temperature": "not explicitly set",
+        "top_p": "not explicitly set",
+        "seed": "not explicitly set"
+      },
+      "finish_reason": "stop",
+      "eligible": false,
+      "exclusions": [
+        "historical parser rejected"
+      ],
+      "use": "Retained excluded slot; no native graph test",
+      "call_key": "V20_twelve/4",
+      "response_record": "llm/responses/V20_twelve/4.json",
+      "prompt_record": "llm/prompts/V20_twelve_deepseek-flash.json"
+    },
+    {
+      "cohort": "V20_twelve",
+      "id": "5",
+      "response_id": "65366124-a76c-4390-83bd-a77091226da3",
+      "date_hong_kong": "2026-11-20T02:30:52+08:00",
+      "recorded_started": "2026-11-19T18:30:52.535202+00:00",
+      "returned_model": "deepseek-flash",
+      "fingerprint": null,
+      "fingerprint_status": "not retained in capture envelope; cannot infer from model name",
+      "prompt_variant": "deepseek-flash",
+      "expected_output_prompt_hash": "sha256:67752e4c68e51ebad69bb955295de48ff963d8885bc0d3968f4714b544e7e25e",
+      "rendered_prompt_hash": "sha256:17a7b5991df11383baf85401ba5761130eb4646676d86082ab184ea687295348",
+      "settings": {
+        "thinking": {
+          "type": "enabled"
+        },
+        "reasoning_effort": "high",
+        "stream": false,
+        "max_tokens": 32768,
+        "response_format": {
+          "type": "json_object"
+        },
+        "temperature": "not explicitly set",
+        "top_p": "not explicitly set",
+        "seed": "not explicitly set"
+      },
+      "finish_reason": "stop",
+      "eligible": false,
+      "exclusions": [
+        "historical parser rejected"
+      ],
+      "use": "Retained excluded slot; no native graph test",
+      "call_key": "V20_twelve/5",
+      "response_record": "llm/responses/V20_twelve/5.json",
+      "prompt_record": "llm/prompts/V20_twelve_deepseek-flash.json"
+    },
+    {
+      "cohort": "V20_twelve",
+      "id": "6",
+      "response_id": "a5d16c80-6757-4584-870a-bafc7a28006e",
+      "date_hong_kong": "2026-11-20T02:31:33+08:00",
+      "recorded_started": "2026-11-19T18:31:33.788540+00:00",
+      "returned_model": "deepseek-flash",
+      "fingerprint": null,
+      "fingerprint_status": "not retained in capture envelope; cannot infer from model name",
+      "prompt_variant": "deepseek-flash",
+      "expected_output_prompt_hash": "sha256:67752e4c68e51ebad69bb955295de48ff963d8885bc0d3968f4714b544e7e25e",
+      "rendered_prompt_hash": "sha256:17a7b5991df11383baf85401ba5761130eb4646676d86082ab184ea687295348",
+      "settings": {
+        "thinking": {
+          "type": "enabled"
+        },
+        "reasoning_effort": "high",
+        "stream": false,
+        "max_tokens": 32768,
+        "response_format": {
+          "type": "json_object"
+        },
+        "temperature": "not explicitly set",
+        "top_p": "not explicitly set",
+        "seed": "not explicitly set"
+      },
+      "finish_reason": "stop",
+      "eligible": false,
+      "exclusions": [
+        "historical parser rejected"
+      ],
+      "use": "Retained excluded slot; no native graph test",
+      "call_key": "V20_twelve/6",
+      "response_record": "llm/responses/V20_twelve/6.json",
+      "prompt_record": "llm/prompts/V20_twelve_deepseek-flash.json"
+    },
+    {
+      "cohort": "V20_twelve",
+      "id": "pro_1",
+      "response_id": "88ac7233-c1fd-4cf9-abdc-6d74de7dfd01",
+      "date_hong_kong": "2026-11-20T02:28:53+08:00",
+      "recorded_started": "2026-11-19T18:28:52.891486+00:00",
+      "returned_model": "deepseek-v4-pro",
+      "fingerprint": null,
+      "fingerprint_status": "not retained in capture envelope; cannot infer from model name",
+      "prompt_variant": "deepseek-v4-pro",
+      "expected_output_prompt_hash": "sha256:61859d06993ec7f75e41cc7caaf491364c207209a4c921e4a4db386fcb49f5b4",
+      "rendered_prompt_hash": "sha256:71261b08692825f0dbf53d43f1958a083fb2b2fbd122d2bc9def8580905a8aa8",
+      "settings": {
+        "thinking": {
+          "type": "enabled"
+        },
+        "reasoning_effort": "high",
+        "stream": false,
+        "max_tokens": 32768,
+        "response_format": {
+          "type": "json_object"
+        },
+        "temperature": "not explicitly set",
+        "top_p": "not explicitly set",
+        "seed": "not explicitly set"
+      },
+      "finish_reason": "stop",
+      "eligible": true,
+      "exclusions": [],
+      "use": "Section 7.10 independent twelve-call validation / Table B.9",
+      "call_key": "V20_twelve/pro_1",
+      "response_record": "llm/responses/V20_twelve/pro_1.json",
+      "prompt_record": "llm/prompts/V20_twelve_deepseek-v4-pro.json"
+    },
+    {
+      "cohort": "V20_twelve",
+      "id": "pro_2",
+      "response_id": "65419ead-99b0-4fac-9939-73b938cbd385",
+      "date_hong_kong": "2026-11-20T02:29:32+08:00",
+      "recorded_started": "2026-11-19T18:29:32.155014+00:00",
+      "returned_model": "deepseek-v4-pro",
+      "fingerprint": null,
+      "fingerprint_status": "not retained in capture envelope; cannot infer from model name",
+      "prompt_variant": "deepseek-v4-pro",
+      "expected_output_prompt_hash": "sha256:61859d06993ec7f75e41cc7caaf491364c207209a4c921e4a4db386fcb49f5b4",
+      "rendered_prompt_hash": "sha256:71261b08692825f0dbf53d43f1958a083fb2b2fbd122d2bc9def8580905a8aa8",
+      "settings": {
+        "thinking": {
+          "type": "enabled"
+        },
+        "reasoning_effort": "high",
+        "stream": false,
+        "max_tokens": 32768,
+        "response_format": {
+          "type": "json_object"
+        },
+        "temperature": "not explicitly set",
+        "top_p": "not explicitly set",
+        "seed": "not explicitly set"
+      },
+      "finish_reason": "stop",
+      "eligible": true,
+      "exclusions": [],
+      "use": "Section 7.10 independent twelve-call validation / Table B.9",
+      "call_key": "V20_twelve/pro_2",
+      "response_record": "llm/responses/V20_twelve/pro_2.json",
+      "prompt_record": "llm/prompts/V20_twelve_deepseek-v4-pro.json"
+    },
+    {
+      "cohort": "V20_twelve",
+      "id": "pro_3",
+      "response_id": "142396b8-00a1-46b7-b12e-de4f780ee7b9",
+      "date_hong_kong": "2026-11-20T02:29:54+08:00",
+      "recorded_started": "2026-11-19T18:29:54.528253+00:00",
+      "returned_model": "deepseek-v4-pro",
+      "fingerprint": null,
+      "fingerprint_status": "not retained in capture envelope; cannot infer from model name",
+      "prompt_variant": "deepseek-v4-pro",
+      "expected_output_prompt_hash": "sha256:61859d06993ec7f75e41cc7caaf491364c207209a4c921e4a4db386fcb49f5b4",
+      "rendered_prompt_hash": "sha256:71261b08692825f0dbf53d43f1958a083fb2b2fbd122d2bc9def8580905a8aa8",
+      "settings": {
+        "thinking": {
+          "type": "enabled"
+        },
+        "reasoning_effort": "high",
+        "stream": false,
+        "max_tokens": 32768,
+        "response_format": {
+          "type": "json_object"
+        },
+        "temperature": "not explicitly set",
+        "top_p": "not explicitly set",
+        "seed": "not explicitly set"
+      },
+      "finish_reason": "stop",
+      "eligible": true,
+      "exclusions": [],
+      "use": "Section 7.10 independent twelve-call validation / Table B.9",
+      "call_key": "V20_twelve/pro_3",
+      "response_record": "llm/responses/V20_twelve/pro_3.json",
+      "prompt_record": "llm/prompts/V20_twelve_deepseek-v4-pro.json"
+    },
+    {
+      "cohort": "V20_twelve",
+      "id": "pro_4",
+      "response_id": "3f6614e9-c76d-4278-a323-efcfc5ef9c0d",
+      "date_hong_kong": "2026-11-20T02:30:48+08:00",
+      "recorded_started": "2026-11-19T18:30:48.065303+00:00",
+      "returned_model": "deepseek-v4-pro",
+      "fingerprint": null,
+      "fingerprint_status": "not retained in capture envelope; cannot infer from model name",
+      "prompt_variant": "deepseek-v4-pro",
+      "expected_output_prompt_hash": "sha256:61859d06993ec7f75e41cc7caaf491364c207209a4c921e4a4db386fcb49f5b4",
+      "rendered_prompt_hash": "sha256:71261b08692825f0dbf53d43f1958a083fb2b2fbd122d2bc9def8580905a8aa8",
+      "settings": {
+        "thinking": {
+          "type": "enabled"
+        },
+        "reasoning_effort": "high",
+        "stream": false,
+        "max_tokens": 32768,
+        "response_format": {
+          "type": "json_object"
+        },
+        "temperature": "not explicitly set",
+        "top_p": "not explicitly set",
+        "seed": "not explicitly set"
+      },
+      "finish_reason": "stop",
+      "eligible": true,
+      "exclusions": [],
+      "use": "Section 7.10 independent twelve-call validation / Table B.9",
+      "call_key": "V20_twelve/pro_4",
+      "response_record": "llm/responses/V20_twelve/pro_4.json",
+      "prompt_record": "llm/prompts/V20_twelve_deepseek-v4-pro.json"
+    },
+    {
+      "cohort": "V20_twelve",
+      "id": "pro_5",
+      "response_id": "c112c101-b40a-440b-84dd-4bbf177c011f",
+      "date_hong_kong": "2026-11-20T02:31:15+08:00",
+      "recorded_started": "2026-11-19T18:31:15.396607+00:00",
+      "returned_model": "deepseek-v4-pro",
+      "fingerprint": null,
+      "fingerprint_status": "not retained in capture envelope; cannot infer from model name",
+      "prompt_variant": "deepseek-v4-pro",
+      "expected_output_prompt_hash": "sha256:61859d06993ec7f75e41cc7caaf491364c207209a4c921e4a4db386fcb49f5b4",
+      "rendered_prompt_hash": "sha256:71261b08692825f0dbf53d43f1958a083fb2b2fbd122d2bc9def8580905a8aa8",
+      "settings": {
+        "thinking": {
+          "type": "enabled"
+        },
+        "reasoning_effort": "high",
+        "stream": false,
+        "max_tokens": 32768,
+        "response_format": {
+          "type": "json_object"
+        },
+        "temperature": "not explicitly set",
+        "top_p": "not explicitly set",
+        "seed": "not explicitly set"
+      },
+      "finish_reason": "stop",
+      "eligible": true,
+      "exclusions": [],
+      "use": "Section 7.10 independent twelve-call validation / Table B.9",
+      "call_key": "V20_twelve/pro_5",
+      "response_record": "llm/responses/V20_twelve/pro_5.json",
+      "prompt_record": "llm/prompts/V20_twelve_deepseek-v4-pro.json"
+    },
+    {
+      "cohort": "V20_twelve",
+      "id": "pro_6",
+      "response_id": "34721185-45db-4f8c-ae82-af37ba8f38b8",
+      "date_hong_kong": "2026-11-20T02:31:51+08:00",
+      "recorded_started": "2026-11-19T18:31:51.677290+00:00",
+      "returned_model": "deepseek-v4-pro",
+      "fingerprint": null,
+      "fingerprint_status": "not retained in capture envelope; cannot infer from model name",
+      "prompt_variant": "deepseek-v4-pro",
+      "expected_output_prompt_hash": "sha256:61859d06993ec7f75e41cc7caaf491364c207209a4c921e4a4db386fcb49f5b4",
+      "rendered_prompt_hash": "sha256:71261b08692825f0dbf53d43f1958a083fb2b2fbd122d2bc9def8580905a8aa8",
+      "settings": {
+        "thinking": {
+          "type": "enabled"
+        },
+        "reasoning_effort": "high",
+        "stream": false,
+        "max_tokens": 32768,
+        "response_format": {
+          "type": "json_object"
+        },
+        "temperature": "not explicitly set",
+        "top_p": "not explicitly set",
+        "seed": "not explicitly set"
+      },
+      "finish_reason": "stop",
+      "eligible": true,
+      "exclusions": [],
+      "use": "Section 7.10 independent twelve-call validation / Table B.9",
+      "call_key": "V20_twelve/pro_6",
+      "response_record": "llm/responses/V20_twelve/pro_6.json",
+      "prompt_record": "llm/prompts/V20_twelve_deepseek-v4-pro.json"
+    }
+  ],
+  "local_instrument": {
+    "model": "Qwen/Qwen2.5-1.5B-Instruct",
+    "snapshot": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+    "precision": "float16 (logit scoring float32)",
+    "template": "In a fresh game, must the player already have earned {a} strictly before the FIRST time they can earn {b}? If something only helps, it is not required. A means {A}. B means {B}. Answer with one letter only.",
+    "system_prefix": "Use only the following Crafter manual.\n",
+    "manual_sha256": "cf04526feda5ff727926185cde122a068232637a72bc6fbee87e4da0f92a793c",
+    "chat_template_sha256": "cd8e9439f0570856fd70470bf8889ebd8b5d1107207f67a5efb46e342330527f",
+    "full_prompts_sha256": "efec60d645df55003324e55f58c0980a409b749091217ee20383f4779f251d7c",
+    "answer_ids": [
+      32,
+      33
+    ],
+    "torch": "2.5.1+cu121",
+    "transformers": "5.9.0",
+    "batch": 4,
+    "device": "NVIDIA GeForce RTX 4080 Laptop GPU",
+    "capture_calls": 924,
+    "local_only": true,
+    "cohort": "Q18_forced_choice",
+    "date": "2026-11-18 protocol date; exact per-query capture timestamps not recorded",
+    "sampling": "No generation or stochastic answer sampling: score A/B next-token logits with model.eval(); temperature, top_p and finish reason not applicable",
+    "use": "Separate 462-edge forced-choice prior, Table B.8 / scripted Qwen tests",
+    "aggregation": "462 ordered pairs x 2 answer-key permutations = 924 scored prompts; sigmoid of mean required log-odds; active iff q>0.5",
+    "fingerprint_status": "Local immutable snapshot recorded; provider fingerprint not applicable",
+    "response_record": "llm/qwen_forced_choice_responses.jsonl"
+  },
+  "cohort_notes": [
+    "Historical provenance is 9 initial + 7 length retries + 3 new schema-repair calls, not 9+3 alone. The two normally completed initial outputs also failed schema validation.",
+    "S18 (4/6 eligible), P19 (6/6), N20 (6/6), and V20 (9/12) are four distinct further sets; Q18 is a separate local instrument, not an API cohort.",
+    "Table B.8B Fresh Pro 2 is S18 pro_2 (q=.40), whereas the Section 7.10 active second Pro reply is N20 pro_2. Name both cohorts; there is no response-content contradiction.",
+    "V20 eight learned graphs for omitted stone->placement are 2 policies x 1 acquisition stream x 4 learned arms (projected N_paired, ES_paired, type_witness; persistent_soft N_witness), not 8 independent proposal samples.",
+    "Later API captures did not retain system_fingerprint; report unavailable rather than reuse the May fingerprint."
+  ],
+  "replay_note": "Recorded prompts, final responses, settings and snapshot metadata document the actual calls. Missing provider fingerprints and unspecified sampling defaults prevent a claim of exact provider replay. H2 comprises three new calls, not edited children of H0/H1. Reasoning traces and credentials are excluded."
+}

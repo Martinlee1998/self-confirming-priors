@@ -1,0 +1,150 @@
+[
+  {
+    "file": "001_compact.py",
+    "archive_member": "experiments/capacity/compact.py"
+  },
+  {
+    "file": "002_first_divergence.py",
+    "archive_member": "experiments/capacity/first_divergence.py"
+  },
+  {
+    "file": "003_graph_panel.py",
+    "archive_member": "experiments/capacity/graph_panel.py"
+  },
+  {
+    "file": "004_active_batch_v2.py",
+    "archive_member": "experiments/capacity/implementation/active_batch_v2.py"
+  },
+  {
+    "file": "005_reset_cache.py",
+    "archive_member": "experiments/capacity/implementation/reset_cache.py"
+  },
+  {
+    "file": "006_interpretation_grid.py",
+    "archive_member": "experiments/capacity/interpretation_grid.py"
+  },
+  {
+    "file": "007_parent_child.py",
+    "archive_member": "experiments/capacity/parent_child.py"
+  },
+  {
+    "file": "008_reduce.py",
+    "archive_member": "experiments/capacity/reduce.py"
+  },
+  {
+    "file": "009_script_graph.py",
+    "archive_member": "experiments/capacity/script_graph.py"
+  },
+  {
+    "file": "010_teacher.py",
+    "archive_member": "experiments/capacity/teacher.py"
+  },
+  {
+    "file": "011_run.py",
+    "archive_member": "experiments/request_timing/run.py"
+  },
+  {
+    "file": "012_fixed_actor.py",
+    "archive_member": "numerical_control/fixed_actor.py"
+  },
+  {
+    "file": "013_portable_bindings.py",
+    "archive_member": "numerical_control/portable_bindings.py"
+  },
+  {
+    "file": "014_run.py",
+    "archive_member": "numerical_control/run.py"
+  },
+  {
+    "file": "015_eval_selector22.py",
+    "archive_member": "runtime/compute/eval_selector22.py"
+  },
+  {
+    "file": "016_neural22.py",
+    "archive_member": "runtime/compute/neural22.py"
+  },
+  {
+    "file": "017_run.py",
+    "archive_member": "runtime/full22/run.py"
+  },
+  {
+    "file": "018_frontier.py",
+    "archive_member": "runtime/project/experiments/alpagd_rl/formal_20260810/oracle/frontier.py"
+  },
+  {
+    "file": "019_run_graph_recovery.py",
+    "archive_member": "runtime/project/experiments/alpagd_rl/formal_20260810/pc3_v11_graph_recovery/run_graph_recovery.py"
+  },
+  {
+    "file": "020_run_evidence_seeking.py",
+    "archive_member": "runtime/project/experiments/alpagd_rl/formal_20260810/pc3_v13_evidence_seeking/run_evidence_seeking.py"
+  },
+  {
+    "file": "021_model.py",
+    "archive_member": "runtime/project/experiments/alpagd_rl/formal_20260810/pc3_v9_observation_consistent/model.py"
+  },
+  {
+    "file": "022_observable.py",
+    "archive_member": "runtime/project/experiments/alpagd_rl/formal_20260810/pc3_v9_observation_consistent/observable.py"
+  },
+  {
+    "file": "023_planner.py",
+    "archive_member": "runtime/project/experiments/alpagd_rl/formal_20260810/q0_state_bank/planner.py"
+  },
+  {
+    "file": "024_schema.py",
+    "archive_member": "runtime/project/experiments/alpagd_rl/formal_20260810/q0_state_bank/schema.py"
+  },
+  {
+    "file": "025_memory.py",
+    "archive_member": "runtime/project/experiments/alpagd_rl/formal_20260810/training/memory.py"
+  },
+  {
+    "file": "026_models.py",
+    "archive_member": "runtime/project/experiments/alpagd_rl/formal_20260810/training/models.py"
+  },
+  {
+    "file": "027_audit_real_priors.py",
+    "archive_member": "runtime/project/revision_neucom_20261117/experiments/real_priors/audit_real_priors.py"
+  },
+  {
+    "file": "028_downstream_sensitivity.py",
+    "archive_member": "runtime/project/revision_neucom_20261117/experiments/real_priors/downstream_sensitivity.py"
+  },
+  {
+    "file": "029_planner_feasibility.py",
+    "archive_member": "runtime/project/revision_neucom_20261117/experiments/real_priors/planner_feasibility.py"
+  },
+  {
+    "file": "030_run_native_blind.py",
+    "archive_member": "runtime/project/revision_neucom_20261118_extension/experiments/native_blind/run_native_blind.py"
+  },
+  {
+    "file": "031_audit_capacity_coupling.py",
+    "archive_member": "verification/audit_capacity_coupling.py"
+  },
+  {
+    "file": "032_audit_capacity_graphs.py",
+    "archive_member": "verification/audit_capacity_graphs.py"
+  },
+  {
+    "file": "033_audit_native_increment.py",
+    "archive_member": "verification/audit_native_increment.py"
+  },
+  {
+    "file": "034_check_b_checkpoint_assets.py",
+    "archive_member": "verification/check_b_checkpoint_assets.py"
+  },
+  {
+    "file": "035_compare_B_control.py",
+    "archive_member": "verification/compare_B_control.py"
+  },
+  {
+    "file": "036_describe_B_complete.py",
+    "archive_member": "verification/describe_B_complete.py"
+  },
+  {
+    "file": "037_reproduce_b_offline.py",
+    "archive_member": "verification/reproduce_b_offline.py"
+  }
+]

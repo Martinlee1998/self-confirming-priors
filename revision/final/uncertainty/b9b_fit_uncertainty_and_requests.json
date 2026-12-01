@@ -1,0 +1,560 @@
+{
+  "enriched_": {
+    "N_paired-fixed:coverage": {
+      "mean": -0.80078125,
+      "ci95": [
+        -0.8955078125,
+        -0.732421875
+      ],
+      "unit_values": {
+        "enriched_42110001": -0.734375,
+        "enriched_42110002": -0.73046875,
+        "enriched_42110003": -0.94921875,
+        "enriched_42110004": -0.7890625
+      },
+      "independent_fit_clusters": 4,
+      "ordered_resamples": 256,
+      "method": "exact enumeration percentile controller cluster bootstrap"
+    },
+    "N_paired-fixed:placement": {
+      "mean": -0.2685546875,
+      "ci95": [
+        -0.2861328125,
+        -0.25390625
+      ],
+      "unit_values": {
+        "enriched_42110001": -0.25,
+        "enriched_42110002": -0.265625,
+        "enriched_42110003": -0.29296875,
+        "enriched_42110004": -0.265625
+      },
+      "independent_fit_clusters": 4,
+      "ordered_resamples": 256,
+      "method": "exact enumeration percentile controller cluster bootstrap"
+    },
+    "N_paired-fixed:cow": {
+      "mean": 0.0322265625,
+      "ci95": [
+        0.029296875,
+        0.03515625
+      ],
+      "unit_values": {
+        "enriched_42110001": 0.03515625,
+        "enriched_42110002": 0.03515625,
+        "enriched_42110003": 0.02734375,
+        "enriched_42110004": 0.03125
+      },
+      "independent_fit_clusters": 4,
+      "ordered_resamples": 256,
+      "method": "exact enumeration percentile controller cluster bootstrap"
+    },
+    "ES_paired-fixed:coverage": {
+      "mean": -0.34375,
+      "ci95": [
+        -0.619140625,
+        -0.068359375
+      ],
+      "unit_values": {
+        "enriched_42110001": 0.02734375,
+        "enriched_42110002": -0.73046875,
+        "enriched_42110003": -0.1640625,
+        "enriched_42110004": -0.5078125
+      },
+      "independent_fit_clusters": 4,
+      "ordered_resamples": 256,
+      "method": "exact enumeration percentile controller cluster bootstrap"
+    },
+    "ES_paired-fixed:placement": {
+      "mean": -0.0869140625,
+      "ci95": [
+        -0.154296875,
+        -0.01953125
+      ],
+      "unit_values": {
+        "enriched_42110001": -0.0078125,
+        "enriched_42110002": -0.1328125,
+        "enriched_42110003": -0.03125,
+        "enriched_42110004": -0.17578125
+      },
+      "independent_fit_clusters": 4,
+      "ordered_resamples": 256,
+      "method": "exact enumeration percentile controller cluster bootstrap"
+    },
+    "ES_paired-fixed:cow": {
+      "mean": 0.013671875,
+      "ci95": [
+        0.005859375,
+        0.025390625
+      ],
+      "unit_values": {
+        "enriched_42110001": 0.01171875,
+        "enriched_42110002": 0.0078125,
+        "enriched_42110003": 0.00390625,
+        "enriched_42110004": 0.03125
+      },
+      "independent_fit_clusters": 4,
+      "ordered_resamples": 256,
+      "method": "exact enumeration percentile controller cluster bootstrap"
+    }
+  },
+  "continued_": {
+    "N_paired-fixed:coverage": {
+      "mean": -0.8349609375,
+      "ci95": [
+        -1.0185546875,
+        -0.666015625
+      ],
+      "unit_values": {
+        "continued_42110001": -0.65625,
+        "continued_42110002": -1.1328125,
+        "continued_42110003": -0.875,
+        "continued_42110004": -0.67578125
+      },
+      "independent_fit_clusters": 4,
+      "ordered_resamples": 256,
+      "method": "exact enumeration percentile controller cluster bootstrap"
+    },
+    "N_paired-fixed:placement": {
+      "mean": -0.2763671875,
+      "ci95": [
+        -0.287109375,
+        -0.2607421875
+      ],
+      "unit_values": {
+        "continued_42110001": -0.25390625,
+        "continued_42110002": -0.28125,
+        "continued_42110003": -0.2890625,
+        "continued_42110004": -0.28125
+      },
+      "independent_fit_clusters": 4,
+      "ordered_resamples": 256,
+      "method": "exact enumeration percentile controller cluster bootstrap"
+    },
+    "N_paired-fixed:cow": {
+      "mean": 0.029296875,
+      "ci95": [
+        0.013671875,
+        0.044921875
+      ],
+      "unit_values": {
+        "continued_42110001": 0.0078125,
+        "continued_42110002": 0.0390625,
+        "continued_42110003": 0.01953125,
+        "continued_42110004": 0.05078125
+      },
+      "independent_fit_clusters": 4,
+      "ordered_resamples": 256,
+      "method": "exact enumeration percentile controller cluster bootstrap"
+    },
+    "ES_paired-fixed:coverage": {
+      "mean": -0.3896484375,
+      "ci95": [
+        -0.5791015625,
+        -0.15234375
+      ],
+      "unit_values": {
+        "continued_42110001": -0.64453125,
+        "continued_42110002": -0.4921875,
+        "continued_42110003": -0.0390625,
+        "continued_42110004": -0.3828125
+      },
+      "independent_fit_clusters": 4,
+      "ordered_resamples": 256,
+      "method": "exact enumeration percentile controller cluster bootstrap"
+    },
+    "ES_paired-fixed:placement": {
+      "mean": -0.1015625,
+      "ci95": [
+        -0.1640625,
+        -0.0390625
+      ],
+      "unit_values": {
+        "continued_42110001": -0.17578125,
+        "continued_42110002": -0.05859375,
+        "continued_42110003": -0.01953125,
+        "continued_42110004": -0.15234375
+      },
+      "independent_fit_clusters": 4,
+      "ordered_resamples": 256,
+      "method": "exact enumeration percentile controller cluster bootstrap"
+    },
+    "ES_paired-fixed:cow": {
+      "mean": 0.013671875,
+      "ci95": [
+        0.001953125,
+        0.0302734375
+      ],
+      "unit_values": {
+        "continued_42110001": 0.00390625,
+        "continued_42110002": 0.01171875,
+        "continued_42110003": 0.0,
+        "continued_42110004": 0.0390625
+      },
+      "independent_fit_clusters": 4,
+      "ordered_resamples": 256,
+      "method": "exact enumeration percentile controller cluster bootstrap"
+    }
+  },
+  "placement_counts": [
+    {
+      "phase": "acquisition",
+      "fit": "continued_42110001",
+      "arm": "ES_paired",
+      "budget": 64,
+      "episodes": 256,
+      "hits": 34,
+      "requests": 48
+    },
+    {
+      "phase": "acquisition",
+      "fit": "continued_42110001",
+      "arm": "N_paired",
+      "budget": 64,
+      "episodes": 256,
+      "hits": 40,
+      "requests": 61
+    },
+    {
+      "phase": "acquisition",
+      "fit": "continued_42110002",
+      "arm": "ES_paired",
+      "budget": 64,
+      "episodes": 256,
+      "hits": 32,
+      "requests": 52
+    },
+    {
+      "phase": "acquisition",
+      "fit": "continued_42110002",
+      "arm": "N_paired",
+      "budget": 64,
+      "episodes": 256,
+      "hits": 40,
+      "requests": 53
+    },
+    {
+      "phase": "acquisition",
+      "fit": "continued_42110003",
+      "arm": "ES_paired",
+      "budget": 64,
+      "episodes": 256,
+      "hits": 30,
+      "requests": 47
+    },
+    {
+      "phase": "acquisition",
+      "fit": "continued_42110003",
+      "arm": "N_paired",
+      "budget": 64,
+      "episodes": 256,
+      "hits": 40,
+      "requests": 61
+    },
+    {
+      "phase": "acquisition",
+      "fit": "continued_42110004",
+      "arm": "ES_paired",
+      "budget": 64,
+      "episodes": 256,
+      "hits": 34,
+      "requests": 51
+    },
+    {
+      "phase": "acquisition",
+      "fit": "continued_42110004",
+      "arm": "N_paired",
+      "budget": 64,
+      "episodes": 256,
+      "hits": 41,
+      "requests": 63
+    },
+    {
+      "phase": "acquisition",
+      "fit": "enriched_42110001",
+      "arm": "ES_paired",
+      "budget": 64,
+      "episodes": 256,
+      "hits": 32,
+      "requests": 52
+    },
+    {
+      "phase": "acquisition",
+      "fit": "enriched_42110001",
+      "arm": "N_paired",
+      "budget": 64,
+      "episodes": 256,
+      "hits": 40,
+      "requests": 65
+    },
+    {
+      "phase": "acquisition",
+      "fit": "enriched_42110002",
+      "arm": "ES_paired",
+      "budget": 64,
+      "episodes": 256,
+      "hits": 37,
+      "requests": 50
+    },
+    {
+      "phase": "acquisition",
+      "fit": "enriched_42110002",
+      "arm": "N_paired",
+      "budget": 64,
+      "episodes": 256,
+      "hits": 40,
+      "requests": 62
+    },
+    {
+      "phase": "acquisition",
+      "fit": "enriched_42110003",
+      "arm": "ES_paired",
+      "budget": 64,
+      "episodes": 256,
+      "hits": 26,
+      "requests": 46
+    },
+    {
+      "phase": "acquisition",
+      "fit": "enriched_42110003",
+      "arm": "N_paired",
+      "budget": 64,
+      "episodes": 256,
+      "hits": 40,
+      "requests": 52
+    },
+    {
+      "phase": "acquisition",
+      "fit": "enriched_42110004",
+      "arm": "ES_paired",
+      "budget": 64,
+      "episodes": 256,
+      "hits": 34,
+      "requests": 42
+    },
+    {
+      "phase": "acquisition",
+      "fit": "enriched_42110004",
+      "arm": "N_paired",
+      "budget": 64,
+      "episodes": 256,
+      "hits": 40,
+      "requests": 55
+    },
+    {
+      "phase": "evaluation",
+      "fit": "continued_42110001",
+      "arm": "ES_paired",
+      "budget": 64,
+      "episodes": 256,
+      "hits": 20,
+      "requests": 37
+    },
+    {
+      "phase": "evaluation",
+      "fit": "continued_42110001",
+      "arm": "N_paired",
+      "budget": 64,
+      "episodes": 256,
+      "hits": 0,
+      "requests": 0
+    },
+    {
+      "phase": "evaluation",
+      "fit": "continued_42110001",
+      "arm": "initial",
+      "budget": 0,
+      "episodes": 256,
+      "hits": 65,
+      "requests": 111
+    },
+    {
+      "phase": "evaluation",
+      "fit": "continued_42110002",
+      "arm": "ES_paired",
+      "budget": 64,
+      "episodes": 256,
+      "hits": 57,
+      "requests": 85
+    },
+    {
+      "phase": "evaluation",
+      "fit": "continued_42110002",
+      "arm": "N_paired",
+      "budget": 64,
+      "episodes": 256,
+      "hits": 0,
+      "requests": 0
+    },
+    {
+      "phase": "evaluation",
+      "fit": "continued_42110002",
+      "arm": "initial",
+      "budget": 0,
+      "episodes": 256,
+      "hits": 72,
+      "requests": 105
+    },
+    {
+      "phase": "evaluation",
+      "fit": "continued_42110003",
+      "arm": "ES_paired",
+      "budget": 64,
+      "episodes": 256,
+      "hits": 69,
+      "requests": 100
+    },
+    {
+      "phase": "evaluation",
+      "fit": "continued_42110003",
+      "arm": "N_paired",
+      "budget": 64,
+      "episodes": 256,
+      "hits": 0,
+      "requests": 0
+    },
+    {
+      "phase": "evaluation",
+      "fit": "continued_42110003",
+      "arm": "initial",
+      "budget": 0,
+      "episodes": 256,
+      "hits": 74,
+      "requests": 115
+    },
+    {
+      "phase": "evaluation",
+      "fit": "continued_42110004",
+      "arm": "ES_paired",
+      "budget": 64,
+      "episodes": 256,
+      "hits": 33,
+      "requests": 49
+    },
+    {
+      "phase": "evaluation",
+      "fit": "continued_42110004",
+      "arm": "N_paired",
+      "budget": 64,
+      "episodes": 256,
+      "hits": 0,
+      "requests": 0
+    },
+    {
+      "phase": "evaluation",
+      "fit": "continued_42110004",
+      "arm": "initial",
+      "budget": 0,
+      "episodes": 256,
+      "hits": 72,
+      "requests": 116
+    },
+    {
+      "phase": "evaluation",
+      "fit": "enriched_42110001",
+      "arm": "ES_paired",
+      "budget": 64,
+      "episodes": 256,
+      "hits": 63,
+      "requests": 96
+    },
+    {
+      "phase": "evaluation",
+      "fit": "enriched_42110001",
+      "arm": "N_paired",
+      "budget": 64,
+      "episodes": 256,
+      "hits": 1,
+      "requests": 1
+    },
+    {
+      "phase": "evaluation",
+      "fit": "enriched_42110001",
+      "arm": "initial",
+      "budget": 0,
+      "episodes": 256,
+      "hits": 65,
+      "requests": 111
+    },
+    {
+      "phase": "evaluation",
+      "fit": "enriched_42110002",
+      "arm": "ES_paired",
+      "budget": 64,
+      "episodes": 256,
+      "hits": 34,
+      "requests": 53
+    },
+    {
+      "phase": "evaluation",
+      "fit": "enriched_42110002",
+      "arm": "N_paired",
+      "budget": 64,
+      "episodes": 256,
+      "hits": 0,
+      "requests": 1
+    },
+    {
+      "phase": "evaluation",
+      "fit": "enriched_42110002",
+      "arm": "initial",
+      "budget": 0,
+      "episodes": 256,
+      "hits": 68,
+      "requests": 109
+    },
+    {
+      "phase": "evaluation",
+      "fit": "enriched_42110003",
+      "arm": "ES_paired",
+      "budget": 64,
+      "episodes": 256,
+      "hits": 67,
+      "requests": 96
+    },
+    {
+      "phase": "evaluation",
+      "fit": "enriched_42110003",
+      "arm": "N_paired",
+      "budget": 64,
+      "episodes": 256,
+      "hits": 0,
+      "requests": 0
+    },
+    {
+      "phase": "evaluation",
+      "fit": "enriched_42110003",
+      "arm": "initial",
+      "budget": 0,
+      "episodes": 256,
+      "hits": 75,
+      "requests": 116
+    },
+    {
+      "phase": "evaluation",
+      "fit": "enriched_42110004",
+      "arm": "ES_paired",
+      "budget": 64,
+      "episodes": 256,
+      "hits": 23,
+      "requests": 35
+    },
+    {
+      "phase": "evaluation",
+      "fit": "enriched_42110004",
+      "arm": "N_paired",
+      "budget": 64,
+      "episodes": 256,
+      "hits": 0,
+      "requests": 0
+    },
+    {
+      "phase": "evaluation",
+      "fit": "enriched_42110004",
+      "arm": "initial",
+      "budget": 0,
+      "episodes": 256,
+      "hits": 68,
+      "requests": 110
+    }
+  ]
+}

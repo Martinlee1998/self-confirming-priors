@@ -6,6 +6,12 @@ __pycache__/
 .env.*
 *_api_key*
 checkpoints/
+release_assets/
+reproduction_revision/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
 outputs/
 code/generated_figures/
 *.log

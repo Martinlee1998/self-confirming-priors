@@ -1,0 +1,156 @@
+{
+  "schema": 1,
+  "prepared": "2026-11-20",
+  "code_author": "Yanqi Li",
+  "repository": "https://github.com/Martinlee1998/self-confirming-priors",
+  "assets": [
+    {
+      "id": "original_revision",
+      "filename": "Original_revision_evidence_Nov17.zip",
+      "bytes": 6191308,
+      "sha256": "9e2353ce2e2d10bec81b61d8cc42d6c7e49cd92bc64244953e1cf2c12cd21ce5",
+      "role": "Earlier revision experiments",
+      "summaries": [
+        {
+          "file": "revision/results/original_revision/r3_final_analysis.json",
+          "archive_member": "revision_neucom_20261117/experiments/dtc/r3_final_analysis.json"
+        }
+      ]
+    },
+    {
+      "id": "extension",
+      "filename": "Extension_evidence_20261119_round2_complete.zip",
+      "bytes": 122966269,
+      "sha256": "00f736775ebf21c530c50f813183cde66a51a4abdcf240f8d2783f60bc23cb8e",
+      "role": "Extended training and controls",
+      "summaries": [
+        {
+          "file": "revision/results/extension/course_pairs.json",
+          "archive_member": "revision_neucom_20261118_extension/verification/controller_census/finalized/independent_ppo_2560/course_pairs.json"
+        }
+      ]
+    },
+    {
+      "id": "round2",
+      "filename": "Round2_evidence_20261119_release.zip",
+      "bytes": 86295613,
+      "sha256": "5987bf96d1098670141b7df39d665ac54807ac0ca0674efb7ae3337e278200b0",
+      "role": "Expanded-target and structural experiments",
+      "summaries": [
+        {
+          "file": "revision/results/round2/independent_mean_audit.json",
+          "archive_member": "revision_neucom_20261119_round2/compute/independent_mean_audit.json"
+        },
+        {
+          "file": "revision/results/round2/b7_direction_authoritative.json",
+          "archive_member": "revision_neucom_20261119_round2/verification/b7_direction_authoritative.json"
+        }
+      ]
+    },
+    {
+      "id": "round3",
+      "filename": "Round3_evidence_20261120.zip",
+      "bytes": 10974139,
+      "sha256": "38bf82cd0e8d5d9dbebabcd24c79f4e7ef196c5441d212944d73e622bcb0d6dd",
+      "role": "Matched comparators, natural omission and native types",
+      "summaries": [
+        {
+          "file": "revision/results/round3/natural_omission_root.json",
+          "archive_member": "revision_neucom_20261120_round3/verification/natural_omission_root.json"
+        },
+        {
+          "file": "revision/results/round3/matched_independent_root.json",
+          "archive_member": "revision_neucom_20261120_round3/verification/matched_independent_root.json"
+        },
+        {
+          "file": "revision/results/round3/complex_structures_root.json",
+          "archive_member": "revision_neucom_20261120_round3/verification/complex_structures_root.json"
+        },
+        {
+          "file": "revision/results/round3/native_types_closed_independent_root.json",
+          "archive_member": "revision_neucom_20261120_round3/verification/native_types_closed_independent_root.json"
+        }
+      ]
+    },
+    {
+      "id": "ae_original",
+      "filename": "Incremental_AE_native_20261120.zip",
+      "bytes": 93950151,
+      "sha256": "8d1f1b3fc8dd34af4ebab1c678dcb8dd8ff4b67ef2b49f7adb85e19b633f5470",
+      "role": "Historical A/E results; use ae_corrected for current estimates",
+      "summaries": []
+    },
+    {
+      "id": "bc_original",
+      "filename": "Incremental_BC_native_20261120.zip",
+      "bytes": 705301724,
+      "sha256": "c8c4d43fa0a359c2727fc3ad527d5f19791f0711bebe3b9fed0a10ab34e0e58c",
+      "role": "Current C request-order/development records; B estimates superseded by b_corrected",
+      "summaries": [
+        {
+          "file": "revision/results/bc_original/C_summary_independent_v2.json",
+          "archive_member": "verification/C_summary_independent_v2.json"
+        },
+        {
+          "file": "revision/results/bc_original/C_independent_final.json",
+          "archive_member": "verification/C_independent_final.json"
+        }
+      ]
+    },
+    {
+      "id": "d_timeout",
+      "filename": "Incremental_D_timeout_20261120_portable.zip",
+      "bytes": 95748520,
+      "sha256": "c39a3b2bab98e7db991a612f0a34203354d361d7c97eae55f832261a08a36314",
+      "role": "Current D timeout results and six policy weight exports",
+      "summaries": [
+        {
+          "file": "revision/results/d_timeout/descriptive_summary.json",
+          "archive_member": "timeout_validation/descriptive_summary.json"
+        },
+        {
+          "file": "revision/results/d_timeout/D_independent_final.json",
+          "archive_member": "verification/D_independent_final.json"
+        }
+      ]
+    },
+    {
+      "id": "ae_corrected",
+      "filename": "Incremental_AE_numerical_control_20261120.zip",
+      "bytes": 125750973,
+      "sha256": "ef47c3f4889c52d1e0c6a1e271e0a1380b19a02949e1b33ec3e5373644a03fed",
+      "role": "Current A/E fixed-width results; comparison summaries use corrected_primary",
+      "summaries": [
+        {
+          "file": "revision/results/ae_corrected/A_control_comparison.json",
+          "archive_member": "verification/A_control_comparison.json"
+        },
+        {
+          "file": "revision/results/ae_corrected/E_control_comparison.json",
+          "archive_member": "verification/E_control_comparison.json"
+        },
+        {
+          "file": "revision/results/ae_corrected/A_control_raw_description.json",
+          "archive_member": "verification/A_control_raw_description.json"
+        },
+        {
+          "file": "revision/results/ae_corrected/E_control_raw_description.json",
+          "archive_member": "verification/E_control_raw_description.json"
+        }
+      ]
+    },
+    {
+      "id": "b_corrected",
+      "filename": "Incremental_B_numerical_control_20261120.zip",
+      "bytes": 284570236,
+      "sha256": "afee626f433d4bdacc710f49c664ca780b5b6372df41701683d5947a0721deed",
+      "role": "Current B fixed-width results",
+      "summaries": [
+        {
+          "file": "revision/results/b_corrected/B_control_summary_independent.json",
+          "archive_member": "verification/B_control_summary_independent.json"
+        }
+      ]
+    }
+  ]
+}

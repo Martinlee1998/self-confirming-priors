@@ -1,0 +1,20 @@
+{
+  "call_key": "H0_initial/A_1",
+  "response_id": "b68c6334-fc47-483b-ad56-26036e6fc56d",
+  "finish_reason": "length",
+  "content": "",
+  "usage": {
+    "prompt_tokens": 1513,
+    "completion_tokens": 8192,
+    "total_tokens": 9705,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 8192
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 1513
+  },
+  "retained_raw_response_sha256": "sha256:ee4808122a9bd0192d766a3cfff4ce0dec1f05772b8992f73823b3612372f00f"
+}

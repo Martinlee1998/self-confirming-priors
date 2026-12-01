@@ -1,0 +1,1870 @@
+{
+  "passed": true,
+  "actors": [
+    2026081911,
+    2026081912,
+    2026081913,
+    2026081914,
+    29001101,
+    29001102
+  ],
+  "physical": {
+    "acq": 3840,
+    "eval": 9600
+  },
+  "actions": {
+    "acq": 609963,
+    "eval": 1587295
+  },
+  "matched_distinct_worlds": 280,
+  "cells": [
+    {
+      "actor": 2026081911,
+      "prior": "P1",
+      "stream": 401,
+      "arms": {
+        "N100": {
+          "repaired": "full",
+          "wrong_score": 0.1956521739130435,
+          "correct_score": 0.8043478260869565,
+          "whole_provider_equal_oracle": true,
+          "frozen_R": 0.55,
+          "evaluation_worlds": 100,
+          "acquisition_costs": {
+            "actions": 6843,
+            "challenge_windows": 0,
+            "challenge_actions": 0
+          }
+        },
+        "DTC100": {
+          "repaired": "full",
+          "wrong_score": 0.1875,
+          "correct_score": 0.8125,
+          "whole_provider_equal_oracle": true,
+          "frozen_R": 0.55,
+          "evaluation_worlds": 100,
+          "acquisition_costs": {
+            "actions": 7305,
+            "challenge_windows": 32,
+            "challenge_actions": 1837
+          }
+        },
+        "N1000": {
+          "repaired": "full",
+          "wrong_score": 0.21428571428571427,
+          "correct_score": 0.7857142857142857,
+          "whole_provider_equal_oracle": true,
+          "frozen_R": 0.546,
+          "evaluation_worlds": 100,
+          "acquisition_costs": {
+            "actions": 7475,
+            "challenge_windows": 0,
+            "challenge_actions": 0
+          }
+        },
+        "DTC1000": {
+          "repaired": "full",
+          "wrong_score": 0.21428571428571427,
+          "correct_score": 0.7857142857142857,
+          "whole_provider_equal_oracle": true,
+          "frozen_R": 0.546,
+          "evaluation_worlds": 100,
+          "acquisition_costs": {
+            "actions": 7475,
+            "challenge_windows": 0,
+            "challenge_actions": 0
+          }
+        }
+      },
+      "contrasts": {
+        "100": {
+          "delta_frozen_R": 0.0,
+          "extra_total_actions": 462,
+          "gross_challenge_actions": 1837,
+          "paired_map_wins": 0,
+          "paired_map_ties": 100,
+          "paired_map_losses": 0
+        },
+        "1000": {
+          "delta_frozen_R": 0.0,
+          "extra_total_actions": 0,
+          "gross_challenge_actions": 0,
+          "paired_map_wins": 0,
+          "paired_map_ties": 100,
+          "paired_map_losses": 0
+        }
+      }
+    },
+    {
+      "actor": 2026081911,
+      "prior": "P1",
+      "stream": 402,
+      "arms": {
+        "N100": {
+          "repaired": "full",
+          "wrong_score": 0.2,
+          "correct_score": 0.8,
+          "whole_provider_equal_oracle": true,
+          "frozen_R": 0.5379999999999999,
+          "evaluation_worlds": 100,
+          "acquisition_costs": {
+            "actions": 6196,
+            "challenge_windows": 0,
+            "challenge_actions": 0
+          }
+        },
+        "DTC100": {
+          "repaired": "full",
+          "wrong_score": 0.2,
+          "correct_score": 0.8,
+          "whole_provider_equal_oracle": true,
+          "frozen_R": 0.5379999999999999,
+          "evaluation_worlds": 100,
+          "acquisition_costs": {
+            "actions": 6618,
+            "challenge_windows": 30,
+            "challenge_actions": 1790
+          }
+        },
+        "N1000": {
+          "repaired": "full",
+          "wrong_score": 0.20930232558139536,
+          "correct_score": 0.7906976744186046,
+          "whole_provider_equal_oracle": true,
+          "frozen_R": 0.5379999999999999,
+          "evaluation_worlds": 100,
+          "acquisition_costs": {
+            "actions": 6271,
+            "challenge_windows": 0,
+            "challenge_actions": 0
+          }
+        },
+        "DTC1000": {
+          "repaired": "full",
+          "wrong_score": 0.20930232558139536,
+          "correct_score": 0.7906976744186046,
+          "whole_provider_equal_oracle": true,
+          "frozen_R": 0.5379999999999999,
+          "evaluation_worlds": 100,
+          "acquisition_costs": {
+            "actions": 6271,
+            "challenge_windows": 0,
+            "challenge_actions": 0
+          }
+        }
+      },
+      "contrasts": {
+        "100": {
+          "delta_frozen_R": 0.0,
+          "extra_total_actions": 422,
+          "gross_challenge_actions": 1790,
+          "paired_map_wins": 0,
+          "paired_map_ties": 100,
+          "paired_map_losses": 0
+        },
+        "1000": {
+          "delta_frozen_R": 0.0,
+          "extra_total_actions": 0,
+          "gross_challenge_actions": 0,
+          "paired_map_wins": 0,
+          "paired_map_ties": 100,
+          "paired_map_losses": 0
+        }
+      }
+    },
+    {
+      "actor": 2026081911,
+      "prior": "P2",
+      "stream": 401,
+      "arms": {
+        "N100": {
+          "repaired": "none",
+          "wrong_score": 0.9,
+          "correct_score": 0.1,
+          "whole_provider_equal_oracle": false,
+          "frozen_R": 0.20400000000000001,
+          "evaluation_worlds": 100,
+          "acquisition_costs": {
+            "actions": 6601,
+            "challenge_windows": 0,
+            "challenge_actions": 0
+          }
+        },
+        "DTC100": {
+          "repaired": "none",
+          "wrong_score": 0.6428571428571429,
+          "correct_score": 0.35714285714285715,
+          "whole_provider_equal_oracle": false,
+          "frozen_R": 0.20400000000000001,
+          "evaluation_worlds": 100,
+          "acquisition_costs": {
+            "actions": 6495,
+            "challenge_windows": 35,
+            "challenge_actions": 1967
+          }
+        },
+        "N1000": {
+          "repaired": "none",
+          "wrong_score": 0.9,
+          "correct_score": 0.1,
+          "whole_provider_equal_oracle": false,
+          "frozen_R": 0.20400000000000001,
+          "evaluation_worlds": 100,
+          "acquisition_costs": {
+            "actions": 6882,
+            "challenge_windows": 0,
+            "challenge_actions": 0
+          }
+        },
+        "DTC1000": {
+          "repaired": "none",
+          "wrong_score": 0.9,
+          "correct_score": 0.1,
+          "whole_provider_equal_oracle": false,
+          "frozen_R": 0.20400000000000001,
+          "evaluation_worlds": 100,
+          "acquisition_costs": {
+            "actions": 6882,
+            "challenge_windows": 0,
+            "challenge_actions": 0
+          }
+        }
+      },
+      "contrasts": {
+        "100": {
+          "delta_frozen_R": 0.0,
+          "extra_total_actions": -106,
+          "gross_challenge_actions": 1967,
+          "paired_map_wins": 0,
+          "paired_map_ties": 100,
+          "paired_map_losses": 0
+        },
+        "1000": {
+          "delta_frozen_R": 0.0,
+          "extra_total_actions": 0,
+          "gross_challenge_actions": 0,
+          "paired_map_wins": 0,
+          "paired_map_ties": 100,
+          "paired_map_losses": 0
+        }
+      }
+    },
+    {
+      "actor": 2026081911,
+      "prior": "P2",
+      "stream": 402,
+      "arms": {
+        "N100": {
+          "repaired": "none",
+          "wrong_score": 0.9,
+          "correct_score": 0.1,
+          "whole_provider_equal_oracle": false,
+          "frozen_R": 0.2,
+          "evaluation_worlds": 100,
+          "acquisition_costs": {
+            "actions": 6449,
+            "challenge_windows": 0,
+            "challenge_actions": 0
+          }
+        },
+        "DTC100": {
+          "repaired": "none",
+          "wrong_score": 0.6923076923076923,
+          "correct_score": 0.3076923076923077,
+          "whole_provider_equal_oracle": false,
+          "frozen_R": 0.2,
+          "evaluation_worlds": 100,
+          "acquisition_costs": {
+            "actions": 5984,
+            "challenge_windows": 33,
+            "challenge_actions": 1698
+          }
+        },
+        "N1000": {
+          "repaired": "none",
+          "wrong_score": 0.9,
+          "correct_score": 0.1,
+          "whole_provider_equal_oracle": false,
+          "frozen_R": 0.2,
+          "evaluation_worlds": 100,
+          "acquisition_costs": {
+            "actions": 6157,
+            "challenge_windows": 0,
+            "challenge_actions": 0
+          }
+        },
+        "DTC1000": {
+          "repaired": "none",
+          "wrong_score": 0.9,
+          "correct_score": 0.1,
+          "whole_provider_equal_oracle": false,
+          "frozen_R": 0.2,
+          "evaluation_worlds": 100,
+          "acquisition_costs": {
+            "actions": 6157,
+            "challenge_windows": 0,
+            "challenge_actions": 0
+          }
+        }
+      },
+      "contrasts": {
+        "100": {
+          "delta_frozen_R": 0.0,
+          "extra_total_actions": -465,
+          "gross_challenge_actions": 1698,
+          "paired_map_wins": 0,
+          "paired_map_ties": 100,
+          "paired_map_losses": 0
+        },
+        "1000": {
+          "delta_frozen_R": 0.0,
+          "extra_total_actions": 0,
+          "gross_challenge_actions": 0,
+          "paired_map_wins": 0,
+          "paired_map_ties": 100,
+          "paired_map_losses": 0
+        }
+      }
+    },
+    {
+      "actor": 2026081912,
+      "prior": "P1",
+      "stream": 401,
+      "arms": {
+        "N100": {
+          "repaired": "none",
+          "wrong_score": 0.8181818181818182,
+          "correct_score": 0.18181818181818182,
+          "whole_provider_equal_oracle": false,
+          "frozen_R": 0.008,
+          "evaluation_worlds": 100,
+          "acquisition_costs": {
+            "actions": 6395,
+            "challenge_windows": 0,
+            "challenge_actions": 0
+          }
+        },
+        "DTC100": {
+          "repaired": "full",
+          "wrong_score": 0.20454545454545456,
+          "correct_score": 0.7954545454545454,
+          "whole_provider_equal_oracle": true,
+          "frozen_R": 0.52,
+          "evaluation_worlds": 100,
+          "acquisition_costs": {
+            "actions": 6713,
+            "challenge_windows": 33,
+            "challenge_actions": 1601
+          }
+        },
+        "N1000": {
+          "repaired": "none",
+          "wrong_score": 0.8181818181818182,
+          "correct_score": 0.18181818181818182,
+          "whole_provider_equal_oracle": false,
+          "frozen_R": 0.008,
+          "evaluation_worlds": 100,
+          "acquisition_costs": {
+            "actions": 6496,
+            "challenge_windows": 0,
+            "challenge_actions": 0
+          }
+        },
+        "DTC1000": {
+          "repaired": "none",
+          "wrong_score": 0.8181818181818182,
+          "correct_score": 0.18181818181818182,
+          "whole_provider_equal_oracle": false,
+          "frozen_R": 0.008,
+          "evaluation_worlds": 100,
+          "acquisition_costs": {
+            "actions": 6496,
+            "challenge_windows": 0,
+            "challenge_actions": 0
+          }
+        }
+      },
+      "contrasts": {
+        "100": {
+          "delta_frozen_R": 0.512,
+          "extra_total_actions": 318,
+          "gross_challenge_actions": 1601,
+          "paired_map_wins": 99,
+          "paired_map_ties": 1,
+          "paired_map_losses": 0
+        },
+        "1000": {
+          "delta_frozen_R": 0.0,
+          "extra_total_actions": 0,
+          "gross_challenge_actions": 0,
+          "paired_map_wins": 0,
+          "paired_map_ties": 100,
+          "paired_map_losses": 0
+        }
+      }
+    },
+    {
+      "actor": 2026081912,
+      "prior": "P1",
+      "stream": 402,
+      "arms": {
+        "N100": {
+          "repaired": "none",
+          "wrong_score": 0.9,
+          "correct_score": 0.1,
+          "whole_provider_equal_oracle": false,
+          "frozen_R": 0.012,
+          "evaluation_worlds": 100,
+          "acquisition_costs": {
+            "actions": 5578,
+            "challenge_windows": 0,
+            "challenge_actions": 0
+          }
+        },
+        "DTC100": {
+          "repaired": "full",
+          "wrong_score": 0.2,
+          "correct_score": 0.8,
+          "whole_provider_equal_oracle": true,
+          "frozen_R": 0.52,
+          "evaluation_worlds": 100,
+          "acquisition_costs": {
+            "actions": 5898,
+            "challenge_windows": 32,
+            "challenge_actions": 1216
+          }
+        },
+        "N1000": {
+          "repaired": "none",
+          "wrong_score": 0.9,
+          "correct_score": 0.1,
+          "whole_provider_equal_oracle": false,
+          "frozen_R": 0.01,
+          "evaluation_worlds": 100,
+          "acquisition_costs": {
+            "actions": 5634,
+            "challenge_windows": 0,
+            "challenge_actions": 0
+          }
+        },
+        "DTC1000": {
+          "repaired": "none",
+          "wrong_score": 0.9,
+          "correct_score": 0.1,
+          "whole_provider_equal_oracle": false,
+          "frozen_R": 0.01,
+          "evaluation_worlds": 100,
+          "acquisition_costs": {
+            "actions": 5634,
+            "challenge_windows": 0,
+            "challenge_actions": 0
+          }
+        }
+      },
+      "contrasts": {
+        "100": {
+          "delta_frozen_R": 0.508,
+          "extra_total_actions": 320,
+          "gross_challenge_actions": 1216,
+          "paired_map_wins": 99,
+          "paired_map_ties": 1,
+          "paired_map_losses": 0
+        },
+        "1000": {
+          "delta_frozen_R": 0.0,
+          "extra_total_actions": 0,
+          "gross_challenge_actions": 0,
+          "paired_map_wins": 0,
+          "paired_map_ties": 100,
+          "paired_map_losses": 0
+        }
+      }
+    },
+    {
+      "actor": 2026081912,
+      "prior": "P2",
+      "stream": 401,
+      "arms": {
+        "N100": {
+          "repaired": "none",
+          "wrong_score": 0.9,
+          "correct_score": 0.1,
+          "whole_provider_equal_oracle": false,
+          "frozen_R": 0.2,
+          "evaluation_worlds": 100,
+          "acquisition_costs": {
+            "actions": 6916,
+            "challenge_windows": 0,
+            "challenge_actions": 0
+          }
+        },
+        "DTC100": {
+          "repaired": "none",
+          "wrong_score": 0.8181818181818182,
+          "correct_score": 0.18181818181818182,
+          "whole_provider_equal_oracle": false,
+          "frozen_R": 0.2,
+          "evaluation_worlds": 100,
+          "acquisition_costs": {
+            "actions": 6726,
+            "challenge_windows": 40,
+            "challenge_actions": 2027
+          }
+        },
+        "N1000": {
+          "repaired": "none",
+          "wrong_score": 0.9,
+          "correct_score": 0.1,
+          "whole_provider_equal_oracle": false,
+          "frozen_R": 0.2,
+          "evaluation_worlds": 100,
+          "acquisition_costs": {
+            "actions": 7026,
+            "challenge_windows": 0,
+            "challenge_actions": 0
+          }
+        },
+        "DTC1000": {
+          "repaired": "none",
+          "wrong_score": 0.9,
+          "correct_score": 0.1,
+          "whole_provider_equal_oracle": false,
+          "frozen_R": 0.2,
+          "evaluation_worlds": 100,
+          "acquisition_costs": {
+            "actions": 7026,
+            "challenge_windows": 0,
+            "challenge_actions": 0
+          }
+        }
+      },
+      "contrasts": {
+        "100": {
+          "delta_frozen_R": 0.0,
+          "extra_total_actions": -190,
+          "gross_challenge_actions": 2027,
+          "paired_map_wins": 0,
+          "paired_map_ties": 100,
+          "paired_map_losses": 0
+        },
+        "1000": {
+          "delta_frozen_R": 0.0,
+          "extra_total_actions": 0,
+          "gross_challenge_actions": 0,
+          "paired_map_wins": 0,
+          "paired_map_ties": 100,
+          "paired_map_losses": 0
+        }
+      }
+    },
+    {
+      "actor": 2026081912,
+      "prior": "P2",
+      "stream": 402,
+      "arms": {
+        "N100": {
+          "repaired": "none",
+          "wrong_score": 0.9,
+          "correct_score": 0.1,
+          "whole_provider_equal_oracle": false,
+          "frozen_R": 0.20400000000000001,
+          "evaluation_worlds": 100,
+          "acquisition_costs": {
+            "actions": 6360,
+            "challenge_windows": 0,
+            "challenge_actions": 0
+          }
+        },
+        "DTC100": {
+          "repaired": "none",
+          "wrong_score": 0.9,
+          "correct_score": 0.1,
+          "whole_provider_equal_oracle": false,
+          "frozen_R": 0.20400000000000001,
+          "evaluation_worlds": 100,
+          "acquisition_costs": {
+            "actions": 6400,
+            "challenge_windows": 36,
+            "challenge_actions": 2215
+          }
+        },
+        "N1000": {
+          "repaired": "none",
+          "wrong_score": 0.9,
+          "correct_score": 0.1,
+          "whole_provider_equal_oracle": false,
+          "frozen_R": 0.20200000000000004,
+          "evaluation_worlds": 100,
+          "acquisition_costs": {
+            "actions": 6256,
+            "challenge_windows": 0,
+            "challenge_actions": 0
+          }
+        },
+        "DTC1000": {
+          "repaired": "none",
+          "wrong_score": 0.9,
+          "correct_score": 0.1,
+          "whole_provider_equal_oracle": false,
+          "frozen_R": 0.20200000000000004,
+          "evaluation_worlds": 100,
+          "acquisition_costs": {
+            "actions": 6256,
+            "challenge_windows": 0,
+            "challenge_actions": 0
+          }
+        }
+      },
+      "contrasts": {
+        "100": {
+          "delta_frozen_R": 0.0,
+          "extra_total_actions": 40,
+          "gross_challenge_actions": 2215,
+          "paired_map_wins": 0,
+          "paired_map_ties": 100,
+          "paired_map_losses": 0
+        },
+        "1000": {
+          "delta_frozen_R": 0.0,
+          "extra_total_actions": 0,
+          "gross_challenge_actions": 0,
+          "paired_map_wins": 0,
+          "paired_map_ties": 100,
+          "paired_map_losses": 0
+        }
+      }
+    },
+    {
+      "actor": 2026081913,
+      "prior": "P1",
+      "stream": 401,
+      "arms": {
+        "N100": {
+          "repaired": "full",
+          "wrong_score": 0.20930232558139536,
+          "correct_score": 0.7906976744186046,
+          "whole_provider_equal_oracle": true,
+          "frozen_R": 0.524,
+          "evaluation_worlds": 100,
+          "acquisition_costs": {
+            "actions": 7089,
+            "challenge_windows": 0,
+            "challenge_actions": 0
+          }
+        },
+        "DTC100": {
+          "repaired": "full",
+          "wrong_score": 0.20454545454545456,
+          "correct_score": 0.7954545454545454,
+          "whole_provider_equal_oracle": true,
+          "frozen_R": 0.524,
+          "evaluation_worlds": 100,
+          "acquisition_costs": {
+            "actions": 7016,
+            "challenge_windows": 28,
+            "challenge_actions": 1753
+          }
+        },
+        "N1000": {
+          "repaired": "full",
+          "wrong_score": 0.21951219512195122,
+          "correct_score": 0.7804878048780488,
+          "whole_provider_equal_oracle": true,
+          "frozen_R": 0.528,
+          "evaluation_worlds": 100,
+          "acquisition_costs": {
+            "actions": 7080,
+            "challenge_windows": 0,
+            "challenge_actions": 0
+          }
+        },
+        "DTC1000": {
+          "repaired": "full",
+          "wrong_score": 0.21951219512195122,
+          "correct_score": 0.7804878048780488,
+          "whole_provider_equal_oracle": true,
+          "frozen_R": 0.528,
+          "evaluation_worlds": 100,
+          "acquisition_costs": {
+            "actions": 7080,
+            "challenge_windows": 0,
+            "challenge_actions": 0
+          }
+        }
+      },
+      "contrasts": {
+        "100": {
+          "delta_frozen_R": 0.0,
+          "extra_total_actions": -73,
+          "gross_challenge_actions": 1753,
+          "paired_map_wins": 0,
+          "paired_map_ties": 100,
+          "paired_map_losses": 0
+        },
+        "1000": {
+          "delta_frozen_R": 0.0,
+          "extra_total_actions": 0,
+          "gross_challenge_actions": 0,
+          "paired_map_wins": 0,
+          "paired_map_ties": 100,
+          "paired_map_losses": 0
+        }
+      }
+    },
+    {
+      "actor": 2026081913,
+      "prior": "P1",
+      "stream": 402,
+      "arms": {
+        "N100": {
+          "repaired": "full",
+          "wrong_score": 0.20930232558139536,
+          "correct_score": 0.7906976744186046,
+          "whole_provider_equal_oracle": true,
+          "frozen_R": 0.562,
+          "evaluation_worlds": 100,
+          "acquisition_costs": {
+            "actions": 7296,
+            "challenge_windows": 0,
+            "challenge_actions": 0
+          }
+        },
+        "DTC100": {
+          "repaired": "full",
+          "wrong_score": 0.20930232558139536,
+          "correct_score": 0.7906976744186046,
+          "whole_provider_equal_oracle": true,
+          "frozen_R": 0.562,
+          "evaluation_worlds": 100,
+          "acquisition_costs": {
+            "actions": 7220,
+            "challenge_windows": 39,
+            "challenge_actions": 1745
+          }
+        },
+        "N1000": {
+          "repaired": "full",
+          "wrong_score": 0.21428571428571427,
+          "correct_score": 0.7857142857142857,
+          "whole_provider_equal_oracle": true,
+          "frozen_R": 0.562,
+          "evaluation_worlds": 100,
+          "acquisition_costs": {
+            "actions": 7305,
+            "challenge_windows": 0,
+            "challenge_actions": 0
+          }
+        },
+        "DTC1000": {
+          "repaired": "full",
+          "wrong_score": 0.21428571428571427,
+          "correct_score": 0.7857142857142857,
+          "whole_provider_equal_oracle": true,
+          "frozen_R": 0.562,
+          "evaluation_worlds": 100,
+          "acquisition_costs": {
+            "actions": 7305,
+            "challenge_windows": 0,
+            "challenge_actions": 0
+          }
+        }
+      },
+      "contrasts": {
+        "100": {
+          "delta_frozen_R": 0.0,
+          "extra_total_actions": -76,
+          "gross_challenge_actions": 1745,
+          "paired_map_wins": 0,
+          "paired_map_ties": 100,
+          "paired_map_losses": 0
+        },
+        "1000": {
+          "delta_frozen_R": 0.0,
+          "extra_total_actions": 0,
+          "gross_challenge_actions": 0,
+          "paired_map_wins": 0,
+          "paired_map_ties": 100,
+          "paired_map_losses": 0
+        }
+      }
+    },
+    {
+      "actor": 2026081913,
+      "prior": "P2",
+      "stream": 401,
+      "arms": {
+        "N100": {
+          "repaired": "none",
+          "wrong_score": 0.9,
+          "correct_score": 0.1,
+          "whole_provider_equal_oracle": false,
+          "frozen_R": 0.2,
+          "evaluation_worlds": 100,
+          "acquisition_costs": {
+            "actions": 7274,
+            "challenge_windows": 0,
+            "challenge_actions": 0
+          }
+        },
+        "DTC100": {
+          "repaired": "none",
+          "wrong_score": 0.9,
+          "correct_score": 0.1,
+          "whole_provider_equal_oracle": false,
+          "frozen_R": 0.2,
+          "evaluation_worlds": 100,
+          "acquisition_costs": {
+            "actions": 7333,
+            "challenge_windows": 42,
+            "challenge_actions": 2721
+          }
+        },
+        "N1000": {
+          "repaired": "none",
+          "wrong_score": 0.9,
+          "correct_score": 0.1,
+          "whole_provider_equal_oracle": false,
+          "frozen_R": 0.2,
+          "evaluation_worlds": 100,
+          "acquisition_costs": {
+            "actions": 7213,
+            "challenge_windows": 0,
+            "challenge_actions": 0
+          }
+        },
+        "DTC1000": {
+          "repaired": "none",
+          "wrong_score": 0.9,
+          "correct_score": 0.1,
+          "whole_provider_equal_oracle": false,
+          "frozen_R": 0.2,
+          "evaluation_worlds": 100,
+          "acquisition_costs": {
+            "actions": 7213,
+            "challenge_windows": 0,
+            "challenge_actions": 0
+          }
+        }
+      },
+      "contrasts": {
+        "100": {
+          "delta_frozen_R": 0.0,
+          "extra_total_actions": 59,
+          "gross_challenge_actions": 2721,
+          "paired_map_wins": 0,
+          "paired_map_ties": 100,
+          "paired_map_losses": 0
+        },
+        "1000": {
+          "delta_frozen_R": 0.0,
+          "extra_total_actions": 0,
+          "gross_challenge_actions": 0,
+          "paired_map_wins": 0,
+          "paired_map_ties": 100,
+          "paired_map_losses": 0
+        }
+      }
+    },
+    {
+      "actor": 2026081913,
+      "prior": "P2",
+      "stream": 402,
+      "arms": {
+        "N100": {
+          "repaired": "none",
+          "wrong_score": 0.9,
+          "correct_score": 0.1,
+          "whole_provider_equal_oracle": false,
+          "frozen_R": 0.2,
+          "evaluation_worlds": 100,
+          "acquisition_costs": {
+            "actions": 6238,
+            "challenge_windows": 0,
+            "challenge_actions": 0
+          }
+        },
+        "DTC100": {
+          "repaired": "none",
+          "wrong_score": 0.6923076923076923,
+          "correct_score": 0.3076923076923077,
+          "whole_provider_equal_oracle": false,
+          "frozen_R": 0.2,
+          "evaluation_worlds": 100,
+          "acquisition_costs": {
+            "actions": 5616,
+            "challenge_windows": 32,
+            "challenge_actions": 1700
+          }
+        },
+        "N1000": {
+          "repaired": "none",
+          "wrong_score": 0.9,
+          "correct_score": 0.1,
+          "whole_provider_equal_oracle": false,
+          "frozen_R": 0.2,
+          "evaluation_worlds": 100,
+          "acquisition_costs": {
+            "actions": 5913,
+            "challenge_windows": 0,
+            "challenge_actions": 0
+          }
+        },
+        "DTC1000": {
+          "repaired": "none",
+          "wrong_score": 0.9,
+          "correct_score": 0.1,
+          "whole_provider_equal_oracle": false,
+          "frozen_R": 0.2,
+          "evaluation_worlds": 100,
+          "acquisition_costs": {
+            "actions": 5913,
+            "challenge_windows": 0,
+            "challenge_actions": 0
+          }
+        }
+      },
+      "contrasts": {
+        "100": {
+          "delta_frozen_R": 0.0,
+          "extra_total_actions": -622,
+          "gross_challenge_actions": 1700,
+          "paired_map_wins": 0,
+          "paired_map_ties": 100,
+          "paired_map_losses": 0
+        },
+        "1000": {
+          "delta_frozen_R": 0.0,
+          "extra_total_actions": 0,
+          "gross_challenge_actions": 0,
+          "paired_map_wins": 0,
+          "paired_map_ties": 100,
+          "paired_map_losses": 0
+        }
+      }
+    },
+    {
+      "actor": 2026081914,
+      "prior": "P1",
+      "stream": 401,
+      "arms": {
+        "N100": {
+          "repaired": "none",
+          "wrong_score": 0.5294117647058824,
+          "correct_score": 0.47058823529411764,
+          "whole_provider_equal_oracle": false,
+          "frozen_R": 0.11,
+          "evaluation_worlds": 100,
+          "acquisition_costs": {
+            "actions": 6502,
+            "challenge_windows": 0,
+            "challenge_actions": 0
+          }
+        },
+        "DTC100": {
+          "repaired": "full",
+          "wrong_score": 0.20930232558139536,
+          "correct_score": 0.7906976744186046,
+          "whole_provider_equal_oracle": true,
+          "frozen_R": 0.54,
+          "evaluation_worlds": 100,
+          "acquisition_costs": {
+            "actions": 6765,
+            "challenge_windows": 37,
+            "challenge_actions": 1961
+          }
+        },
+        "N1000": {
+          "repaired": "full",
+          "wrong_score": 0.42857142857142855,
+          "correct_score": 0.5714285714285714,
+          "whole_provider_equal_oracle": true,
+          "frozen_R": 0.5379999999999999,
+          "evaluation_worlds": 100,
+          "acquisition_costs": {
+            "actions": 6532,
+            "challenge_windows": 0,
+            "challenge_actions": 0
+          }
+        },
+        "DTC1000": {
+          "repaired": "full",
+          "wrong_score": 0.42857142857142855,
+          "correct_score": 0.5714285714285714,
+          "whole_provider_equal_oracle": true,
+          "frozen_R": 0.5379999999999999,
+          "evaluation_worlds": 100,
+          "acquisition_costs": {
+            "actions": 6532,
+            "challenge_windows": 0,
+            "challenge_actions": 0
+          }
+        }
+      },
+      "contrasts": {
+        "100": {
+          "delta_frozen_R": 0.43,
+          "extra_total_actions": 263,
+          "gross_challenge_actions": 1961,
+          "paired_map_wins": 86,
+          "paired_map_ties": 9,
+          "paired_map_losses": 5
+        },
+        "1000": {
+          "delta_frozen_R": 0.0,
+          "extra_total_actions": 0,
+          "gross_challenge_actions": 0,
+          "paired_map_wins": 0,
+          "paired_map_ties": 100,
+          "paired_map_losses": 0
+        }
+      }
+    },
+    {
+      "actor": 2026081914,
+      "prior": "P1",
+      "stream": 402,
+      "arms": {
+        "N100": {
+          "repaired": "none",
+          "wrong_score": 0.6428571428571429,
+          "correct_score": 0.35714285714285715,
+          "whole_provider_equal_oracle": false,
+          "frozen_R": 0.098,
+          "evaluation_worlds": 100,
+          "acquisition_costs": {
+            "actions": 5596,
+            "challenge_windows": 0,
+            "challenge_actions": 0
+          }
+        },
+        "DTC100": {
+          "repaired": "full",
+          "wrong_score": 0.2,
+          "correct_score": 0.8,
+          "whole_provider_equal_oracle": true,
+          "frozen_R": 0.536,
+          "evaluation_worlds": 100,
+          "acquisition_costs": {
+            "actions": 6106,
+            "challenge_windows": 32,
+            "challenge_actions": 1448
+          }
+        },
+        "N1000": {
+          "repaired": "none",
+          "wrong_score": 0.6428571428571429,
+          "correct_score": 0.35714285714285715,
+          "whole_provider_equal_oracle": false,
+          "frozen_R": 0.094,
+          "evaluation_worlds": 100,
+          "acquisition_costs": {
+            "actions": 5615,
+            "challenge_windows": 0,
+            "challenge_actions": 0
+          }
+        },
+        "DTC1000": {
+          "repaired": "none",
+          "wrong_score": 0.6428571428571429,
+          "correct_score": 0.35714285714285715,
+          "whole_provider_equal_oracle": false,
+          "frozen_R": 0.094,
+          "evaluation_worlds": 100,
+          "acquisition_costs": {
+            "actions": 5615,
+            "challenge_windows": 0,
+            "challenge_actions": 0
+          }
+        }
+      },
+      "contrasts": {
+        "100": {
+          "delta_frozen_R": 0.43799999999999994,
+          "extra_total_actions": 510,
+          "gross_challenge_actions": 1448,
+          "paired_map_wins": 84,
+          "paired_map_ties": 15,
+          "paired_map_losses": 1
+        },
+        "1000": {
+          "delta_frozen_R": 0.0,
+          "extra_total_actions": 0,
+          "gross_challenge_actions": 0,
+          "paired_map_wins": 0,
+          "paired_map_ties": 100,
+          "paired_map_losses": 0
+        }
+      }
+    },
+    {
+      "actor": 2026081914,
+      "prior": "P2",
+      "stream": 401,
+      "arms": {
+        "N100": {
+          "repaired": "none",
+          "wrong_score": 0.8181818181818182,
+          "correct_score": 0.18181818181818182,
+          "whole_provider_equal_oracle": false,
+          "frozen_R": 0.2,
+          "evaluation_worlds": 100,
+          "acquisition_costs": {
+            "actions": 6668,
+            "challenge_windows": 0,
+            "challenge_actions": 0
+          }
+        },
+        "DTC100": {
+          "repaired": "none",
+          "wrong_score": 0.75,
+          "correct_score": 0.25,
+          "whole_provider_equal_oracle": false,
+          "frozen_R": 0.2,
+          "evaluation_worlds": 100,
+          "acquisition_costs": {
+            "actions": 6280,
+            "challenge_windows": 34,
+            "challenge_actions": 2069
+          }
+        },
+        "N1000": {
+          "repaired": "none",
+          "wrong_score": 0.8181818181818182,
+          "correct_score": 0.18181818181818182,
+          "whole_provider_equal_oracle": false,
+          "frozen_R": 0.2,
+          "evaluation_worlds": 100,
+          "acquisition_costs": {
+            "actions": 6747,
+            "challenge_windows": 0,
+            "challenge_actions": 0
+          }
+        },
+        "DTC1000": {
+          "repaired": "none",
+          "wrong_score": 0.8181818181818182,
+          "correct_score": 0.18181818181818182,
+          "whole_provider_equal_oracle": false,
+          "frozen_R": 0.2,
+          "evaluation_worlds": 100,
+          "acquisition_costs": {
+            "actions": 6747,
+            "challenge_windows": 0,
+            "challenge_actions": 0
+          }
+        }
+      },
+      "contrasts": {
+        "100": {
+          "delta_frozen_R": 0.0,
+          "extra_total_actions": -388,
+          "gross_challenge_actions": 2069,
+          "paired_map_wins": 0,
+          "paired_map_ties": 100,
+          "paired_map_losses": 0
+        },
+        "1000": {
+          "delta_frozen_R": 0.0,
+          "extra_total_actions": 0,
+          "gross_challenge_actions": 0,
+          "paired_map_wins": 0,
+          "paired_map_ties": 100,
+          "paired_map_losses": 0
+        }
+      }
+    },
+    {
+      "actor": 2026081914,
+      "prior": "P2",
+      "stream": 402,
+      "arms": {
+        "N100": {
+          "repaired": "none",
+          "wrong_score": 0.9,
+          "correct_score": 0.1,
+          "whole_provider_equal_oracle": false,
+          "frozen_R": 0.2,
+          "evaluation_worlds": 100,
+          "acquisition_costs": {
+            "actions": 6159,
+            "challenge_windows": 0,
+            "challenge_actions": 0
+          }
+        },
+        "DTC100": {
+          "repaired": "none",
+          "wrong_score": 0.8181818181818182,
+          "correct_score": 0.18181818181818182,
+          "whole_provider_equal_oracle": false,
+          "frozen_R": 0.2,
+          "evaluation_worlds": 100,
+          "acquisition_costs": {
+            "actions": 5701,
+            "challenge_windows": 31,
+            "challenge_actions": 1792
+          }
+        },
+        "N1000": {
+          "repaired": "none",
+          "wrong_score": 0.9,
+          "correct_score": 0.1,
+          "whole_provider_equal_oracle": false,
+          "frozen_R": 0.2,
+          "evaluation_worlds": 100,
+          "acquisition_costs": {
+            "actions": 5775,
+            "challenge_windows": 0,
+            "challenge_actions": 0
+          }
+        },
+        "DTC1000": {
+          "repaired": "none",
+          "wrong_score": 0.9,
+          "correct_score": 0.1,
+          "whole_provider_equal_oracle": false,
+          "frozen_R": 0.2,
+          "evaluation_worlds": 100,
+          "acquisition_costs": {
+            "actions": 5775,
+            "challenge_windows": 0,
+            "challenge_actions": 0
+          }
+        }
+      },
+      "contrasts": {
+        "100": {
+          "delta_frozen_R": 0.0,
+          "extra_total_actions": -458,
+          "gross_challenge_actions": 1792,
+          "paired_map_wins": 0,
+          "paired_map_ties": 100,
+          "paired_map_losses": 0
+        },
+        "1000": {
+          "delta_frozen_R": 0.0,
+          "extra_total_actions": 0,
+          "gross_challenge_actions": 0,
+          "paired_map_wins": 0,
+          "paired_map_ties": 100,
+          "paired_map_losses": 0
+        }
+      }
+    },
+    {
+      "actor": 29001101,
+      "prior": "P1",
+      "stream": 401,
+      "arms": {
+        "N100": {
+          "repaired": "none",
+          "wrong_score": 0.9,
+          "correct_score": 0.1,
+          "whole_provider_equal_oracle": false,
+          "frozen_R": 0.01,
+          "evaluation_worlds": 100,
+          "acquisition_costs": {
+            "actions": 6116,
+            "challenge_windows": 0,
+            "challenge_actions": 0
+          }
+        },
+        "DTC100": {
+          "repaired": "full",
+          "wrong_score": 0.18,
+          "correct_score": 0.82,
+          "whole_provider_equal_oracle": true,
+          "frozen_R": 0.716,
+          "evaluation_worlds": 100,
+          "acquisition_costs": {
+            "actions": 5954,
+            "challenge_windows": 18,
+            "challenge_actions": 633
+          }
+        },
+        "N1000": {
+          "repaired": "none",
+          "wrong_score": 0.9,
+          "correct_score": 0.1,
+          "whole_provider_equal_oracle": false,
+          "frozen_R": 0.01,
+          "evaluation_worlds": 100,
+          "acquisition_costs": {
+            "actions": 6116,
+            "challenge_windows": 0,
+            "challenge_actions": 0
+          }
+        },
+        "DTC1000": {
+          "repaired": "none",
+          "wrong_score": 0.9,
+          "correct_score": 0.1,
+          "whole_provider_equal_oracle": false,
+          "frozen_R": 0.01,
+          "evaluation_worlds": 100,
+          "acquisition_costs": {
+            "actions": 6116,
+            "challenge_windows": 0,
+            "challenge_actions": 0
+          }
+        }
+      },
+      "contrasts": {
+        "100": {
+          "delta_frozen_R": 0.706,
+          "extra_total_actions": -162,
+          "gross_challenge_actions": 633,
+          "paired_map_wins": 98,
+          "paired_map_ties": 1,
+          "paired_map_losses": 1
+        },
+        "1000": {
+          "delta_frozen_R": 0.0,
+          "extra_total_actions": 0,
+          "gross_challenge_actions": 0,
+          "paired_map_wins": 0,
+          "paired_map_ties": 100,
+          "paired_map_losses": 0
+        }
+      }
+    },
+    {
+      "actor": 29001101,
+      "prior": "P1",
+      "stream": 402,
+      "arms": {
+        "N100": {
+          "repaired": "none",
+          "wrong_score": 0.9,
+          "correct_score": 0.1,
+          "whole_provider_equal_oracle": false,
+          "frozen_R": 0.0,
+          "evaluation_worlds": 100,
+          "acquisition_costs": {
+            "actions": 5173,
+            "challenge_windows": 0,
+            "challenge_actions": 0
+          }
+        },
+        "DTC100": {
+          "repaired": "full",
+          "wrong_score": 0.1956521739130435,
+          "correct_score": 0.8043478260869565,
+          "whole_provider_equal_oracle": true,
+          "frozen_R": 0.768,
+          "evaluation_worlds": 100,
+          "acquisition_costs": {
+            "actions": 5715,
+            "challenge_windows": 17,
+            "challenge_actions": 514
+          }
+        },
+        "N1000": {
+          "repaired": "none",
+          "wrong_score": 0.9,
+          "correct_score": 0.1,
+          "whole_provider_equal_oracle": false,
+          "frozen_R": 0.0,
+          "evaluation_worlds": 100,
+          "acquisition_costs": {
+            "actions": 5173,
+            "challenge_windows": 0,
+            "challenge_actions": 0
+          }
+        },
+        "DTC1000": {
+          "repaired": "none",
+          "wrong_score": 0.9,
+          "correct_score": 0.1,
+          "whole_provider_equal_oracle": false,
+          "frozen_R": 0.0,
+          "evaluation_worlds": 100,
+          "acquisition_costs": {
+            "actions": 5173,
+            "challenge_windows": 0,
+            "challenge_actions": 0
+          }
+        }
+      },
+      "contrasts": {
+        "100": {
+          "delta_frozen_R": 0.768,
+          "extra_total_actions": 542,
+          "gross_challenge_actions": 514,
+          "paired_map_wins": 100,
+          "paired_map_ties": 0,
+          "paired_map_losses": 0
+        },
+        "1000": {
+          "delta_frozen_R": 0.0,
+          "extra_total_actions": 0,
+          "gross_challenge_actions": 0,
+          "paired_map_wins": 0,
+          "paired_map_ties": 100,
+          "paired_map_losses": 0
+        }
+      }
+    },
+    {
+      "actor": 29001101,
+      "prior": "P2",
+      "stream": 401,
+      "arms": {
+        "N100": {
+          "repaired": "none",
+          "wrong_score": 0.9,
+          "correct_score": 0.1,
+          "whole_provider_equal_oracle": false,
+          "frozen_R": 0.198,
+          "evaluation_worlds": 100,
+          "acquisition_costs": {
+            "actions": 6715,
+            "challenge_windows": 0,
+            "challenge_actions": 0
+          }
+        },
+        "DTC100": {
+          "repaired": "none",
+          "wrong_score": 0.6923076923076923,
+          "correct_score": 0.3076923076923077,
+          "whole_provider_equal_oracle": false,
+          "frozen_R": 0.198,
+          "evaluation_worlds": 100,
+          "acquisition_costs": {
+            "actions": 6710,
+            "challenge_windows": 37,
+            "challenge_actions": 2384
+          }
+        },
+        "N1000": {
+          "repaired": "none",
+          "wrong_score": 0.9,
+          "correct_score": 0.1,
+          "whole_provider_equal_oracle": false,
+          "frozen_R": 0.198,
+          "evaluation_worlds": 100,
+          "acquisition_costs": {
+            "actions": 6715,
+            "challenge_windows": 0,
+            "challenge_actions": 0
+          }
+        },
+        "DTC1000": {
+          "repaired": "none",
+          "wrong_score": 0.9,
+          "correct_score": 0.1,
+          "whole_provider_equal_oracle": false,
+          "frozen_R": 0.198,
+          "evaluation_worlds": 100,
+          "acquisition_costs": {
+            "actions": 6715,
+            "challenge_windows": 0,
+            "challenge_actions": 0
+          }
+        }
+      },
+      "contrasts": {
+        "100": {
+          "delta_frozen_R": 0.0,
+          "extra_total_actions": -5,
+          "gross_challenge_actions": 2384,
+          "paired_map_wins": 0,
+          "paired_map_ties": 100,
+          "paired_map_losses": 0
+        },
+        "1000": {
+          "delta_frozen_R": 0.0,
+          "extra_total_actions": 0,
+          "gross_challenge_actions": 0,
+          "paired_map_wins": 0,
+          "paired_map_ties": 100,
+          "paired_map_losses": 0
+        }
+      }
+    },
+    {
+      "actor": 29001101,
+      "prior": "P2",
+      "stream": 402,
+      "arms": {
+        "N100": {
+          "repaired": "none",
+          "wrong_score": 0.9,
+          "correct_score": 0.1,
+          "whole_provider_equal_oracle": false,
+          "frozen_R": 0.2,
+          "evaluation_worlds": 100,
+          "acquisition_costs": {
+            "actions": 5989,
+            "challenge_windows": 0,
+            "challenge_actions": 0
+          }
+        },
+        "DTC100": {
+          "repaired": "none",
+          "wrong_score": 0.8181818181818182,
+          "correct_score": 0.18181818181818182,
+          "whole_provider_equal_oracle": false,
+          "frozen_R": 0.2,
+          "evaluation_worlds": 100,
+          "acquisition_costs": {
+            "actions": 6410,
+            "challenge_windows": 36,
+            "challenge_actions": 2176
+          }
+        },
+        "N1000": {
+          "repaired": "none",
+          "wrong_score": 0.9,
+          "correct_score": 0.1,
+          "whole_provider_equal_oracle": false,
+          "frozen_R": 0.2,
+          "evaluation_worlds": 100,
+          "acquisition_costs": {
+            "actions": 6005,
+            "challenge_windows": 0,
+            "challenge_actions": 0
+          }
+        },
+        "DTC1000": {
+          "repaired": "none",
+          "wrong_score": 0.9,
+          "correct_score": 0.1,
+          "whole_provider_equal_oracle": false,
+          "frozen_R": 0.2,
+          "evaluation_worlds": 100,
+          "acquisition_costs": {
+            "actions": 6005,
+            "challenge_windows": 0,
+            "challenge_actions": 0
+          }
+        }
+      },
+      "contrasts": {
+        "100": {
+          "delta_frozen_R": 0.0,
+          "extra_total_actions": 421,
+          "gross_challenge_actions": 2176,
+          "paired_map_wins": 0,
+          "paired_map_ties": 100,
+          "paired_map_losses": 0
+        },
+        "1000": {
+          "delta_frozen_R": 0.0,
+          "extra_total_actions": 0,
+          "gross_challenge_actions": 0,
+          "paired_map_wins": 0,
+          "paired_map_ties": 100,
+          "paired_map_losses": 0
+        }
+      }
+    },
+    {
+      "actor": 29001102,
+      "prior": "P1",
+      "stream": 401,
+      "arms": {
+        "N100": {
+          "repaired": "none",
+          "wrong_score": 0.9,
+          "correct_score": 0.1,
+          "whole_provider_equal_oracle": false,
+          "frozen_R": 0.0,
+          "evaluation_worlds": 100,
+          "acquisition_costs": {
+            "actions": 6114,
+            "challenge_windows": 0,
+            "challenge_actions": 0
+          }
+        },
+        "DTC100": {
+          "repaired": "full",
+          "wrong_score": 0.18,
+          "correct_score": 0.82,
+          "whole_provider_equal_oracle": true,
+          "frozen_R": 0.732,
+          "evaluation_worlds": 100,
+          "acquisition_costs": {
+            "actions": 6214,
+            "challenge_windows": 19,
+            "challenge_actions": 662
+          }
+        },
+        "N1000": {
+          "repaired": "none",
+          "wrong_score": 0.9,
+          "correct_score": 0.1,
+          "whole_provider_equal_oracle": false,
+          "frozen_R": 0.0,
+          "evaluation_worlds": 100,
+          "acquisition_costs": {
+            "actions": 6114,
+            "challenge_windows": 0,
+            "challenge_actions": 0
+          }
+        },
+        "DTC1000": {
+          "repaired": "none",
+          "wrong_score": 0.9,
+          "correct_score": 0.1,
+          "whole_provider_equal_oracle": false,
+          "frozen_R": 0.0,
+          "evaluation_worlds": 100,
+          "acquisition_costs": {
+            "actions": 6114,
+            "challenge_windows": 0,
+            "challenge_actions": 0
+          }
+        }
+      },
+      "contrasts": {
+        "100": {
+          "delta_frozen_R": 0.732,
+          "extra_total_actions": 100,
+          "gross_challenge_actions": 662,
+          "paired_map_wins": 97,
+          "paired_map_ties": 3,
+          "paired_map_losses": 0
+        },
+        "1000": {
+          "delta_frozen_R": 0.0,
+          "extra_total_actions": 0,
+          "gross_challenge_actions": 0,
+          "paired_map_wins": 0,
+          "paired_map_ties": 100,
+          "paired_map_losses": 0
+        }
+      }
+    },
+    {
+      "actor": 29001102,
+      "prior": "P1",
+      "stream": 402,
+      "arms": {
+        "N100": {
+          "repaired": "none",
+          "wrong_score": 0.9,
+          "correct_score": 0.1,
+          "whole_provider_equal_oracle": false,
+          "frozen_R": 0.0,
+          "evaluation_worlds": 100,
+          "acquisition_costs": {
+            "actions": 5187,
+            "challenge_windows": 0,
+            "challenge_actions": 0
+          }
+        },
+        "DTC100": {
+          "repaired": "full",
+          "wrong_score": 0.1956521739130435,
+          "correct_score": 0.8043478260869565,
+          "whole_provider_equal_oracle": true,
+          "frozen_R": 0.784,
+          "evaluation_worlds": 100,
+          "acquisition_costs": {
+            "actions": 5645,
+            "challenge_windows": 18,
+            "challenge_actions": 521
+          }
+        },
+        "N1000": {
+          "repaired": "none",
+          "wrong_score": 0.9,
+          "correct_score": 0.1,
+          "whole_provider_equal_oracle": false,
+          "frozen_R": 0.0,
+          "evaluation_worlds": 100,
+          "acquisition_costs": {
+            "actions": 5187,
+            "challenge_windows": 0,
+            "challenge_actions": 0
+          }
+        },
+        "DTC1000": {
+          "repaired": "none",
+          "wrong_score": 0.9,
+          "correct_score": 0.1,
+          "whole_provider_equal_oracle": false,
+          "frozen_R": 0.0,
+          "evaluation_worlds": 100,
+          "acquisition_costs": {
+            "actions": 5187,
+            "challenge_windows": 0,
+            "challenge_actions": 0
+          }
+        }
+      },
+      "contrasts": {
+        "100": {
+          "delta_frozen_R": 0.784,
+          "extra_total_actions": 458,
+          "gross_challenge_actions": 521,
+          "paired_map_wins": 100,
+          "paired_map_ties": 0,
+          "paired_map_losses": 0
+        },
+        "1000": {
+          "delta_frozen_R": 0.0,
+          "extra_total_actions": 0,
+          "gross_challenge_actions": 0,
+          "paired_map_wins": 0,
+          "paired_map_ties": 100,
+          "paired_map_losses": 0
+        }
+      }
+    },
+    {
+      "actor": 29001102,
+      "prior": "P2",
+      "stream": 401,
+      "arms": {
+        "N100": {
+          "repaired": "none",
+          "wrong_score": 0.9,
+          "correct_score": 0.1,
+          "whole_provider_equal_oracle": false,
+          "frozen_R": 0.19400000000000003,
+          "evaluation_worlds": 100,
+          "acquisition_costs": {
+            "actions": 6546,
+            "challenge_windows": 0,
+            "challenge_actions": 0
+          }
+        },
+        "DTC100": {
+          "repaired": "none",
+          "wrong_score": 0.8181818181818182,
+          "correct_score": 0.18181818181818182,
+          "whole_provider_equal_oracle": false,
+          "frozen_R": 0.19400000000000003,
+          "evaluation_worlds": 100,
+          "acquisition_costs": {
+            "actions": 6656,
+            "challenge_windows": 36,
+            "challenge_actions": 2336
+          }
+        },
+        "N1000": {
+          "repaired": "none",
+          "wrong_score": 0.9,
+          "correct_score": 0.1,
+          "whole_provider_equal_oracle": false,
+          "frozen_R": 0.19400000000000003,
+          "evaluation_worlds": 100,
+          "acquisition_costs": {
+            "actions": 6541,
+            "challenge_windows": 0,
+            "challenge_actions": 0
+          }
+        },
+        "DTC1000": {
+          "repaired": "none",
+          "wrong_score": 0.9,
+          "correct_score": 0.1,
+          "whole_provider_equal_oracle": false,
+          "frozen_R": 0.19400000000000003,
+          "evaluation_worlds": 100,
+          "acquisition_costs": {
+            "actions": 6541,
+            "challenge_windows": 0,
+            "challenge_actions": 0
+          }
+        }
+      },
+      "contrasts": {
+        "100": {
+          "delta_frozen_R": 0.0,
+          "extra_total_actions": 110,
+          "gross_challenge_actions": 2336,
+          "paired_map_wins": 0,
+          "paired_map_ties": 100,
+          "paired_map_losses": 0
+        },
+        "1000": {
+          "delta_frozen_R": 0.0,
+          "extra_total_actions": 0,
+          "gross_challenge_actions": 0,
+          "paired_map_wins": 0,
+          "paired_map_ties": 100,
+          "paired_map_losses": 0
+        }
+      }
+    },
+    {
+      "actor": 29001102,
+      "prior": "P2",
+      "stream": 402,
+      "arms": {
+        "N100": {
+          "repaired": "none",
+          "wrong_score": 0.9,
+          "correct_score": 0.1,
+          "whole_provider_equal_oracle": false,
+          "frozen_R": 0.2,
+          "evaluation_worlds": 100,
+          "acquisition_costs": {
+            "actions": 6059,
+            "challenge_windows": 0,
+            "challenge_actions": 0
+          }
+        },
+        "DTC100": {
+          "repaired": "none",
+          "wrong_score": 0.8181818181818182,
+          "correct_score": 0.18181818181818182,
+          "whole_provider_equal_oracle": false,
+          "frozen_R": 0.2,
+          "evaluation_worlds": 100,
+          "acquisition_costs": {
+            "actions": 5904,
+            "challenge_windows": 33,
+            "challenge_actions": 1907
+          }
+        },
+        "N1000": {
+          "repaired": "none",
+          "wrong_score": 0.9,
+          "correct_score": 0.1,
+          "whole_provider_equal_oracle": false,
+          "frozen_R": 0.2,
+          "evaluation_worlds": 100,
+          "acquisition_costs": {
+            "actions": 6032,
+            "challenge_windows": 0,
+            "challenge_actions": 0
+          }
+        },
+        "DTC1000": {
+          "repaired": "none",
+          "wrong_score": 0.9,
+          "correct_score": 0.1,
+          "whole_provider_equal_oracle": false,
+          "frozen_R": 0.2,
+          "evaluation_worlds": 100,
+          "acquisition_costs": {
+            "actions": 6032,
+            "challenge_windows": 0,
+            "challenge_actions": 0
+          }
+        }
+      },
+      "contrasts": {
+        "100": {
+          "delta_frozen_R": 0.0,
+          "extra_total_actions": -155,
+          "gross_challenge_actions": 1907,
+          "paired_map_wins": 0,
+          "paired_map_ties": 100,
+          "paired_map_losses": 0
+        },
+        "1000": {
+          "delta_frozen_R": 0.0,
+          "extra_total_actions": 0,
+          "gross_challenge_actions": 0,
+          "paired_map_wins": 0,
+          "paired_map_ties": 100,
+          "paired_map_losses": 0
+        }
+      }
+    }
+  ]
+}

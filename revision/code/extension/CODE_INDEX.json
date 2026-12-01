@@ -1,0 +1,238 @@
+[
+  {
+    "file": "001_four_controller_bc_pilot.py",
+    "archive_member": "experiments/alpagd_rl/formal_20260810/pc3_v10_real_integration/four_controller_bc_pilot.py"
+  },
+  {
+    "file": "002_teacher_catalog.py",
+    "archive_member": "experiments/alpagd_rl/formal_20260810/pc3_v10_real_integration/teacher_catalog.py"
+  },
+  {
+    "file": "003_parse_validate_graph_prior_output_v1.py",
+    "archive_member": "experiments/alpagd_rl/scripts/parse_validate_graph_prior_output_v1.py"
+  },
+  {
+    "file": "004_runner.py",
+    "archive_member": "revision_neucom_20261118_extension/experiments/adaptive_probe/received/runner.py"
+  },
+  {
+    "file": "005_summarize.py",
+    "archive_member": "revision_neucom_20261118_extension/experiments/adaptive_probe/received/summarize.py"
+  },
+  {
+    "file": "006_runtime.py",
+    "archive_member": "revision_neucom_20261118_extension/experiments/competent_repair/runtime.py"
+  },
+  {
+    "file": "007_selector.py",
+    "archive_member": "revision_neucom_20261118_extension/experiments/competent_repair/selector.py"
+  },
+  {
+    "file": "008_worker.py",
+    "archive_member": "revision_neucom_20261118_extension/experiments/competent_repair/worker.py"
+  },
+  {
+    "file": "009_run.py",
+    "archive_member": "revision_neucom_20261118_extension/experiments/deepseek_flash/native/run.py"
+  },
+  {
+    "file": "010_evaluate_final.py",
+    "archive_member": "revision_neucom_20261118_extension/experiments/from_first_demo/evaluate_final.py"
+  },
+  {
+    "file": "011_run_panel.py",
+    "archive_member": "revision_neucom_20261118_extension/experiments/from_first_demo/run_panel.py"
+  },
+  {
+    "file": "012_run_native_blind.py",
+    "archive_member": "revision_neucom_20261118_extension/experiments/native_blind/run_native_blind.py"
+  },
+  {
+    "file": "013_run.py",
+    "archive_member": "revision_neucom_20261118_extension/experiments/native_determinism/legacy_recheck/run.py"
+  },
+  {
+    "file": "014_stable_backend.py",
+    "archive_member": "revision_neucom_20261118_extension/experiments/native_determinism/legacy_recheck/stable_backend.py"
+  },
+  {
+    "file": "015_run.py",
+    "archive_member": "revision_neucom_20261118_extension/experiments/native_determinism/recheck/run.py"
+  },
+  {
+    "file": "016_stable_backend.py",
+    "archive_member": "revision_neucom_20261118_extension/experiments/native_determinism/recheck/stable_backend.py"
+  },
+  {
+    "file": "017_run_witness.py",
+    "archive_member": "revision_neucom_20261118_extension/experiments/native_witness/run_witness.py"
+  },
+  {
+    "file": "018_evaluate.py",
+    "archive_member": "revision_neucom_20261118_extension/experiments/second_family/evaluate.py"
+  },
+  {
+    "file": "019_audit_corrected.py",
+    "archive_member": "revision_neucom_20261118_extension/experiments/strong_course/server_completed_20261118/revision_neucom_20261118_extension/experiments/strong_course/migration/audit_corrected.py"
+  },
+  {
+    "file": "020_runtime.py",
+    "archive_member": "revision_neucom_20261118_extension/experiments/strong_course/server_completed_20261118/revision_neucom_20261118_extension/experiments/strong_course/runtime.py"
+  },
+  {
+    "file": "021_selector.py",
+    "archive_member": "revision_neucom_20261118_extension/experiments/strong_course/server_completed_20261118/revision_neucom_20261118_extension/experiments/strong_course/selector.py"
+  },
+  {
+    "file": "022_worker.py",
+    "archive_member": "revision_neucom_20261118_extension/experiments/strong_course/server_completed_20261118/revision_neucom_20261118_extension/experiments/strong_course/worker.py"
+  },
+  {
+    "file": "023_collect.py",
+    "archive_member": "revision_neucom_20261118_extension/experiments/teacher_coverage_extension/collect.py"
+  },
+  {
+    "file": "024_evaluate_ordinary.py",
+    "archive_member": "revision_neucom_20261118_extension/experiments/teacher_coverage_extension/evaluate_ordinary.py"
+  },
+  {
+    "file": "025_train.py",
+    "archive_member": "revision_neucom_20261118_extension/experiments/teacher_coverage_extension/train.py"
+  },
+  {
+    "file": "026_collect.py",
+    "archive_member": "revision_neucom_20261118_extension/experiments/teacher_label_panel/collect.py"
+  },
+  {
+    "file": "027_evaluate_ordinary.py",
+    "archive_member": "revision_neucom_20261118_extension/experiments/teacher_label_panel/evaluate_ordinary.py"
+  },
+  {
+    "file": "028_train.py",
+    "archive_member": "revision_neucom_20261118_extension/experiments/teacher_label_panel/train.py"
+  },
+  {
+    "file": "029_append_admitted_stage.py",
+    "archive_member": "revision_neucom_20261118_extension/packaging/append_admitted_stage.py"
+  },
+  {
+    "file": "030_course_pairs.py",
+    "archive_member": "revision_neucom_20261118_extension/verification/controller_census/course_pairs.py"
+  },
+  {
+    "file": "031_evaluate_queue.py",
+    "archive_member": "revision_neucom_20261118_extension/verification/controller_census/extracted/independent_ppo_0064/neucom_20261118_independent/evaluate_queue.py"
+  },
+  {
+    "file": "032_priority_overrides.py",
+    "archive_member": "revision_neucom_20261118_extension/verification/controller_census/extracted/independent_ppo_0064/neucom_20261118_independent/priority_overrides.py"
+  },
+  {
+    "file": "033_stages.py",
+    "archive_member": "revision_neucom_20261118_extension/verification/controller_census/extracted/independent_ppo_0064/neucom_20261118_independent/stages.py"
+  },
+  {
+    "file": "034_dual_ppo_runtime.py",
+    "archive_member": "revision_neucom_20261118_extension/verification/controller_census/extracted/independent_ppo_0512/neucom_20261118_independent/dual_ppo_runtime.py"
+  },
+  {
+    "file": "035_dual_ppo_worker.py",
+    "archive_member": "revision_neucom_20261118_extension/verification/controller_census/extracted/independent_ppo_0512/neucom_20261118_independent/dual_ppo_worker.py"
+  },
+  {
+    "file": "036_evaluate_queue.py",
+    "archive_member": "revision_neucom_20261118_extension/verification/controller_census/extracted/independent_ppo_0512/neucom_20261118_independent/evaluate_queue.py"
+  },
+  {
+    "file": "037_prefix_cache_runtime.py",
+    "archive_member": "revision_neucom_20261118_extension/verification/controller_census/extracted/independent_ppo_0512/neucom_20261118_independent/prefix_cache_runtime.py"
+  },
+  {
+    "file": "038_priority_overrides.py",
+    "archive_member": "revision_neucom_20261118_extension/verification/controller_census/extracted/independent_ppo_0512/neucom_20261118_independent/priority_overrides.py"
+  },
+  {
+    "file": "039_stages.py",
+    "archive_member": "revision_neucom_20261118_extension/verification/controller_census/extracted/independent_ppo_0512/neucom_20261118_independent/stages.py"
+  },
+  {
+    "file": "040_stages_pre_cache.py",
+    "archive_member": "revision_neucom_20261118_extension/verification/controller_census/extracted/independent_ppo_0512/neucom_20261118_independent/stages_pre_cache.py"
+  },
+  {
+    "file": "041_collector_archive_runtime.py",
+    "archive_member": "revision_neucom_20261118_extension/verification/controller_census/extracted/independent_ppo_2560/neucom_20261118_independent/collector_archive_runtime.py"
+  },
+  {
+    "file": "042_collector_async_runtime.py",
+    "archive_member": "revision_neucom_20261118_extension/verification/controller_census/extracted/independent_ppo_2560/neucom_20261118_independent/collector_async_runtime.py"
+  },
+  {
+    "file": "043_collector_cpu_validation_runtime.py",
+    "archive_member": "revision_neucom_20261118_extension/verification/controller_census/extracted/independent_ppo_2560/neucom_20261118_independent/collector_cpu_validation_runtime.py"
+  },
+  {
+    "file": "044_collector_execution_runtime.py",
+    "archive_member": "revision_neucom_20261118_extension/verification/controller_census/extracted/independent_ppo_2560/neucom_20261118_independent/collector_execution_runtime.py"
+  },
+  {
+    "file": "045_collector_finite_runtime.py",
+    "archive_member": "revision_neucom_20261118_extension/verification/controller_census/extracted/independent_ppo_2560/neucom_20261118_independent/collector_finite_runtime.py"
+  },
+  {
+    "file": "046_collector_validation_runtime.py",
+    "archive_member": "revision_neucom_20261118_extension/verification/controller_census/extracted/independent_ppo_2560/neucom_20261118_independent/collector_validation_runtime.py"
+  },
+  {
+    "file": "047_dual_ppo_runtime.py",
+    "archive_member": "revision_neucom_20261118_extension/verification/controller_census/extracted/independent_ppo_2560/neucom_20261118_independent/dual_ppo_runtime.py"
+  },
+  {
+    "file": "048_dual_ppo_worker.py",
+    "archive_member": "revision_neucom_20261118_extension/verification/controller_census/extracted/independent_ppo_2560/neucom_20261118_independent/dual_ppo_worker.py"
+  },
+  {
+    "file": "049_evaluate_queue.py",
+    "archive_member": "revision_neucom_20261118_extension/verification/controller_census/extracted/independent_ppo_2560/neucom_20261118_independent/evaluate_queue.py"
+  },
+  {
+    "file": "050_gru_graph_actor_runtime.py",
+    "archive_member": "revision_neucom_20261118_extension/verification/controller_census/extracted/independent_ppo_2560/neucom_20261118_independent/gru_graph_actor_runtime.py"
+  },
+  {
+    "file": "051_gru_graph_runtime.py",
+    "archive_member": "revision_neucom_20261118_extension/verification/controller_census/extracted/independent_ppo_2560/neucom_20261118_independent/gru_graph_runtime.py"
+  },
+  {
+    "file": "052_gru_graph_update_runtime.py",
+    "archive_member": "revision_neucom_20261118_extension/verification/controller_census/extracted/independent_ppo_2560/neucom_20261118_independent/gru_graph_update_runtime.py"
+  },
+  {
+    "file": "053_prefix_cache_runtime.py",
+    "archive_member": "revision_neucom_20261118_extension/verification/controller_census/extracted/independent_ppo_2560/neucom_20261118_independent/prefix_cache_runtime.py"
+  },
+  {
+    "file": "054_priority_overrides.py",
+    "archive_member": "revision_neucom_20261118_extension/verification/controller_census/extracted/independent_ppo_2560/neucom_20261118_independent/priority_overrides.py"
+  },
+  {
+    "file": "055_stages.py",
+    "archive_member": "revision_neucom_20261118_extension/verification/controller_census/extracted/independent_ppo_2560/neucom_20261118_independent/stages.py"
+  },
+  {
+    "file": "056_stages_pre_cache.py",
+    "archive_member": "revision_neucom_20261118_extension/verification/controller_census/extracted/independent_ppo_2560/neucom_20261118_independent/stages_pre_cache.py"
+  },
+  {
+    "file": "057_reproduce_course_pairs.py",
+    "archive_member": "revision_neucom_20261118_extension/verification/controller_census/reproduce_course_pairs.py"
+  },
+  {
+    "file": "058_backcheck.py",
+    "archive_member": "revision_neucom_20261118_extension/verification/results_backcheck/backcheck.py"
+  },
+  {
+    "file": "059_native_adaptive.py",
+    "archive_member": "revision_neucom_20261118_extension/verification/results_backcheck/native_adaptive.py"
+  }
+]

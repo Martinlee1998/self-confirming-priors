@@ -77,8 +77,8 @@ def study2():
     c.set_xticks(range(4), ["C1", "C2", "C3", "C4"]); c.set_xlim(-0.5, 3.5)
     c.set_ylim(-0.02, 0.31); hgrid(c); c.set_ylabel(r"Run effect $\delta_c$ ($\mathrm{N}-\mathrm{F}$)")
     panel(c, "c", "Run effects")
-    c.legend(handles=[Line2D([], [], marker="o", ls="", color=MUTED, ms=4, label="Replicate 0"),
-                      Line2D([], [], marker="s", ls="", color=MUTED, ms=4, label="Replicate 1"),
+    c.legend(handles=[Line2D([], [], marker="o", ls="", color=MUTED, ms=4, label="Stream 0"),
+                      Line2D([], [], marker="s", ls="", color=MUTED, ms=4, label="Stream 1"),
                       Line2D([], [], marker="D", ls="", color=INK, ms=4, label="Controller mean")],
              loc="center", bbox_to_anchor=(0.5, 0.42), handletextpad=0.2, fontsize=6.5)
     # (d) world effects

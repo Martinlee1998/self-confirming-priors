@@ -1,0 +1,1800 @@
+{
+  "A": {
+    "ES_paired-fixed:coverage": {
+      "mean": 0.025716145833333332,
+      "ci95": [
+        0.0068359375,
+        0.03515625
+      ],
+      "method": "100000 proposal resamples stratified by model; fixed fits, streams, maps",
+      "proposal_means": {
+        "1": 0.03515625,
+        "2": 0.03515625,
+        "3": 0.03515625,
+        "pro_1": 0.03515625,
+        "pro_2": -0.021484375,
+        "pro_3": 0.03515625
+      },
+      "fit_means": {
+        "41101001": 0.07291666666666667,
+        "41101002": -0.021484375
+      },
+      "cells": [
+        {
+          "fit": 41101001,
+          "proposal": "1",
+          "stream": 0,
+          "delta": 0.0625
+        },
+        {
+          "fit": 41101001,
+          "proposal": "1",
+          "stream": 1,
+          "delta": 0.09375
+        },
+        {
+          "fit": 41101001,
+          "proposal": "2",
+          "stream": 0,
+          "delta": 0.0625
+        },
+        {
+          "fit": 41101001,
+          "proposal": "2",
+          "stream": 1,
+          "delta": 0.09375
+        },
+        {
+          "fit": 41101001,
+          "proposal": "3",
+          "stream": 0,
+          "delta": 0.0625
+        },
+        {
+          "fit": 41101001,
+          "proposal": "3",
+          "stream": 1,
+          "delta": 0.09375
+        },
+        {
+          "fit": 41101001,
+          "proposal": "pro_1",
+          "stream": 0,
+          "delta": 0.0625
+        },
+        {
+          "fit": 41101001,
+          "proposal": "pro_1",
+          "stream": 1,
+          "delta": 0.09375
+        },
+        {
+          "fit": 41101001,
+          "proposal": "pro_2",
+          "stream": 0,
+          "delta": 0.046875
+        },
+        {
+          "fit": 41101001,
+          "proposal": "pro_2",
+          "stream": 1,
+          "delta": 0.046875
+        },
+        {
+          "fit": 41101001,
+          "proposal": "pro_3",
+          "stream": 0,
+          "delta": 0.0625
+        },
+        {
+          "fit": 41101001,
+          "proposal": "pro_3",
+          "stream": 1,
+          "delta": 0.09375
+        },
+        {
+          "fit": 41101002,
+          "proposal": "1",
+          "stream": 0,
+          "delta": -0.015625
+        },
+        {
+          "fit": 41101002,
+          "proposal": "1",
+          "stream": 1,
+          "delta": 0.0
+        },
+        {
+          "fit": 41101002,
+          "proposal": "2",
+          "stream": 0,
+          "delta": -0.015625
+        },
+        {
+          "fit": 41101002,
+          "proposal": "2",
+          "stream": 1,
+          "delta": 0.0
+        },
+        {
+          "fit": 41101002,
+          "proposal": "3",
+          "stream": 0,
+          "delta": -0.015625
+        },
+        {
+          "fit": 41101002,
+          "proposal": "3",
+          "stream": 1,
+          "delta": 0.0
+        },
+        {
+          "fit": 41101002,
+          "proposal": "pro_1",
+          "stream": 0,
+          "delta": -0.015625
+        },
+        {
+          "fit": 41101002,
+          "proposal": "pro_1",
+          "stream": 1,
+          "delta": 0.0
+        },
+        {
+          "fit": 41101002,
+          "proposal": "pro_2",
+          "stream": 0,
+          "delta": -0.015625
+        },
+        {
+          "fit": 41101002,
+          "proposal": "pro_2",
+          "stream": 1,
+          "delta": -0.1640625
+        },
+        {
+          "fit": 41101002,
+          "proposal": "pro_3",
+          "stream": 0,
+          "delta": -0.015625
+        },
+        {
+          "fit": 41101002,
+          "proposal": "pro_3",
+          "stream": 1,
+          "delta": 0.0
+        }
+      ]
+    },
+    "ES_paired-fixed:cow": {
+      "mean": -0.021158854166666668,
+      "ci95": [
+        -0.025390625,
+        -0.0126953125
+      ],
+      "method": "100000 proposal resamples stratified by model; fixed fits, streams, maps",
+      "proposal_means": {
+        "1": -0.025390625,
+        "2": -0.025390625,
+        "3": -0.025390625,
+        "pro_1": -0.025390625,
+        "pro_2": 0.0,
+        "pro_3": -0.025390625
+      },
+      "fit_means": {
+        "41101001": -0.018880208333333332,
+        "41101002": -0.0234375
+      },
+      "cells": [
+        {
+          "fit": 41101001,
+          "proposal": "1",
+          "stream": 0,
+          "delta": -0.015625
+        },
+        {
+          "fit": 41101001,
+          "proposal": "1",
+          "stream": 1,
+          "delta": -0.03125
+        },
+        {
+          "fit": 41101001,
+          "proposal": "2",
+          "stream": 0,
+          "delta": -0.015625
+        },
+        {
+          "fit": 41101001,
+          "proposal": "2",
+          "stream": 1,
+          "delta": -0.03125
+        },
+        {
+          "fit": 41101001,
+          "proposal": "3",
+          "stream": 0,
+          "delta": -0.015625
+        },
+        {
+          "fit": 41101001,
+          "proposal": "3",
+          "stream": 1,
+          "delta": -0.03125
+        },
+        {
+          "fit": 41101001,
+          "proposal": "pro_1",
+          "stream": 0,
+          "delta": -0.015625
+        },
+        {
+          "fit": 41101001,
+          "proposal": "pro_1",
+          "stream": 1,
+          "delta": -0.03125
+        },
+        {
+          "fit": 41101001,
+          "proposal": "pro_2",
+          "stream": 0,
+          "delta": -0.0546875
+        },
+        {
+          "fit": 41101001,
+          "proposal": "pro_2",
+          "stream": 1,
+          "delta": 0.0625
+        },
+        {
+          "fit": 41101001,
+          "proposal": "pro_3",
+          "stream": 0,
+          "delta": -0.015625
+        },
+        {
+          "fit": 41101001,
+          "proposal": "pro_3",
+          "stream": 1,
+          "delta": -0.03125
+        },
+        {
+          "fit": 41101002,
+          "proposal": "1",
+          "stream": 0,
+          "delta": -0.0546875
+        },
+        {
+          "fit": 41101002,
+          "proposal": "1",
+          "stream": 1,
+          "delta": 0.0
+        },
+        {
+          "fit": 41101002,
+          "proposal": "2",
+          "stream": 0,
+          "delta": -0.0546875
+        },
+        {
+          "fit": 41101002,
+          "proposal": "2",
+          "stream": 1,
+          "delta": 0.0
+        },
+        {
+          "fit": 41101002,
+          "proposal": "3",
+          "stream": 0,
+          "delta": -0.0546875
+        },
+        {
+          "fit": 41101002,
+          "proposal": "3",
+          "stream": 1,
+          "delta": 0.0
+        },
+        {
+          "fit": 41101002,
+          "proposal": "pro_1",
+          "stream": 0,
+          "delta": -0.0546875
+        },
+        {
+          "fit": 41101002,
+          "proposal": "pro_1",
+          "stream": 1,
+          "delta": 0.0
+        },
+        {
+          "fit": 41101002,
+          "proposal": "pro_2",
+          "stream": 0,
+          "delta": 0.0390625
+        },
+        {
+          "fit": 41101002,
+          "proposal": "pro_2",
+          "stream": 1,
+          "delta": -0.046875
+        },
+        {
+          "fit": 41101002,
+          "proposal": "pro_3",
+          "stream": 0,
+          "delta": -0.0546875
+        },
+        {
+          "fit": 41101002,
+          "proposal": "pro_3",
+          "stream": 1,
+          "delta": 0.0
+        }
+      ]
+    },
+    "ES_paired-N_paired:coverage": {
+      "mean": 0.024088541666666668,
+      "ci95": [
+        0.0234375,
+        0.025390625
+      ],
+      "method": "100000 proposal resamples stratified by model; fixed fits, streams, maps",
+      "proposal_means": {
+        "1": 0.0234375,
+        "2": 0.0234375,
+        "3": 0.0234375,
+        "pro_1": 0.0234375,
+        "pro_2": 0.02734375,
+        "pro_3": 0.0234375
+      },
+      "fit_means": {
+        "41101001": 0.021484375,
+        "41101002": 0.026692708333333332
+      },
+      "cells": [
+        {
+          "fit": 41101001,
+          "proposal": "1",
+          "stream": 0,
+          "delta": 0.0390625
+        },
+        {
+          "fit": 41101001,
+          "proposal": "1",
+          "stream": 1,
+          "delta": 0.03125
+        },
+        {
+          "fit": 41101001,
+          "proposal": "2",
+          "stream": 0,
+          "delta": 0.0390625
+        },
+        {
+          "fit": 41101001,
+          "proposal": "2",
+          "stream": 1,
+          "delta": 0.03125
+        },
+        {
+          "fit": 41101001,
+          "proposal": "3",
+          "stream": 0,
+          "delta": 0.0390625
+        },
+        {
+          "fit": 41101001,
+          "proposal": "3",
+          "stream": 1,
+          "delta": 0.03125
+        },
+        {
+          "fit": 41101001,
+          "proposal": "pro_1",
+          "stream": 0,
+          "delta": 0.0390625
+        },
+        {
+          "fit": 41101001,
+          "proposal": "pro_1",
+          "stream": 1,
+          "delta": 0.03125
+        },
+        {
+          "fit": 41101001,
+          "proposal": "pro_2",
+          "stream": 0,
+          "delta": -0.015625
+        },
+        {
+          "fit": 41101001,
+          "proposal": "pro_2",
+          "stream": 1,
+          "delta": -0.078125
+        },
+        {
+          "fit": 41101001,
+          "proposal": "pro_3",
+          "stream": 0,
+          "delta": 0.0390625
+        },
+        {
+          "fit": 41101001,
+          "proposal": "pro_3",
+          "stream": 1,
+          "delta": 0.03125
+        },
+        {
+          "fit": 41101002,
+          "proposal": "1",
+          "stream": 0,
+          "delta": -0.109375
+        },
+        {
+          "fit": 41101002,
+          "proposal": "1",
+          "stream": 1,
+          "delta": 0.1328125
+        },
+        {
+          "fit": 41101002,
+          "proposal": "2",
+          "stream": 0,
+          "delta": -0.109375
+        },
+        {
+          "fit": 41101002,
+          "proposal": "2",
+          "stream": 1,
+          "delta": 0.1328125
+        },
+        {
+          "fit": 41101002,
+          "proposal": "3",
+          "stream": 0,
+          "delta": -0.109375
+        },
+        {
+          "fit": 41101002,
+          "proposal": "3",
+          "stream": 1,
+          "delta": 0.1328125
+        },
+        {
+          "fit": 41101002,
+          "proposal": "pro_1",
+          "stream": 0,
+          "delta": -0.109375
+        },
+        {
+          "fit": 41101002,
+          "proposal": "pro_1",
+          "stream": 1,
+          "delta": 0.1328125
+        },
+        {
+          "fit": 41101002,
+          "proposal": "pro_2",
+          "stream": 0,
+          "delta": 0.28125
+        },
+        {
+          "fit": 41101002,
+          "proposal": "pro_2",
+          "stream": 1,
+          "delta": -0.078125
+        },
+        {
+          "fit": 41101002,
+          "proposal": "pro_3",
+          "stream": 0,
+          "delta": -0.109375
+        },
+        {
+          "fit": 41101002,
+          "proposal": "pro_3",
+          "stream": 1,
+          "delta": 0.1328125
+        }
+      ]
+    },
+    "ES_paired-N_paired:cow": {
+      "mean": -0.044596354166666664,
+      "ci95": [
+        -0.05078125,
+        -0.0322265625
+      ],
+      "method": "100000 proposal resamples stratified by model; fixed fits, streams, maps",
+      "proposal_means": {
+        "1": -0.05078125,
+        "2": -0.05078125,
+        "3": -0.05078125,
+        "pro_1": -0.05078125,
+        "pro_2": -0.013671875,
+        "pro_3": -0.05078125
+      },
+      "fit_means": {
+        "41101001": -0.036458333333333336,
+        "41101002": -0.052734375
+      },
+      "cells": [
+        {
+          "fit": 41101001,
+          "proposal": "1",
+          "stream": 0,
+          "delta": -0.0078125
+        },
+        {
+          "fit": 41101001,
+          "proposal": "1",
+          "stream": 1,
+          "delta": -0.0703125
+        },
+        {
+          "fit": 41101001,
+          "proposal": "2",
+          "stream": 0,
+          "delta": -0.0078125
+        },
+        {
+          "fit": 41101001,
+          "proposal": "2",
+          "stream": 1,
+          "delta": -0.0703125
+        },
+        {
+          "fit": 41101001,
+          "proposal": "3",
+          "stream": 0,
+          "delta": -0.0078125
+        },
+        {
+          "fit": 41101001,
+          "proposal": "3",
+          "stream": 1,
+          "delta": -0.0703125
+        },
+        {
+          "fit": 41101001,
+          "proposal": "pro_1",
+          "stream": 0,
+          "delta": -0.0078125
+        },
+        {
+          "fit": 41101001,
+          "proposal": "pro_1",
+          "stream": 1,
+          "delta": -0.0703125
+        },
+        {
+          "fit": 41101001,
+          "proposal": "pro_2",
+          "stream": 0,
+          "delta": -0.046875
+        },
+        {
+          "fit": 41101001,
+          "proposal": "pro_2",
+          "stream": 1,
+          "delta": 0.0
+        },
+        {
+          "fit": 41101001,
+          "proposal": "pro_3",
+          "stream": 0,
+          "delta": -0.0078125
+        },
+        {
+          "fit": 41101001,
+          "proposal": "pro_3",
+          "stream": 1,
+          "delta": -0.0703125
+        },
+        {
+          "fit": 41101002,
+          "proposal": "1",
+          "stream": 0,
+          "delta": -0.1015625
+        },
+        {
+          "fit": 41101002,
+          "proposal": "1",
+          "stream": 1,
+          "delta": -0.0234375
+        },
+        {
+          "fit": 41101002,
+          "proposal": "2",
+          "stream": 0,
+          "delta": -0.1015625
+        },
+        {
+          "fit": 41101002,
+          "proposal": "2",
+          "stream": 1,
+          "delta": -0.0234375
+        },
+        {
+          "fit": 41101002,
+          "proposal": "3",
+          "stream": 0,
+          "delta": -0.1015625
+        },
+        {
+          "fit": 41101002,
+          "proposal": "3",
+          "stream": 1,
+          "delta": -0.0234375
+        },
+        {
+          "fit": 41101002,
+          "proposal": "pro_1",
+          "stream": 0,
+          "delta": -0.1015625
+        },
+        {
+          "fit": 41101002,
+          "proposal": "pro_1",
+          "stream": 1,
+          "delta": -0.0234375
+        },
+        {
+          "fit": 41101002,
+          "proposal": "pro_2",
+          "stream": 0,
+          "delta": 0.0234375
+        },
+        {
+          "fit": 41101002,
+          "proposal": "pro_2",
+          "stream": 1,
+          "delta": -0.03125
+        },
+        {
+          "fit": 41101002,
+          "proposal": "pro_3",
+          "stream": 0,
+          "delta": -0.1015625
+        },
+        {
+          "fit": 41101002,
+          "proposal": "pro_3",
+          "stream": 1,
+          "delta": -0.0234375
+        }
+      ]
+    },
+    "N_paired-fixed:coverage": {
+      "mean": 0.0016276041666666667,
+      "ci95": [
+        -0.0185546875,
+        0.01171875
+      ],
+      "method": "100000 proposal resamples stratified by model; fixed fits, streams, maps",
+      "proposal_means": {
+        "1": 0.01171875,
+        "2": 0.01171875,
+        "3": 0.01171875,
+        "pro_1": 0.01171875,
+        "pro_2": -0.048828125,
+        "pro_3": 0.01171875
+      },
+      "fit_means": {
+        "41101001": 0.051432291666666664,
+        "41101002": -0.048177083333333336
+      },
+      "cells": [
+        {
+          "fit": 41101001,
+          "proposal": "1",
+          "stream": 0,
+          "delta": 0.0234375
+        },
+        {
+          "fit": 41101001,
+          "proposal": "1",
+          "stream": 1,
+          "delta": 0.0625
+        },
+        {
+          "fit": 41101001,
+          "proposal": "2",
+          "stream": 0,
+          "delta": 0.0234375
+        },
+        {
+          "fit": 41101001,
+          "proposal": "2",
+          "stream": 1,
+          "delta": 0.0625
+        },
+        {
+          "fit": 41101001,
+          "proposal": "3",
+          "stream": 0,
+          "delta": 0.0234375
+        },
+        {
+          "fit": 41101001,
+          "proposal": "3",
+          "stream": 1,
+          "delta": 0.0625
+        },
+        {
+          "fit": 41101001,
+          "proposal": "pro_1",
+          "stream": 0,
+          "delta": 0.0234375
+        },
+        {
+          "fit": 41101001,
+          "proposal": "pro_1",
+          "stream": 1,
+          "delta": 0.0625
+        },
+        {
+          "fit": 41101001,
+          "proposal": "pro_2",
+          "stream": 0,
+          "delta": 0.0625
+        },
+        {
+          "fit": 41101001,
+          "proposal": "pro_2",
+          "stream": 1,
+          "delta": 0.125
+        },
+        {
+          "fit": 41101001,
+          "proposal": "pro_3",
+          "stream": 0,
+          "delta": 0.0234375
+        },
+        {
+          "fit": 41101001,
+          "proposal": "pro_3",
+          "stream": 1,
+          "delta": 0.0625
+        },
+        {
+          "fit": 41101002,
+          "proposal": "1",
+          "stream": 0,
+          "delta": 0.09375
+        },
+        {
+          "fit": 41101002,
+          "proposal": "1",
+          "stream": 1,
+          "delta": -0.1328125
+        },
+        {
+          "fit": 41101002,
+          "proposal": "2",
+          "stream": 0,
+          "delta": 0.09375
+        },
+        {
+          "fit": 41101002,
+          "proposal": "2",
+          "stream": 1,
+          "delta": -0.1328125
+        },
+        {
+          "fit": 41101002,
+          "proposal": "3",
+          "stream": 0,
+          "delta": 0.09375
+        },
+        {
+          "fit": 41101002,
+          "proposal": "3",
+          "stream": 1,
+          "delta": -0.1328125
+        },
+        {
+          "fit": 41101002,
+          "proposal": "pro_1",
+          "stream": 0,
+          "delta": 0.09375
+        },
+        {
+          "fit": 41101002,
+          "proposal": "pro_1",
+          "stream": 1,
+          "delta": -0.1328125
+        },
+        {
+          "fit": 41101002,
+          "proposal": "pro_2",
+          "stream": 0,
+          "delta": -0.296875
+        },
+        {
+          "fit": 41101002,
+          "proposal": "pro_2",
+          "stream": 1,
+          "delta": -0.0859375
+        },
+        {
+          "fit": 41101002,
+          "proposal": "pro_3",
+          "stream": 0,
+          "delta": 0.09375
+        },
+        {
+          "fit": 41101002,
+          "proposal": "pro_3",
+          "stream": 1,
+          "delta": -0.1328125
+        }
+      ]
+    },
+    "N_paired-fixed:cow": {
+      "mean": 0.0234375,
+      "ci95": [
+        0.01953125,
+        0.025390625
+      ],
+      "method": "100000 proposal resamples stratified by model; fixed fits, streams, maps",
+      "proposal_means": {
+        "1": 0.025390625,
+        "2": 0.025390625,
+        "3": 0.025390625,
+        "pro_1": 0.025390625,
+        "pro_2": 0.013671875,
+        "pro_3": 0.025390625
+      },
+      "fit_means": {
+        "41101001": 0.017578125,
+        "41101002": 0.029296875
+      },
+      "cells": [
+        {
+          "fit": 41101001,
+          "proposal": "1",
+          "stream": 0,
+          "delta": -0.0078125
+        },
+        {
+          "fit": 41101001,
+          "proposal": "1",
+          "stream": 1,
+          "delta": 0.0390625
+        },
+        {
+          "fit": 41101001,
+          "proposal": "2",
+          "stream": 0,
+          "delta": -0.0078125
+        },
+        {
+          "fit": 41101001,
+          "proposal": "2",
+          "stream": 1,
+          "delta": 0.0390625
+        },
+        {
+          "fit": 41101001,
+          "proposal": "3",
+          "stream": 0,
+          "delta": -0.0078125
+        },
+        {
+          "fit": 41101001,
+          "proposal": "3",
+          "stream": 1,
+          "delta": 0.0390625
+        },
+        {
+          "fit": 41101001,
+          "proposal": "pro_1",
+          "stream": 0,
+          "delta": -0.0078125
+        },
+        {
+          "fit": 41101001,
+          "proposal": "pro_1",
+          "stream": 1,
+          "delta": 0.0390625
+        },
+        {
+          "fit": 41101001,
+          "proposal": "pro_2",
+          "stream": 0,
+          "delta": -0.0078125
+        },
+        {
+          "fit": 41101001,
+          "proposal": "pro_2",
+          "stream": 1,
+          "delta": 0.0625
+        },
+        {
+          "fit": 41101001,
+          "proposal": "pro_3",
+          "stream": 0,
+          "delta": -0.0078125
+        },
+        {
+          "fit": 41101001,
+          "proposal": "pro_3",
+          "stream": 1,
+          "delta": 0.0390625
+        },
+        {
+          "fit": 41101002,
+          "proposal": "1",
+          "stream": 0,
+          "delta": 0.046875
+        },
+        {
+          "fit": 41101002,
+          "proposal": "1",
+          "stream": 1,
+          "delta": 0.0234375
+        },
+        {
+          "fit": 41101002,
+          "proposal": "2",
+          "stream": 0,
+          "delta": 0.046875
+        },
+        {
+          "fit": 41101002,
+          "proposal": "2",
+          "stream": 1,
+          "delta": 0.0234375
+        },
+        {
+          "fit": 41101002,
+          "proposal": "3",
+          "stream": 0,
+          "delta": 0.046875
+        },
+        {
+          "fit": 41101002,
+          "proposal": "3",
+          "stream": 1,
+          "delta": 0.0234375
+        },
+        {
+          "fit": 41101002,
+          "proposal": "pro_1",
+          "stream": 0,
+          "delta": 0.046875
+        },
+        {
+          "fit": 41101002,
+          "proposal": "pro_1",
+          "stream": 1,
+          "delta": 0.0234375
+        },
+        {
+          "fit": 41101002,
+          "proposal": "pro_2",
+          "stream": 0,
+          "delta": 0.015625
+        },
+        {
+          "fit": 41101002,
+          "proposal": "pro_2",
+          "stream": 1,
+          "delta": -0.015625
+        },
+        {
+          "fit": 41101002,
+          "proposal": "pro_3",
+          "stream": 0,
+          "delta": 0.046875
+        },
+        {
+          "fit": 41101002,
+          "proposal": "pro_3",
+          "stream": 1,
+          "delta": 0.0234375
+        }
+      ]
+    }
+  },
+  "E": {
+    "ES_paired-fixed:coverage": {
+      "mean": -0.10243055555555555,
+      "ci95": [
+        -0.1345486111111111,
+        -0.0390625
+      ],
+      "method": "100000 proposal resamples stratified by model; fixed fits, streams, maps",
+      "proposal_means": {
+        "1": -0.1328125,
+        "2": -0.140625,
+        "3": -0.1328125,
+        "pro_1": -0.1328125,
+        "pro_2": -0.1328125,
+        "pro_3": 0.1484375,
+        "pro_4": -0.1328125,
+        "pro_5": -0.1328125,
+        "pro_6": -0.1328125
+      },
+      "fit_means": {
+        "41101001": 0.09722222222222222,
+        "41101002": -0.3020833333333333
+      },
+      "cells": [
+        {
+          "fit": 41101001,
+          "proposal": "1",
+          "stream": 0,
+          "delta": 0.0703125
+        },
+        {
+          "fit": 41101001,
+          "proposal": "2",
+          "stream": 0,
+          "delta": 0.0625
+        },
+        {
+          "fit": 41101001,
+          "proposal": "3",
+          "stream": 0,
+          "delta": 0.0703125
+        },
+        {
+          "fit": 41101001,
+          "proposal": "pro_1",
+          "stream": 0,
+          "delta": 0.0703125
+        },
+        {
+          "fit": 41101001,
+          "proposal": "pro_2",
+          "stream": 0,
+          "delta": 0.0703125
+        },
+        {
+          "fit": 41101001,
+          "proposal": "pro_3",
+          "stream": 0,
+          "delta": 0.3203125
+        },
+        {
+          "fit": 41101001,
+          "proposal": "pro_4",
+          "stream": 0,
+          "delta": 0.0703125
+        },
+        {
+          "fit": 41101001,
+          "proposal": "pro_5",
+          "stream": 0,
+          "delta": 0.0703125
+        },
+        {
+          "fit": 41101001,
+          "proposal": "pro_6",
+          "stream": 0,
+          "delta": 0.0703125
+        },
+        {
+          "fit": 41101002,
+          "proposal": "1",
+          "stream": 0,
+          "delta": -0.3359375
+        },
+        {
+          "fit": 41101002,
+          "proposal": "2",
+          "stream": 0,
+          "delta": -0.34375
+        },
+        {
+          "fit": 41101002,
+          "proposal": "3",
+          "stream": 0,
+          "delta": -0.3359375
+        },
+        {
+          "fit": 41101002,
+          "proposal": "pro_1",
+          "stream": 0,
+          "delta": -0.3359375
+        },
+        {
+          "fit": 41101002,
+          "proposal": "pro_2",
+          "stream": 0,
+          "delta": -0.3359375
+        },
+        {
+          "fit": 41101002,
+          "proposal": "pro_3",
+          "stream": 0,
+          "delta": -0.0234375
+        },
+        {
+          "fit": 41101002,
+          "proposal": "pro_4",
+          "stream": 0,
+          "delta": -0.3359375
+        },
+        {
+          "fit": 41101002,
+          "proposal": "pro_5",
+          "stream": 0,
+          "delta": -0.3359375
+        },
+        {
+          "fit": 41101002,
+          "proposal": "pro_6",
+          "stream": 0,
+          "delta": -0.3359375
+        }
+      ]
+    },
+    "ES_paired-fixed:cow": {
+      "mean": -0.030381944444444444,
+      "ci95": [
+        -0.059027777777777776,
+        -0.012586805555555556
+      ],
+      "method": "100000 proposal resamples stratified by model; fixed fits, streams, maps",
+      "proposal_means": {
+        "1": -0.01953125,
+        "2": -0.1484375,
+        "3": -0.01953125,
+        "pro_1": -0.01953125,
+        "pro_2": -0.01953125,
+        "pro_3": 0.01171875,
+        "pro_4": -0.01953125,
+        "pro_5": -0.01953125,
+        "pro_6": -0.01953125
+      },
+      "fit_means": {
+        "41101001": -0.014756944444444444,
+        "41101002": -0.04600694444444445
+      },
+      "cells": [
+        {
+          "fit": 41101001,
+          "proposal": "1",
+          "stream": 0,
+          "delta": -0.0078125
+        },
+        {
+          "fit": 41101001,
+          "proposal": "2",
+          "stream": 0,
+          "delta": -0.1171875
+        },
+        {
+          "fit": 41101001,
+          "proposal": "3",
+          "stream": 0,
+          "delta": -0.0078125
+        },
+        {
+          "fit": 41101001,
+          "proposal": "pro_1",
+          "stream": 0,
+          "delta": -0.0078125
+        },
+        {
+          "fit": 41101001,
+          "proposal": "pro_2",
+          "stream": 0,
+          "delta": -0.0078125
+        },
+        {
+          "fit": 41101001,
+          "proposal": "pro_3",
+          "stream": 0,
+          "delta": 0.0390625
+        },
+        {
+          "fit": 41101001,
+          "proposal": "pro_4",
+          "stream": 0,
+          "delta": -0.0078125
+        },
+        {
+          "fit": 41101001,
+          "proposal": "pro_5",
+          "stream": 0,
+          "delta": -0.0078125
+        },
+        {
+          "fit": 41101001,
+          "proposal": "pro_6",
+          "stream": 0,
+          "delta": -0.0078125
+        },
+        {
+          "fit": 41101002,
+          "proposal": "1",
+          "stream": 0,
+          "delta": -0.03125
+        },
+        {
+          "fit": 41101002,
+          "proposal": "2",
+          "stream": 0,
+          "delta": -0.1796875
+        },
+        {
+          "fit": 41101002,
+          "proposal": "3",
+          "stream": 0,
+          "delta": -0.03125
+        },
+        {
+          "fit": 41101002,
+          "proposal": "pro_1",
+          "stream": 0,
+          "delta": -0.03125
+        },
+        {
+          "fit": 41101002,
+          "proposal": "pro_2",
+          "stream": 0,
+          "delta": -0.03125
+        },
+        {
+          "fit": 41101002,
+          "proposal": "pro_3",
+          "stream": 0,
+          "delta": -0.015625
+        },
+        {
+          "fit": 41101002,
+          "proposal": "pro_4",
+          "stream": 0,
+          "delta": -0.03125
+        },
+        {
+          "fit": 41101002,
+          "proposal": "pro_5",
+          "stream": 0,
+          "delta": -0.03125
+        },
+        {
+          "fit": 41101002,
+          "proposal": "pro_6",
+          "stream": 0,
+          "delta": -0.03125
+        }
+      ]
+    },
+    "ES_paired-N_paired:coverage": {
+      "mean": -0.1662326388888889,
+      "ci95": [
+        -0.1953125,
+        -0.12369791666666667
+      ],
+      "method": "100000 proposal resamples stratified by model; fixed fits, streams, maps",
+      "proposal_means": {
+        "1": -0.1953125,
+        "2": -0.125,
+        "3": -0.1953125,
+        "pro_1": -0.1953125,
+        "pro_2": -0.1953125,
+        "pro_3": -0.00390625,
+        "pro_4": -0.1953125,
+        "pro_5": -0.1953125,
+        "pro_6": -0.1953125
+      },
+      "fit_means": {
+        "41101001": -0.030381944444444444,
+        "41101002": -0.3020833333333333
+      },
+      "cells": [
+        {
+          "fit": 41101001,
+          "proposal": "1",
+          "stream": 0,
+          "delta": -0.0546875
+        },
+        {
+          "fit": 41101001,
+          "proposal": "2",
+          "stream": 0,
+          "delta": 0.09375
+        },
+        {
+          "fit": 41101001,
+          "proposal": "3",
+          "stream": 0,
+          "delta": -0.0546875
+        },
+        {
+          "fit": 41101001,
+          "proposal": "pro_1",
+          "stream": 0,
+          "delta": -0.0546875
+        },
+        {
+          "fit": 41101001,
+          "proposal": "pro_2",
+          "stream": 0,
+          "delta": -0.0546875
+        },
+        {
+          "fit": 41101001,
+          "proposal": "pro_3",
+          "stream": 0,
+          "delta": 0.015625
+        },
+        {
+          "fit": 41101001,
+          "proposal": "pro_4",
+          "stream": 0,
+          "delta": -0.0546875
+        },
+        {
+          "fit": 41101001,
+          "proposal": "pro_5",
+          "stream": 0,
+          "delta": -0.0546875
+        },
+        {
+          "fit": 41101001,
+          "proposal": "pro_6",
+          "stream": 0,
+          "delta": -0.0546875
+        },
+        {
+          "fit": 41101002,
+          "proposal": "1",
+          "stream": 0,
+          "delta": -0.3359375
+        },
+        {
+          "fit": 41101002,
+          "proposal": "2",
+          "stream": 0,
+          "delta": -0.34375
+        },
+        {
+          "fit": 41101002,
+          "proposal": "3",
+          "stream": 0,
+          "delta": -0.3359375
+        },
+        {
+          "fit": 41101002,
+          "proposal": "pro_1",
+          "stream": 0,
+          "delta": -0.3359375
+        },
+        {
+          "fit": 41101002,
+          "proposal": "pro_2",
+          "stream": 0,
+          "delta": -0.3359375
+        },
+        {
+          "fit": 41101002,
+          "proposal": "pro_3",
+          "stream": 0,
+          "delta": -0.0234375
+        },
+        {
+          "fit": 41101002,
+          "proposal": "pro_4",
+          "stream": 0,
+          "delta": -0.3359375
+        },
+        {
+          "fit": 41101002,
+          "proposal": "pro_5",
+          "stream": 0,
+          "delta": -0.3359375
+        },
+        {
+          "fit": 41101002,
+          "proposal": "pro_6",
+          "stream": 0,
+          "delta": -0.3359375
+        }
+      ]
+    },
+    "ES_paired-N_paired:cow": {
+      "mean": -0.04904513888888889,
+      "ci95": [
+        -0.07769097222222222,
+        -0.030381944444444444
+      ],
+      "method": "100000 proposal resamples stratified by model; fixed fits, streams, maps",
+      "proposal_means": {
+        "1": -0.0390625,
+        "2": -0.16796875,
+        "3": -0.0390625,
+        "pro_1": -0.0390625,
+        "pro_2": -0.0390625,
+        "pro_3": 0.0,
+        "pro_4": -0.0390625,
+        "pro_5": -0.0390625,
+        "pro_6": -0.0390625
+      },
+      "fit_means": {
+        "41101001": -0.052083333333333336,
+        "41101002": -0.04600694444444445
+      },
+      "cells": [
+        {
+          "fit": 41101001,
+          "proposal": "1",
+          "stream": 0,
+          "delta": -0.046875
+        },
+        {
+          "fit": 41101001,
+          "proposal": "2",
+          "stream": 0,
+          "delta": -0.15625
+        },
+        {
+          "fit": 41101001,
+          "proposal": "3",
+          "stream": 0,
+          "delta": -0.046875
+        },
+        {
+          "fit": 41101001,
+          "proposal": "pro_1",
+          "stream": 0,
+          "delta": -0.046875
+        },
+        {
+          "fit": 41101001,
+          "proposal": "pro_2",
+          "stream": 0,
+          "delta": -0.046875
+        },
+        {
+          "fit": 41101001,
+          "proposal": "pro_3",
+          "stream": 0,
+          "delta": 0.015625
+        },
+        {
+          "fit": 41101001,
+          "proposal": "pro_4",
+          "stream": 0,
+          "delta": -0.046875
+        },
+        {
+          "fit": 41101001,
+          "proposal": "pro_5",
+          "stream": 0,
+          "delta": -0.046875
+        },
+        {
+          "fit": 41101001,
+          "proposal": "pro_6",
+          "stream": 0,
+          "delta": -0.046875
+        },
+        {
+          "fit": 41101002,
+          "proposal": "1",
+          "stream": 0,
+          "delta": -0.03125
+        },
+        {
+          "fit": 41101002,
+          "proposal": "2",
+          "stream": 0,
+          "delta": -0.1796875
+        },
+        {
+          "fit": 41101002,
+          "proposal": "3",
+          "stream": 0,
+          "delta": -0.03125
+        },
+        {
+          "fit": 41101002,
+          "proposal": "pro_1",
+          "stream": 0,
+          "delta": -0.03125
+        },
+        {
+          "fit": 41101002,
+          "proposal": "pro_2",
+          "stream": 0,
+          "delta": -0.03125
+        },
+        {
+          "fit": 41101002,
+          "proposal": "pro_3",
+          "stream": 0,
+          "delta": -0.015625
+        },
+        {
+          "fit": 41101002,
+          "proposal": "pro_4",
+          "stream": 0,
+          "delta": -0.03125
+        },
+        {
+          "fit": 41101002,
+          "proposal": "pro_5",
+          "stream": 0,
+          "delta": -0.03125
+        },
+        {
+          "fit": 41101002,
+          "proposal": "pro_6",
+          "stream": 0,
+          "delta": -0.03125
+        }
+      ]
+    },
+    "N_paired-fixed:coverage": {
+      "mean": 0.06380208333333333,
+      "ci95": [
+        0.04513888888888889,
+        0.0837673611111111
+      ],
+      "method": "100000 proposal resamples stratified by model; fixed fits, streams, maps",
+      "proposal_means": {
+        "1": 0.0625,
+        "2": -0.015625,
+        "3": 0.0625,
+        "pro_1": 0.0625,
+        "pro_2": 0.0625,
+        "pro_3": 0.15234375,
+        "pro_4": 0.0625,
+        "pro_5": 0.0625,
+        "pro_6": 0.0625
+      },
+      "fit_means": {
+        "41101001": 0.12760416666666666,
+        "41101002": 0.0
+      },
+      "cells": [
+        {
+          "fit": 41101001,
+          "proposal": "1",
+          "stream": 0,
+          "delta": 0.125
+        },
+        {
+          "fit": 41101001,
+          "proposal": "2",
+          "stream": 0,
+          "delta": -0.03125
+        },
+        {
+          "fit": 41101001,
+          "proposal": "3",
+          "stream": 0,
+          "delta": 0.125
+        },
+        {
+          "fit": 41101001,
+          "proposal": "pro_1",
+          "stream": 0,
+          "delta": 0.125
+        },
+        {
+          "fit": 41101001,
+          "proposal": "pro_2",
+          "stream": 0,
+          "delta": 0.125
+        },
+        {
+          "fit": 41101001,
+          "proposal": "pro_3",
+          "stream": 0,
+          "delta": 0.3046875
+        },
+        {
+          "fit": 41101001,
+          "proposal": "pro_4",
+          "stream": 0,
+          "delta": 0.125
+        },
+        {
+          "fit": 41101001,
+          "proposal": "pro_5",
+          "stream": 0,
+          "delta": 0.125
+        },
+        {
+          "fit": 41101001,
+          "proposal": "pro_6",
+          "stream": 0,
+          "delta": 0.125
+        },
+        {
+          "fit": 41101002,
+          "proposal": "1",
+          "stream": 0,
+          "delta": 0.0
+        },
+        {
+          "fit": 41101002,
+          "proposal": "2",
+          "stream": 0,
+          "delta": 0.0
+        },
+        {
+          "fit": 41101002,
+          "proposal": "3",
+          "stream": 0,
+          "delta": 0.0
+        },
+        {
+          "fit": 41101002,
+          "proposal": "pro_1",
+          "stream": 0,
+          "delta": 0.0
+        },
+        {
+          "fit": 41101002,
+          "proposal": "pro_2",
+          "stream": 0,
+          "delta": 0.0
+        },
+        {
+          "fit": 41101002,
+          "proposal": "pro_3",
+          "stream": 0,
+          "delta": 0.0
+        },
+        {
+          "fit": 41101002,
+          "proposal": "pro_4",
+          "stream": 0,
+          "delta": 0.0
+        },
+        {
+          "fit": 41101002,
+          "proposal": "pro_5",
+          "stream": 0,
+          "delta": 0.0
+        },
+        {
+          "fit": 41101002,
+          "proposal": "pro_6",
+          "stream": 0,
+          "delta": 0.0
+        }
+      ]
+    },
+    "N_paired-fixed:cow": {
+      "mean": 0.018663194444444444,
+      "ci95": [
+        0.016927083333333332,
+        0.01953125
+      ],
+      "method": "100000 proposal resamples stratified by model; fixed fits, streams, maps",
+      "proposal_means": {
+        "1": 0.01953125,
+        "2": 0.01953125,
+        "3": 0.01953125,
+        "pro_1": 0.01953125,
+        "pro_2": 0.01953125,
+        "pro_3": 0.01171875,
+        "pro_4": 0.01953125,
+        "pro_5": 0.01953125,
+        "pro_6": 0.01953125
+      },
+      "fit_means": {
+        "41101001": 0.03732638888888889,
+        "41101002": 0.0
+      },
+      "cells": [
+        {
+          "fit": 41101001,
+          "proposal": "1",
+          "stream": 0,
+          "delta": 0.0390625
+        },
+        {
+          "fit": 41101001,
+          "proposal": "2",
+          "stream": 0,
+          "delta": 0.0390625
+        },
+        {
+          "fit": 41101001,
+          "proposal": "3",
+          "stream": 0,
+          "delta": 0.0390625
+        },
+        {
+          "fit": 41101001,
+          "proposal": "pro_1",
+          "stream": 0,
+          "delta": 0.0390625
+        },
+        {
+          "fit": 41101001,
+          "proposal": "pro_2",
+          "stream": 0,
+          "delta": 0.0390625
+        },
+        {
+          "fit": 41101001,
+          "proposal": "pro_3",
+          "stream": 0,
+          "delta": 0.0234375
+        },
+        {
+          "fit": 41101001,
+          "proposal": "pro_4",
+          "stream": 0,
+          "delta": 0.0390625
+        },
+        {
+          "fit": 41101001,
+          "proposal": "pro_5",
+          "stream": 0,
+          "delta": 0.0390625
+        },
+        {
+          "fit": 41101001,
+          "proposal": "pro_6",
+          "stream": 0,
+          "delta": 0.0390625
+        },
+        {
+          "fit": 41101002,
+          "proposal": "1",
+          "stream": 0,
+          "delta": 0.0
+        },
+        {
+          "fit": 41101002,
+          "proposal": "2",
+          "stream": 0,
+          "delta": 0.0
+        },
+        {
+          "fit": 41101002,
+          "proposal": "3",
+          "stream": 0,
+          "delta": 0.0
+        },
+        {
+          "fit": 41101002,
+          "proposal": "pro_1",
+          "stream": 0,
+          "delta": 0.0
+        },
+        {
+          "fit": 41101002,
+          "proposal": "pro_2",
+          "stream": 0,
+          "delta": 0.0
+        },
+        {
+          "fit": 41101002,
+          "proposal": "pro_3",
+          "stream": 0,
+          "delta": 0.0
+        },
+        {
+          "fit": 41101002,
+          "proposal": "pro_4",
+          "stream": 0,
+          "delta": 0.0
+        },
+        {
+          "fit": 41101002,
+          "proposal": "pro_5",
+          "stream": 0,
+          "delta": 0.0
+        },
+        {
+          "fit": 41101002,
+          "proposal": "pro_6",
+          "stream": 0,
+          "delta": 0.0
+        }
+      ]
+    }
+  }
+}

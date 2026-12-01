@@ -1,0 +1,78 @@
+{
+  "P1": {
+    "contrast": {
+      "mean": 0.18575,
+      "ci95": [
+        0.0,
+        0.38625
+      ],
+      "unit_values": {
+        "2026081911": 0.0,
+        "2026081912": 0.515,
+        "2026081913": 0.0,
+        "2026081914": 0.228
+      },
+      "independent_fit_clusters": 4,
+      "ordered_resamples": 256,
+      "method": "exact enumeration percentile controller cluster bootstrap"
+    },
+    "full_repair": {
+      "DTC": {
+        "k": 8,
+        "n": 8,
+        "ci95": [
+          0.6305833524471809,
+          1.0
+        ],
+        "interpretation": "descriptive Clopper-Pearson; shared-controller streams are dependent"
+      },
+      "N": {
+        "k": 5,
+        "n": 8,
+        "ci95": [
+          0.24486321636655156,
+          0.9147665858627465
+        ],
+        "interpretation": "descriptive Clopper-Pearson; shared-controller streams are dependent"
+      }
+    }
+  },
+  "P2": {
+    "contrast": {
+      "mean": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "unit_values": {
+        "2026081911": 0.0,
+        "2026081912": 0.0,
+        "2026081913": 0.0,
+        "2026081914": 0.0
+      },
+      "independent_fit_clusters": 4,
+      "ordered_resamples": 256,
+      "method": "exact enumeration percentile controller cluster bootstrap"
+    },
+    "full_repair": {
+      "DTC": {
+        "k": 0,
+        "n": 8,
+        "ci95": [
+          0.0,
+          0.3694166475528192
+        ],
+        "interpretation": "descriptive Clopper-Pearson; shared-controller streams are dependent"
+      },
+      "N": {
+        "k": 0,
+        "n": 8,
+        "ci95": [
+          0.0,
+          0.3694166475528192
+        ],
+        "interpretation": "descriptive Clopper-Pearson; shared-controller streams are dependent"
+      }
+    }
+  }
+}

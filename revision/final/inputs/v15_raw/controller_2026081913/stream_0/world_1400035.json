@@ -1,0 +1,400 @@
+{
+  "arms": {
+    "ES": {
+      "E_hit": false,
+      "Q": 0.6,
+      "R": 0.6,
+      "canonical_prefix_depth": 3,
+      "es_challenges": [
+        {
+          "blocker": "C",
+          "decision_impact": 0.5,
+          "evidence_edge": [
+            "D",
+            "C"
+          ],
+          "evidence_edge_probability_before": 0.1,
+          "mask": "11000",
+          "pair": [
+            "D",
+            "C"
+          ],
+          "pair_key": "C|D",
+          "probe_target": "D"
+        }
+      ],
+      "es_pair_evidence": {
+        "C|D": false
+      },
+      "es_provider_decision_movement": false,
+      "final_achievements": {
+        "A": true,
+        "B": true,
+        "C": true,
+        "D": false,
+        "E": false
+      },
+      "first_hit_order": [
+        "A",
+        "B",
+        "C"
+      ],
+      "first_hit_steps": {
+        "A": 5,
+        "B": 6,
+        "C": 129,
+        "D": null,
+        "E": null
+      },
+      "full_chain": 0,
+      "mode": "ES",
+      "native_return": 5.099999999999999,
+      "optimizer_steps": 0,
+      "private_state_absent_from_policy_inputs": true,
+      "selection_mode": "ES",
+      "step_count": 193,
+      "stop_reason": "TERMINAL",
+      "target_action_counts": {
+        "A": 0,
+        "B": 6,
+        "C": 0,
+        "D": 187,
+        "E": 0
+      }
+    },
+    "N": {
+      "E_hit": false,
+      "Q": 0.6,
+      "R": 0.6,
+      "canonical_prefix_depth": 3,
+      "es_challenges": [],
+      "es_pair_evidence": {},
+      "es_provider_decision_movement": false,
+      "final_achievements": {
+        "A": true,
+        "B": true,
+        "C": true,
+        "D": false,
+        "E": false
+      },
+      "first_hit_order": [
+        "A",
+        "B",
+        "C"
+      ],
+      "first_hit_steps": {
+        "A": 1,
+        "B": 2,
+        "C": 53,
+        "D": null,
+        "E": null
+      },
+      "full_chain": 0,
+      "mode": "N",
+      "native_return": 6.099999999999999,
+      "optimizer_steps": 0,
+      "private_state_absent_from_policy_inputs": true,
+      "selection_mode": "N",
+      "step_count": 128,
+      "stop_reason": "TERMINAL",
+      "target_action_counts": {
+        "A": 1,
+        "B": 1,
+        "C": 51,
+        "D": 75,
+        "E": 0
+      }
+    }
+  },
+  "es_history_after": {
+    "A|B": {
+      "attempts": 18,
+      "consecutive_zero_yield": 0,
+      "cooldown_until_world": 1400036,
+      "discriminating_yield": 0,
+      "first_hit_yield": 18,
+      "pair": [
+        "A",
+        "B"
+      ],
+      "retired": false
+    },
+    "B|C": {
+      "attempts": 18,
+      "consecutive_zero_yield": 0,
+      "cooldown_until_world": 1400036,
+      "discriminating_yield": 0,
+      "first_hit_yield": 0,
+      "pair": [
+        "C",
+        "B"
+      ],
+      "retired": false
+    },
+    "C|D": {
+      "attempts": 6,
+      "consecutive_zero_yield": 0,
+      "cooldown_until_world": 1400038,
+      "discriminating_yield": 0,
+      "first_hit_yield": 2,
+      "pair": [
+        "D",
+        "C"
+      ],
+      "retired": false
+    }
+  },
+  "graphs_after": {
+    "ES": {
+      "alpha": [
+        1.0,
+        7.0,
+        11.0,
+        9.0,
+        9.0,
+        9.0,
+        1.0,
+        11.0,
+        9.0,
+        9.0,
+        1.0,
+        1.0,
+        1.0,
+        9.0,
+        9.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        9.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "arm": "U",
+      "beta": [
+        1.0,
+        9.0,
+        1.0,
+        1.0,
+        1.0,
+        7.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        11.0,
+        11.0,
+        1.0,
+        1.0,
+        1.0,
+        9.0,
+        9.0,
+        9.0,
+        1.0,
+        1.0,
+        9.0,
+        9.0,
+        9.0,
+        9.0,
+        1.0
+      ],
+      "first_hit_count": 32,
+      "pending_counter": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pending_positive": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "update_count": 35
+    },
+    "N": {
+      "alpha": [
+        1.0,
+        20.0,
+        19.0,
+        11.0,
+        9.0,
+        9.0,
+        1.0,
+        19.0,
+        11.0,
+        9.0,
+        1.0,
+        1.0,
+        1.0,
+        11.0,
+        9.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        9.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "arm": "U",
+      "beta": [
+        1.0,
+        9.0,
+        1.0,
+        1.0,
+        1.0,
+        20.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        19.0,
+        19.0,
+        1.0,
+        1.0,
+        1.0,
+        11.0,
+        11.0,
+        11.0,
+        1.0,
+        1.0,
+        9.0,
+        9.0,
+        9.0,
+        9.0,
+        1.0
+      ],
+      "first_hit_count": 52,
+      "pending_counter": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pending_positive": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "update_count": 35
+    }
+  },
+  "identity": [
+    2026081913,
+    0,
+    1400035
+  ],
+  "paired_uniforms": {
+    "action": [
+      2026081913,
+      1400035,
+      0,
+      12,
+      20260828,
+      15
+    ],
+    "target": [
+      2026081913,
+      1400035,
+      0,
+      11,
+      20260828,
+      15
+    ]
+  },
+  "phase": "acquisition",
+  "schema": "pc3-v15-p1-evidence-seeking/v1"
+}

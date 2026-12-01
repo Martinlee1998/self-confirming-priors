@@ -1,0 +1,888 @@
+{
+  "physical": {
+    "acq": 3840,
+    "eval": 9600
+  },
+  "actions": {
+    "acq": 609963,
+    "eval": 1587295
+  },
+  "summary": [
+    {
+      "prior": "P2",
+      "window": 100,
+      "group": "all",
+      "graphs": 12,
+      "R_DTC_minus_N": 0.0,
+      "stream_contrasts": {
+        "2026081911/401": 0.0,
+        "2026081911/402": 0.0,
+        "2026081912/401": 0.0,
+        "2026081912/402": 0.0,
+        "2026081913/401": 0.0,
+        "2026081913/402": 0.0,
+        "2026081914/401": 0.0,
+        "2026081914/402": 0.0,
+        "29001101/401": 0.0,
+        "29001101/402": 0.0,
+        "29001102/401": 0.0,
+        "29001102/402": 0.0
+      },
+      "delta_above_equal_below": [
+        0,
+        12,
+        0
+      ],
+      "N": {
+        "states": {
+          "none": 12
+        },
+        "whole_provider_equal_oracle": 0,
+        "R": 0.20000000000000004,
+        "acquisition": {
+          "worlds": 480,
+          "actions": 77974,
+          "ordered_b_before_t_worlds": 1,
+          "at_start_wrong_active_worlds": 480,
+          "reached_disputed_mask_worlds": 480,
+          "active_bottleneck_queries": 1002,
+          "bottleneck_queries_without_timeout_streak": 480,
+          "bottleneck_ordinary_target_windows": 1002,
+          "bottleneck_full_length_windows": 528,
+          "bottleneck_qualifying_timeouts": 522,
+          "bottleneck_live_next_queries_with_candidate": 522,
+          "bottleneck_queried_worlds": 480,
+          "qualifying_bottleneck_worlds": 410,
+          "challenged_bottleneck_worlds": 0,
+          "challenged_b_hit_worlds": 0,
+          "challenged_b_then_t_worlds": 0
+        }
+      },
+      "DTC": {
+        "states": {
+          "none": 12
+        },
+        "whole_provider_equal_oracle": 0,
+        "R": 0.20000000000000004,
+        "acquisition": {
+          "worlds": 480,
+          "actions": 76215,
+          "ordered_b_before_t_worlds": 20,
+          "at_start_wrong_active_worlds": 480,
+          "reached_disputed_mask_worlds": 480,
+          "active_bottleneck_queries": 982,
+          "bottleneck_queries_without_timeout_streak": 564,
+          "bottleneck_ordinary_target_windows": 564,
+          "bottleneck_full_length_windows": 419,
+          "bottleneck_qualifying_timeouts": 418,
+          "challenge_windows": 425,
+          "challenge_actions": 24992,
+          "bottleneck_live_next_queries_with_candidate": 418,
+          "bottleneck_target_challenges": 418,
+          "bottleneck_queried_worlds": 480,
+          "qualifying_bottleneck_worlds": 410,
+          "challenged_bottleneck_worlds": 410,
+          "challenged_b_hit_worlds": 45,
+          "challenged_b_then_t_worlds": 20,
+          "b_hit_in_targeted_window": 45,
+          "t_hit_later_same_world_after_in_window_b": 20
+        }
+      },
+      "excess_total_actions": -1759
+    },
+    {
+      "prior": "P2",
+      "window": 100,
+      "group": "original4",
+      "graphs": 8,
+      "R_DTC_minus_N": 0.0,
+      "stream_contrasts": {
+        "2026081911/401": 0.0,
+        "2026081911/402": 0.0,
+        "2026081912/401": 0.0,
+        "2026081912/402": 0.0,
+        "2026081913/401": 0.0,
+        "2026081913/402": 0.0,
+        "2026081914/401": 0.0,
+        "2026081914/402": 0.0
+      },
+      "delta_above_equal_below": [
+        0,
+        8,
+        0
+      ],
+      "N": {
+        "states": {
+          "none": 8
+        },
+        "whole_provider_equal_oracle": 0,
+        "R": 0.201,
+        "acquisition": {
+          "worlds": 320,
+          "actions": 52665,
+          "ordered_b_before_t_worlds": 1,
+          "at_start_wrong_active_worlds": 320,
+          "reached_disputed_mask_worlds": 320,
+          "active_bottleneck_queries": 673,
+          "bottleneck_queries_without_timeout_streak": 320,
+          "bottleneck_ordinary_target_windows": 673,
+          "bottleneck_full_length_windows": 357,
+          "bottleneck_qualifying_timeouts": 353,
+          "bottleneck_live_next_queries_with_candidate": 353,
+          "bottleneck_queried_worlds": 320,
+          "qualifying_bottleneck_worlds": 272,
+          "challenged_bottleneck_worlds": 0,
+          "challenged_b_hit_worlds": 0,
+          "challenged_b_then_t_worlds": 0
+        }
+      },
+      "DTC": {
+        "states": {
+          "none": 8
+        },
+        "whole_provider_equal_oracle": 0,
+        "R": 0.201,
+        "acquisition": {
+          "worlds": 320,
+          "actions": 50535,
+          "ordered_b_before_t_worlds": 14,
+          "at_start_wrong_active_worlds": 320,
+          "reached_disputed_mask_worlds": 320,
+          "active_bottleneck_queries": 648,
+          "bottleneck_queries_without_timeout_streak": 372,
+          "bottleneck_ordinary_target_windows": 372,
+          "bottleneck_full_length_windows": 276,
+          "bottleneck_qualifying_timeouts": 276,
+          "challenge_windows": 283,
+          "challenge_actions": 16189,
+          "bottleneck_live_next_queries_with_candidate": 276,
+          "bottleneck_target_challenges": 276,
+          "bottleneck_queried_worlds": 320,
+          "qualifying_bottleneck_worlds": 272,
+          "challenged_bottleneck_worlds": 272,
+          "challenged_b_hit_worlds": 37,
+          "challenged_b_then_t_worlds": 14,
+          "b_hit_in_targeted_window": 37,
+          "t_hit_later_same_world_after_in_window_b": 14
+        }
+      },
+      "excess_total_actions": -2130
+    },
+    {
+      "prior": "P2",
+      "window": 100,
+      "group": "imitation2",
+      "graphs": 4,
+      "R_DTC_minus_N": 0.0,
+      "stream_contrasts": {
+        "29001101/401": 0.0,
+        "29001101/402": 0.0,
+        "29001102/401": 0.0,
+        "29001102/402": 0.0
+      },
+      "delta_above_equal_below": [
+        0,
+        4,
+        0
+      ],
+      "N": {
+        "states": {
+          "none": 4
+        },
+        "whole_provider_equal_oracle": 0,
+        "R": 0.198,
+        "acquisition": {
+          "worlds": 160,
+          "actions": 25309,
+          "ordered_b_before_t_worlds": 0,
+          "at_start_wrong_active_worlds": 160,
+          "reached_disputed_mask_worlds": 160,
+          "active_bottleneck_queries": 329,
+          "bottleneck_queries_without_timeout_streak": 160,
+          "bottleneck_ordinary_target_windows": 329,
+          "bottleneck_full_length_windows": 171,
+          "bottleneck_qualifying_timeouts": 169,
+          "bottleneck_live_next_queries_with_candidate": 169,
+          "bottleneck_queried_worlds": 160,
+          "qualifying_bottleneck_worlds": 138,
+          "challenged_bottleneck_worlds": 0,
+          "challenged_b_hit_worlds": 0,
+          "challenged_b_then_t_worlds": 0
+        }
+      },
+      "DTC": {
+        "states": {
+          "none": 4
+        },
+        "whole_provider_equal_oracle": 0,
+        "R": 0.198,
+        "acquisition": {
+          "worlds": 160,
+          "actions": 25680,
+          "ordered_b_before_t_worlds": 6,
+          "at_start_wrong_active_worlds": 160,
+          "reached_disputed_mask_worlds": 160,
+          "active_bottleneck_queries": 334,
+          "bottleneck_queries_without_timeout_streak": 192,
+          "bottleneck_ordinary_target_windows": 192,
+          "bottleneck_full_length_windows": 143,
+          "bottleneck_qualifying_timeouts": 142,
+          "challenge_windows": 142,
+          "challenge_actions": 8803,
+          "bottleneck_live_next_queries_with_candidate": 142,
+          "bottleneck_target_challenges": 142,
+          "b_hit_in_targeted_window": 8,
+          "t_hit_later_same_world_after_in_window_b": 6,
+          "bottleneck_queried_worlds": 160,
+          "qualifying_bottleneck_worlds": 138,
+          "challenged_bottleneck_worlds": 138,
+          "challenged_b_hit_worlds": 8,
+          "challenged_b_then_t_worlds": 6
+        }
+      },
+      "excess_total_actions": 371
+    },
+    {
+      "prior": "P2",
+      "window": 1000,
+      "group": "all",
+      "graphs": 12,
+      "R_DTC_minus_N": 0.0,
+      "stream_contrasts": {
+        "2026081911/401": 0.0,
+        "2026081911/402": 0.0,
+        "2026081912/401": 0.0,
+        "2026081912/402": 0.0,
+        "2026081913/401": 0.0,
+        "2026081913/402": 0.0,
+        "2026081914/401": 0.0,
+        "2026081914/402": 0.0,
+        "29001101/401": 0.0,
+        "29001101/402": 0.0,
+        "29001102/401": 0.0,
+        "29001102/402": 0.0
+      },
+      "delta_above_equal_below": [
+        0,
+        12,
+        0
+      ],
+      "N": {
+        "states": {
+          "none": 12
+        },
+        "whole_provider_equal_oracle": 0,
+        "R": 0.19983333333333334,
+        "acquisition": {
+          "worlds": 480,
+          "actions": 77262,
+          "ordered_b_before_t_worlds": 1,
+          "at_start_wrong_active_worlds": 480,
+          "reached_disputed_mask_worlds": 480,
+          "active_bottleneck_queries": 480,
+          "bottleneck_queries_without_timeout_streak": 480,
+          "bottleneck_ordinary_target_windows": 480,
+          "bottleneck_queried_worlds": 480,
+          "qualifying_bottleneck_worlds": 0,
+          "challenged_bottleneck_worlds": 0,
+          "challenged_b_hit_worlds": 0,
+          "challenged_b_then_t_worlds": 0
+        }
+      },
+      "DTC": {
+        "states": {
+          "none": 12
+        },
+        "whole_provider_equal_oracle": 0,
+        "R": 0.19983333333333334,
+        "acquisition": {
+          "worlds": 480,
+          "actions": 77262,
+          "ordered_b_before_t_worlds": 1,
+          "at_start_wrong_active_worlds": 480,
+          "reached_disputed_mask_worlds": 480,
+          "active_bottleneck_queries": 480,
+          "bottleneck_queries_without_timeout_streak": 480,
+          "bottleneck_ordinary_target_windows": 480,
+          "bottleneck_queried_worlds": 480,
+          "qualifying_bottleneck_worlds": 0,
+          "challenged_bottleneck_worlds": 0,
+          "challenged_b_hit_worlds": 0,
+          "challenged_b_then_t_worlds": 0
+        }
+      },
+      "excess_total_actions": 0
+    },
+    {
+      "prior": "P2",
+      "window": 1000,
+      "group": "original4",
+      "graphs": 8,
+      "R_DTC_minus_N": 0.0,
+      "stream_contrasts": {
+        "2026081911/401": 0.0,
+        "2026081911/402": 0.0,
+        "2026081912/401": 0.0,
+        "2026081912/402": 0.0,
+        "2026081913/401": 0.0,
+        "2026081913/402": 0.0,
+        "2026081914/401": 0.0,
+        "2026081914/402": 0.0
+      },
+      "delta_above_equal_below": [
+        0,
+        8,
+        0
+      ],
+      "N": {
+        "states": {
+          "none": 8
+        },
+        "whole_provider_equal_oracle": 0,
+        "R": 0.20075,
+        "acquisition": {
+          "worlds": 320,
+          "actions": 51969,
+          "ordered_b_before_t_worlds": 1,
+          "at_start_wrong_active_worlds": 320,
+          "reached_disputed_mask_worlds": 320,
+          "active_bottleneck_queries": 320,
+          "bottleneck_queries_without_timeout_streak": 320,
+          "bottleneck_ordinary_target_windows": 320,
+          "bottleneck_queried_worlds": 320,
+          "qualifying_bottleneck_worlds": 0,
+          "challenged_bottleneck_worlds": 0,
+          "challenged_b_hit_worlds": 0,
+          "challenged_b_then_t_worlds": 0
+        }
+      },
+      "DTC": {
+        "states": {
+          "none": 8
+        },
+        "whole_provider_equal_oracle": 0,
+        "R": 0.20075,
+        "acquisition": {
+          "worlds": 320,
+          "actions": 51969,
+          "ordered_b_before_t_worlds": 1,
+          "at_start_wrong_active_worlds": 320,
+          "reached_disputed_mask_worlds": 320,
+          "active_bottleneck_queries": 320,
+          "bottleneck_queries_without_timeout_streak": 320,
+          "bottleneck_ordinary_target_windows": 320,
+          "bottleneck_queried_worlds": 320,
+          "qualifying_bottleneck_worlds": 0,
+          "challenged_bottleneck_worlds": 0,
+          "challenged_b_hit_worlds": 0,
+          "challenged_b_then_t_worlds": 0
+        }
+      },
+      "excess_total_actions": 0
+    },
+    {
+      "prior": "P2",
+      "window": 1000,
+      "group": "imitation2",
+      "graphs": 4,
+      "R_DTC_minus_N": 0.0,
+      "stream_contrasts": {
+        "29001101/401": 0.0,
+        "29001101/402": 0.0,
+        "29001102/401": 0.0,
+        "29001102/402": 0.0
+      },
+      "delta_above_equal_below": [
+        0,
+        4,
+        0
+      ],
+      "N": {
+        "states": {
+          "none": 4
+        },
+        "whole_provider_equal_oracle": 0,
+        "R": 0.198,
+        "acquisition": {
+          "worlds": 160,
+          "actions": 25293,
+          "ordered_b_before_t_worlds": 0,
+          "at_start_wrong_active_worlds": 160,
+          "reached_disputed_mask_worlds": 160,
+          "active_bottleneck_queries": 160,
+          "bottleneck_queries_without_timeout_streak": 160,
+          "bottleneck_ordinary_target_windows": 160,
+          "bottleneck_queried_worlds": 160,
+          "qualifying_bottleneck_worlds": 0,
+          "challenged_bottleneck_worlds": 0,
+          "challenged_b_hit_worlds": 0,
+          "challenged_b_then_t_worlds": 0
+        }
+      },
+      "DTC": {
+        "states": {
+          "none": 4
+        },
+        "whole_provider_equal_oracle": 0,
+        "R": 0.198,
+        "acquisition": {
+          "worlds": 160,
+          "actions": 25293,
+          "ordered_b_before_t_worlds": 0,
+          "at_start_wrong_active_worlds": 160,
+          "reached_disputed_mask_worlds": 160,
+          "active_bottleneck_queries": 160,
+          "bottleneck_queries_without_timeout_streak": 160,
+          "bottleneck_ordinary_target_windows": 160,
+          "bottleneck_queried_worlds": 160,
+          "qualifying_bottleneck_worlds": 0,
+          "challenged_bottleneck_worlds": 0,
+          "challenged_b_hit_worlds": 0,
+          "challenged_b_then_t_worlds": 0
+        }
+      },
+      "excess_total_actions": 0
+    },
+    {
+      "prior": "P1",
+      "window": 100,
+      "group": "all",
+      "graphs": 12,
+      "R_DTC_minus_N": 0.40650000000000003,
+      "stream_contrasts": {
+        "2026081911/401": 0.0,
+        "2026081911/402": 0.0,
+        "2026081912/401": 0.512,
+        "2026081912/402": 0.508,
+        "2026081913/401": 0.0,
+        "2026081913/402": 0.0,
+        "2026081914/401": 0.43,
+        "2026081914/402": 0.438,
+        "29001101/401": 0.706,
+        "29001101/402": 0.768,
+        "29001102/401": 0.732,
+        "29001102/402": 0.784
+      },
+      "delta_above_equal_below": [
+        8,
+        4,
+        0
+      ],
+      "N": {
+        "states": {
+          "full": 4,
+          "none": 8
+        },
+        "whole_provider_equal_oracle": 4,
+        "R": 0.20099999999999998,
+        "acquisition": {
+          "worlds": 480,
+          "actions": 74085,
+          "ordered_b_before_t_worlds": 149,
+          "at_start_wrong_active_worlds": 371,
+          "reached_disputed_mask_worlds": 480,
+          "active_bottleneck_queries": 685,
+          "bottleneck_queries_without_timeout_streak": 371,
+          "bottleneck_ordinary_target_windows": 685,
+          "bottleneck_full_length_windows": 320,
+          "bottleneck_qualifying_timeouts": 314,
+          "bottleneck_live_next_queries_with_candidate": 314,
+          "bottleneck_queried_worlds": 371,
+          "qualifying_bottleneck_worlds": 272,
+          "challenged_bottleneck_worlds": 0,
+          "challenged_b_hit_worlds": 0,
+          "challenged_b_then_t_worlds": 0
+        }
+      },
+      "DTC": {
+        "states": {
+          "full": 12
+        },
+        "whole_provider_equal_oracle": 12,
+        "R": 0.6075,
+        "acquisition": {
+          "worlds": 480,
+          "actions": 77169,
+          "ordered_b_before_t_worlds": 429,
+          "at_start_wrong_active_worlds": 139,
+          "reached_disputed_mask_worlds": 480,
+          "active_bottleneck_queries": 231,
+          "bottleneck_queries_without_timeout_streak": 140,
+          "bottleneck_ordinary_target_windows": 140,
+          "bottleneck_full_length_windows": 95,
+          "bottleneck_qualifying_timeouts": 91,
+          "challenge_windows": 335,
+          "challenge_actions": 15681,
+          "bottleneck_live_next_queries_with_candidate": 91,
+          "bottleneck_target_challenges": 91,
+          "b_hit_in_targeted_window": 78,
+          "t_hit_later_same_world_after_in_window_b": 69,
+          "bottleneck_queried_worlds": 139,
+          "qualifying_bottleneck_worlds": 91,
+          "challenged_bottleneck_worlds": 91,
+          "challenged_b_hit_worlds": 78,
+          "challenged_b_then_t_worlds": 69
+        }
+      },
+      "excess_total_actions": 3084
+    },
+    {
+      "prior": "P1",
+      "window": 100,
+      "group": "original4",
+      "graphs": 8,
+      "R_DTC_minus_N": 0.236,
+      "stream_contrasts": {
+        "2026081911/401": 0.0,
+        "2026081911/402": 0.0,
+        "2026081912/401": 0.512,
+        "2026081912/402": 0.508,
+        "2026081913/401": 0.0,
+        "2026081913/402": 0.0,
+        "2026081914/401": 0.43,
+        "2026081914/402": 0.438
+      },
+      "delta_above_equal_below": [
+        4,
+        4,
+        0
+      ],
+      "N": {
+        "states": {
+          "full": 4,
+          "none": 4
+        },
+        "whole_provider_equal_oracle": 4,
+        "R": 0.30025,
+        "acquisition": {
+          "worlds": 320,
+          "actions": 51495,
+          "ordered_b_before_t_worlds": 149,
+          "at_start_wrong_active_worlds": 211,
+          "reached_disputed_mask_worlds": 320,
+          "active_bottleneck_queries": 381,
+          "bottleneck_queries_without_timeout_streak": 211,
+          "bottleneck_ordinary_target_windows": 381,
+          "bottleneck_full_length_windows": 176,
+          "bottleneck_qualifying_timeouts": 170,
+          "bottleneck_live_next_queries_with_candidate": 170,
+          "bottleneck_queried_worlds": 211,
+          "qualifying_bottleneck_worlds": 142,
+          "challenged_bottleneck_worlds": 0,
+          "challenged_b_hit_worlds": 0,
+          "challenged_b_then_t_worlds": 0
+        }
+      },
+      "DTC": {
+        "states": {
+          "full": 8
+        },
+        "whole_provider_equal_oracle": 8,
+        "R": 0.53625,
+        "acquisition": {
+          "worlds": 320,
+          "actions": 53641,
+          "ordered_b_before_t_worlds": 277,
+          "at_start_wrong_active_worlds": 99,
+          "reached_disputed_mask_worlds": 320,
+          "active_bottleneck_queries": 159,
+          "bottleneck_queries_without_timeout_streak": 100,
+          "bottleneck_ordinary_target_windows": 100,
+          "bottleneck_full_length_windows": 63,
+          "bottleneck_qualifying_timeouts": 59,
+          "challenge_windows": 263,
+          "challenge_actions": 13351,
+          "bottleneck_live_next_queries_with_candidate": 59,
+          "bottleneck_target_challenges": 59,
+          "b_hit_in_targeted_window": 46,
+          "t_hit_later_same_world_after_in_window_b": 37,
+          "bottleneck_queried_worlds": 99,
+          "qualifying_bottleneck_worlds": 59,
+          "challenged_bottleneck_worlds": 59,
+          "challenged_b_hit_worlds": 46,
+          "challenged_b_then_t_worlds": 37
+        }
+      },
+      "excess_total_actions": 2146
+    },
+    {
+      "prior": "P1",
+      "window": 100,
+      "group": "imitation2",
+      "graphs": 4,
+      "R_DTC_minus_N": 0.7475,
+      "stream_contrasts": {
+        "29001101/401": 0.706,
+        "29001101/402": 0.768,
+        "29001102/401": 0.732,
+        "29001102/402": 0.784
+      },
+      "delta_above_equal_below": [
+        4,
+        0,
+        0
+      ],
+      "N": {
+        "states": {
+          "none": 4
+        },
+        "whole_provider_equal_oracle": 0,
+        "R": 0.0025,
+        "acquisition": {
+          "worlds": 160,
+          "actions": 22590,
+          "ordered_b_before_t_worlds": 0,
+          "at_start_wrong_active_worlds": 160,
+          "reached_disputed_mask_worlds": 160,
+          "active_bottleneck_queries": 304,
+          "bottleneck_queries_without_timeout_streak": 160,
+          "bottleneck_ordinary_target_windows": 304,
+          "bottleneck_full_length_windows": 144,
+          "bottleneck_qualifying_timeouts": 144,
+          "bottleneck_live_next_queries_with_candidate": 144,
+          "bottleneck_queried_worlds": 160,
+          "qualifying_bottleneck_worlds": 130,
+          "challenged_bottleneck_worlds": 0,
+          "challenged_b_hit_worlds": 0,
+          "challenged_b_then_t_worlds": 0
+        }
+      },
+      "DTC": {
+        "states": {
+          "full": 4
+        },
+        "whole_provider_equal_oracle": 4,
+        "R": 0.75,
+        "acquisition": {
+          "worlds": 160,
+          "actions": 23528,
+          "ordered_b_before_t_worlds": 152,
+          "at_start_wrong_active_worlds": 40,
+          "reached_disputed_mask_worlds": 160,
+          "active_bottleneck_queries": 72,
+          "bottleneck_queries_without_timeout_streak": 40,
+          "bottleneck_ordinary_target_windows": 40,
+          "bottleneck_full_length_windows": 32,
+          "bottleneck_qualifying_timeouts": 32,
+          "challenge_windows": 72,
+          "challenge_actions": 2330,
+          "bottleneck_live_next_queries_with_candidate": 32,
+          "bottleneck_target_challenges": 32,
+          "b_hit_in_targeted_window": 32,
+          "t_hit_later_same_world_after_in_window_b": 32,
+          "bottleneck_queried_worlds": 40,
+          "qualifying_bottleneck_worlds": 32,
+          "challenged_bottleneck_worlds": 32,
+          "challenged_b_hit_worlds": 32,
+          "challenged_b_then_t_worlds": 32
+        }
+      },
+      "excess_total_actions": 938
+    },
+    {
+      "prior": "P1",
+      "window": 1000,
+      "group": "all",
+      "graphs": 12,
+      "R_DTC_minus_N": 0.0,
+      "stream_contrasts": {
+        "2026081911/401": 0.0,
+        "2026081911/402": 0.0,
+        "2026081912/401": 0.0,
+        "2026081912/402": 0.0,
+        "2026081913/401": 0.0,
+        "2026081913/402": 0.0,
+        "2026081914/401": 0.0,
+        "2026081914/402": 0.0,
+        "29001101/401": 0.0,
+        "29001101/402": 0.0,
+        "29001102/401": 0.0,
+        "29001102/402": 0.0
+      },
+      "delta_above_equal_below": [
+        0,
+        12,
+        0
+      ],
+      "N": {
+        "states": {
+          "full": 5,
+          "none": 7
+        },
+        "whole_provider_equal_oracle": 5,
+        "R": 0.23616666666666666,
+        "acquisition": {
+          "worlds": 480,
+          "actions": 74998,
+          "ordered_b_before_t_worlds": 144,
+          "at_start_wrong_active_worlds": 375,
+          "reached_disputed_mask_worlds": 480,
+          "active_bottleneck_queries": 375,
+          "bottleneck_queries_without_timeout_streak": 375,
+          "bottleneck_ordinary_target_windows": 375,
+          "bottleneck_queried_worlds": 375,
+          "qualifying_bottleneck_worlds": 0,
+          "challenged_bottleneck_worlds": 0,
+          "challenged_b_hit_worlds": 0,
+          "challenged_b_then_t_worlds": 0
+        }
+      },
+      "DTC": {
+        "states": {
+          "full": 5,
+          "none": 7
+        },
+        "whole_provider_equal_oracle": 5,
+        "R": 0.23616666666666666,
+        "acquisition": {
+          "worlds": 480,
+          "actions": 74998,
+          "ordered_b_before_t_worlds": 144,
+          "at_start_wrong_active_worlds": 375,
+          "reached_disputed_mask_worlds": 480,
+          "active_bottleneck_queries": 375,
+          "bottleneck_queries_without_timeout_streak": 375,
+          "bottleneck_ordinary_target_windows": 375,
+          "bottleneck_queried_worlds": 375,
+          "qualifying_bottleneck_worlds": 0,
+          "challenged_bottleneck_worlds": 0,
+          "challenged_b_hit_worlds": 0,
+          "challenged_b_then_t_worlds": 0
+        }
+      },
+      "excess_total_actions": 0
+    },
+    {
+      "prior": "P1",
+      "window": 1000,
+      "group": "original4",
+      "graphs": 8,
+      "R_DTC_minus_N": 0.0,
+      "stream_contrasts": {
+        "2026081911/401": 0.0,
+        "2026081911/402": 0.0,
+        "2026081912/401": 0.0,
+        "2026081912/402": 0.0,
+        "2026081913/401": 0.0,
+        "2026081913/402": 0.0,
+        "2026081914/401": 0.0,
+        "2026081914/402": 0.0
+      },
+      "delta_above_equal_below": [
+        0,
+        8,
+        0
+      ],
+      "N": {
+        "states": {
+          "full": 5,
+          "none": 3
+        },
+        "whole_provider_equal_oracle": 5,
+        "R": 0.353,
+        "acquisition": {
+          "worlds": 320,
+          "actions": 52408,
+          "ordered_b_before_t_worlds": 144,
+          "at_start_wrong_active_worlds": 215,
+          "reached_disputed_mask_worlds": 320,
+          "active_bottleneck_queries": 215,
+          "bottleneck_queries_without_timeout_streak": 215,
+          "bottleneck_ordinary_target_windows": 215,
+          "bottleneck_queried_worlds": 215,
+          "qualifying_bottleneck_worlds": 0,
+          "challenged_bottleneck_worlds": 0,
+          "challenged_b_hit_worlds": 0,
+          "challenged_b_then_t_worlds": 0
+        }
+      },
+      "DTC": {
+        "states": {
+          "full": 5,
+          "none": 3
+        },
+        "whole_provider_equal_oracle": 5,
+        "R": 0.353,
+        "acquisition": {
+          "worlds": 320,
+          "actions": 52408,
+          "ordered_b_before_t_worlds": 144,
+          "at_start_wrong_active_worlds": 215,
+          "reached_disputed_mask_worlds": 320,
+          "active_bottleneck_queries": 215,
+          "bottleneck_queries_without_timeout_streak": 215,
+          "bottleneck_ordinary_target_windows": 215,
+          "bottleneck_queried_worlds": 215,
+          "qualifying_bottleneck_worlds": 0,
+          "challenged_bottleneck_worlds": 0,
+          "challenged_b_hit_worlds": 0,
+          "challenged_b_then_t_worlds": 0
+        }
+      },
+      "excess_total_actions": 0
+    },
+    {
+      "prior": "P1",
+      "window": 1000,
+      "group": "imitation2",
+      "graphs": 4,
+      "R_DTC_minus_N": 0.0,
+      "stream_contrasts": {
+        "29001101/401": 0.0,
+        "29001101/402": 0.0,
+        "29001102/401": 0.0,
+        "29001102/402": 0.0
+      },
+      "delta_above_equal_below": [
+        0,
+        4,
+        0
+      ],
+      "N": {
+        "states": {
+          "none": 4
+        },
+        "whole_provider_equal_oracle": 0,
+        "R": 0.0025,
+        "acquisition": {
+          "worlds": 160,
+          "actions": 22590,
+          "ordered_b_before_t_worlds": 0,
+          "at_start_wrong_active_worlds": 160,
+          "reached_disputed_mask_worlds": 160,
+          "active_bottleneck_queries": 160,
+          "bottleneck_queries_without_timeout_streak": 160,
+          "bottleneck_ordinary_target_windows": 160,
+          "bottleneck_queried_worlds": 160,
+          "qualifying_bottleneck_worlds": 0,
+          "challenged_bottleneck_worlds": 0,
+          "challenged_b_hit_worlds": 0,
+          "challenged_b_then_t_worlds": 0
+        }
+      },
+      "DTC": {
+        "states": {
+          "none": 4
+        },
+        "whole_provider_equal_oracle": 0,
+        "R": 0.0025,
+        "acquisition": {
+          "worlds": 160,
+          "actions": 22590,
+          "ordered_b_before_t_worlds": 0,
+          "at_start_wrong_active_worlds": 160,
+          "reached_disputed_mask_worlds": 160,
+          "active_bottleneck_queries": 160,
+          "bottleneck_queries_without_timeout_streak": 160,
+          "bottleneck_ordinary_target_windows": 160,
+          "bottleneck_queried_worlds": 160,
+          "qualifying_bottleneck_worlds": 0,
+          "challenged_bottleneck_worlds": 0,
+          "challenged_b_hit_worlds": 0,
+          "challenged_b_then_t_worlds": 0
+        }
+      },
+      "excess_total_actions": 0
+    }
+  ]
+}

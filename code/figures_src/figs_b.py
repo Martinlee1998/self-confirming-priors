@@ -18,8 +18,8 @@ def run_effect_panel(ax, eff, ctrl, color_fn, ylim):
         ax.plot(ci, ctrl[ci], "D", ms=5, color=INK, mec=SURFACE, mew=0.8, zorder=4)
     ax.set_xticks(range(4), CTRL); ax.set_xlim(-0.5, 3.5); ax.set_ylim(*ylim); hgrid(ax)
 
-REP_LEG = [Line2D([], [], marker="o", ls="", color=MUTED, ms=4, label="Replicate 0"),
-           Line2D([], [], marker="s", ls="", color=MUTED, ms=4, label="Replicate 1"),
+REP_LEG = [Line2D([], [], marker="o", ls="", color=MUTED, ms=4, label="Stream 0"),
+           Line2D([], [], marker="s", ls="", color=MUTED, ms=4, label="Stream 1"),
            Line2D([], [], marker="D", ls="", color=INK, ms=4, label="Controller mean")]
 
 # ---------------- Study 3 ----------------

@@ -1,0 +1,429 @@
+{
+  "arms": {
+    "ES": {
+      "E_hit": false,
+      "Q": 0.6,
+      "R": 0.6,
+      "canonical_prefix_depth": 3,
+      "es_challenges": [
+        {
+          "blocker": "A",
+          "decision_impact": 0.5,
+          "evidence_edge": [
+            "B",
+            "A"
+          ],
+          "evidence_edge_probability_before": 0.42857142857142855,
+          "mask": "00000",
+          "pair": [
+            "B",
+            "A"
+          ],
+          "pair_key": "A|B",
+          "probe_target": "B"
+        },
+        {
+          "blocker": "C",
+          "decision_impact": 0.5,
+          "evidence_edge": [
+            "D",
+            "C"
+          ],
+          "evidence_edge_probability_before": 0.1,
+          "mask": "11000",
+          "pair": [
+            "D",
+            "C"
+          ],
+          "pair_key": "C|D",
+          "probe_target": "D"
+        }
+      ],
+      "es_pair_evidence": {
+        "A|B": false,
+        "C|D": false
+      },
+      "es_provider_decision_movement": false,
+      "final_achievements": {
+        "A": true,
+        "B": true,
+        "C": true,
+        "D": false,
+        "E": false
+      },
+      "first_hit_order": [
+        "A",
+        "B",
+        "C"
+      ],
+      "first_hit_steps": {
+        "A": 36,
+        "B": 38,
+        "C": 95,
+        "D": null,
+        "E": null
+      },
+      "full_chain": 0,
+      "mode": "ES",
+      "native_return": 7.099999999999999,
+      "optimizer_steps": 0,
+      "private_state_absent_from_policy_inputs": true,
+      "selection_mode": "ES",
+      "step_count": 163,
+      "stop_reason": "TERMINAL",
+      "target_action_counts": {
+        "A": 0,
+        "B": 38,
+        "C": 0,
+        "D": 125,
+        "E": 0
+      }
+    },
+    "N": {
+      "E_hit": false,
+      "Q": 0.6,
+      "R": 0.6,
+      "canonical_prefix_depth": 3,
+      "es_challenges": [],
+      "es_pair_evidence": {},
+      "es_provider_decision_movement": false,
+      "final_achievements": {
+        "A": true,
+        "B": true,
+        "C": true,
+        "D": false,
+        "E": false
+      },
+      "first_hit_order": [
+        "A",
+        "B",
+        "C"
+      ],
+      "first_hit_steps": {
+        "A": 1,
+        "B": 3,
+        "C": 132,
+        "D": null,
+        "E": null
+      },
+      "full_chain": 0,
+      "mode": "N",
+      "native_return": 8.100000000000003,
+      "optimizer_steps": 0,
+      "private_state_absent_from_policy_inputs": true,
+      "selection_mode": "N",
+      "step_count": 187,
+      "stop_reason": "TERMINAL",
+      "target_action_counts": {
+        "A": 1,
+        "B": 2,
+        "C": 129,
+        "D": 55,
+        "E": 0
+      }
+    }
+  },
+  "es_history_after": {
+    "A|B": {
+      "attempts": 16,
+      "consecutive_zero_yield": 1,
+      "cooldown_until_world": 1400030,
+      "discriminating_yield": 0,
+      "first_hit_yield": 14,
+      "pair": [
+        "A",
+        "B"
+      ],
+      "retired": false
+    },
+    "B|C": {
+      "attempts": 15,
+      "consecutive_zero_yield": 0,
+      "cooldown_until_world": 1400033,
+      "discriminating_yield": 0,
+      "first_hit_yield": 0,
+      "pair": [
+        "C",
+        "B"
+      ],
+      "retired": false
+    },
+    "C|D": {
+      "attempts": 10,
+      "consecutive_zero_yield": 1,
+      "cooldown_until_world": 1400027,
+      "discriminating_yield": 0,
+      "first_hit_yield": 4,
+      "pair": [
+        "D",
+        "C"
+      ],
+      "retired": false
+    },
+    "D|E": {
+      "attempts": 1,
+      "consecutive_zero_yield": 1,
+      "cooldown_until_world": 0,
+      "discriminating_yield": 0,
+      "first_hit_yield": 0,
+      "pair": [
+        "E",
+        "D"
+      ],
+      "retired": false
+    }
+  },
+  "graphs_after": {
+    "ES": {
+      "alpha": [
+        1.0,
+        13.0,
+        14.0,
+        9.0,
+        9.0,
+        9.0,
+        1.0,
+        14.0,
+        9.0,
+        9.0,
+        1.0,
+        1.0,
+        1.0,
+        9.0,
+        9.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        9.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "arm": "U",
+      "beta": [
+        1.0,
+        9.0,
+        1.0,
+        1.0,
+        1.0,
+        13.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        14.0,
+        14.0,
+        1.0,
+        1.0,
+        1.0,
+        9.0,
+        9.0,
+        9.0,
+        1.0,
+        1.0,
+        9.0,
+        9.0,
+        9.0,
+        9.0,
+        1.0
+      ],
+      "first_hit_count": 44,
+      "pending_counter": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pending_positive": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "update_count": 31
+    },
+    "N": {
+      "alpha": [
+        1.0,
+        31.0,
+        30.0,
+        9.0,
+        9.0,
+        9.0,
+        1.0,
+        30.0,
+        9.0,
+        9.0,
+        1.0,
+        1.0,
+        1.0,
+        9.0,
+        9.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        9.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "arm": "U",
+      "beta": [
+        1.0,
+        9.0,
+        1.0,
+        1.0,
+        1.0,
+        31.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        30.0,
+        30.0,
+        1.0,
+        1.0,
+        1.0,
+        9.0,
+        9.0,
+        9.0,
+        1.0,
+        1.0,
+        9.0,
+        9.0,
+        9.0,
+        9.0,
+        1.0
+      ],
+      "first_hit_count": 81,
+      "pending_counter": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pending_positive": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "update_count": 31
+    }
+  },
+  "identity": [
+    2026081911,
+    0,
+    1400031
+  ],
+  "paired_uniforms": {
+    "action": [
+      2026081911,
+      1400031,
+      0,
+      12,
+      20260828,
+      15
+    ],
+    "target": [
+      2026081911,
+      1400031,
+      0,
+      11,
+      20260828,
+      15
+    ]
+  },
+  "phase": "acquisition",
+  "schema": "pc3-v15-p1-evidence-seeking/v1"
+}

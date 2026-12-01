@@ -1,0 +1,4 @@
+# Preserve scientific record bytes for checksum verification on every platform.
+inputs/** -text
+llm/** -text
+uncertainty/** -text

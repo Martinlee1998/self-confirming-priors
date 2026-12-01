@@ -1,0 +1,130 @@
+[
+  {
+    "file": "001_audit_fixed_replays.py",
+    "archive_member": "experiments/capacity/audit_fixed_replays.py"
+  },
+  {
+    "file": "002_audit_public_raw.py",
+    "archive_member": "experiments/capacity/audit_public_raw.py"
+  },
+  {
+    "file": "003_compact.py",
+    "archive_member": "experiments/capacity/compact.py"
+  },
+  {
+    "file": "004_compact_run.py",
+    "archive_member": "experiments/capacity/compact_run.py"
+  },
+  {
+    "file": "005_continue_40k.py",
+    "archive_member": "experiments/capacity/continue_40k.py"
+  },
+  {
+    "file": "006_first_divergence.py",
+    "archive_member": "experiments/capacity/first_divergence.py"
+  },
+  {
+    "file": "007_fixed_replay.py",
+    "archive_member": "experiments/capacity/fixed_replay.py"
+  },
+  {
+    "file": "008_graph_panel.py",
+    "archive_member": "experiments/capacity/graph_panel.py"
+  },
+  {
+    "file": "009_active_batch_v2.py",
+    "archive_member": "experiments/capacity/implementation/active_batch_v2.py"
+  },
+  {
+    "file": "010_c_async.py",
+    "archive_member": "experiments/capacity/implementation/c_async.py"
+  },
+  {
+    "file": "011_c_sync.py",
+    "archive_member": "experiments/capacity/implementation/c_sync.py"
+  },
+  {
+    "file": "012_reset_cache.py",
+    "archive_member": "experiments/capacity/implementation/reset_cache.py"
+  },
+  {
+    "file": "013_shared_rollout.py",
+    "archive_member": "experiments/capacity/implementation/shared_rollout.py"
+  },
+  {
+    "file": "014_init_and_exposure.py",
+    "archive_member": "experiments/capacity/init_and_exposure.py"
+  },
+  {
+    "file": "015_initial_weights.py",
+    "archive_member": "experiments/capacity/initial_weights.py"
+  },
+  {
+    "file": "016_interpretation_grid.py",
+    "archive_member": "experiments/capacity/interpretation_grid.py"
+  },
+  {
+    "file": "017_parent_child.py",
+    "archive_member": "experiments/capacity/parent_child.py"
+  },
+  {
+    "file": "018_prepare_runtime.py",
+    "archive_member": "experiments/capacity/prepare_runtime.py"
+  },
+  {
+    "file": "019_reduce.py",
+    "archive_member": "experiments/capacity/reduce.py"
+  },
+  {
+    "file": "020_runtime_check.py",
+    "archive_member": "experiments/capacity/runtime_check.py"
+  },
+  {
+    "file": "021_sampler_exposure.py",
+    "archive_member": "experiments/capacity/sampler_exposure.py"
+  },
+  {
+    "file": "022_script_graph.py",
+    "archive_member": "experiments/capacity/script_graph.py"
+  },
+  {
+    "file": "023_teacher.py",
+    "archive_member": "experiments/capacity/teacher.py"
+  },
+  {
+    "file": "024_train.py",
+    "archive_member": "experiments/capacity/train.py"
+  },
+  {
+    "file": "025_reduce.py",
+    "archive_member": "experiments/request_timing/reduce.py"
+  },
+  {
+    "file": "026_replay_check.py",
+    "archive_member": "experiments/request_timing/replay_check.py"
+  },
+  {
+    "file": "027_run.py",
+    "archive_member": "experiments/request_timing/run.py"
+  },
+  {
+    "file": "028_audit_capacity_graphs.py",
+    "archive_member": "verification/audit_capacity_graphs.py"
+  },
+  {
+    "file": "029_audit_native_increment.py",
+    "archive_member": "verification/audit_native_increment.py"
+  },
+  {
+    "file": "030_audit_request_timing.py",
+    "archive_member": "verification/audit_request_timing.py"
+  },
+  {
+    "file": "031_audit_teacher_observations.py",
+    "archive_member": "verification/audit_teacher_observations.py"
+  },
+  {
+    "file": "032_describe_C_complete.py",
+    "archive_member": "verification/describe_C_complete.py"
+  }
+]

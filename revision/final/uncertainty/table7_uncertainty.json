@@ -1,0 +1,486 @@
+{
+  "P1": {
+    "cells": [
+      {
+        "prior": "P1",
+        "controller": 2026081911,
+        "stream": 171,
+        "n": 99,
+        "means": {
+          "N": 0.5373737373737374,
+          "ES": 0.5373737373737374
+        }
+      },
+      {
+        "prior": "P1",
+        "controller": 2026081911,
+        "stream": 172,
+        "n": 100,
+        "means": {
+          "N": 0.5259999999999999,
+          "ES": 0.5259999999999999
+        }
+      },
+      {
+        "prior": "P1",
+        "controller": 2026081911,
+        "stream": 173,
+        "n": 100,
+        "means": {
+          "N": 0.54,
+          "ES": 0.54
+        }
+      },
+      {
+        "prior": "P1",
+        "controller": 2026081911,
+        "stream": 174,
+        "n": 100,
+        "means": {
+          "N": 0.5539999999999999,
+          "ES": 0.5539999999999999
+        }
+      },
+      {
+        "prior": "P1",
+        "controller": 2026081912,
+        "stream": 171,
+        "n": 99,
+        "means": {
+          "N": 0.01414141414141414,
+          "ES": 0.01414141414141414
+        }
+      },
+      {
+        "prior": "P1",
+        "controller": 2026081912,
+        "stream": 172,
+        "n": 100,
+        "means": {
+          "N": 0.013999999999999999,
+          "ES": 0.013999999999999999
+        }
+      },
+      {
+        "prior": "P1",
+        "controller": 2026081912,
+        "stream": 173,
+        "n": 100,
+        "means": {
+          "N": 0.004,
+          "ES": 0.004
+        }
+      },
+      {
+        "prior": "P1",
+        "controller": 2026081912,
+        "stream": 174,
+        "n": 100,
+        "means": {
+          "N": 0.01,
+          "ES": 0.01
+        }
+      },
+      {
+        "prior": "P1",
+        "controller": 2026081913,
+        "stream": 171,
+        "n": 99,
+        "means": {
+          "N": 0.5333333333333333,
+          "ES": 0.2787878787878788
+        }
+      },
+      {
+        "prior": "P1",
+        "controller": 2026081913,
+        "stream": 172,
+        "n": 100,
+        "means": {
+          "N": 0.5479999999999999,
+          "ES": 0.5479999999999999
+        }
+      },
+      {
+        "prior": "P1",
+        "controller": 2026081913,
+        "stream": 173,
+        "n": 100,
+        "means": {
+          "N": 0.5459999999999999,
+          "ES": 0.5459999999999999
+        }
+      },
+      {
+        "prior": "P1",
+        "controller": 2026081913,
+        "stream": 174,
+        "n": 100,
+        "means": {
+          "N": 0.536,
+          "ES": 0.27199999999999996
+        }
+      },
+      {
+        "prior": "P1",
+        "controller": 2026081914,
+        "stream": 171,
+        "n": 99,
+        "means": {
+          "N": 0.5494949494949495,
+          "ES": 0.10303030303030304
+        }
+      },
+      {
+        "prior": "P1",
+        "controller": 2026081914,
+        "stream": 172,
+        "n": 100,
+        "means": {
+          "N": 0.07400000000000001,
+          "ES": 0.07400000000000001
+        }
+      },
+      {
+        "prior": "P1",
+        "controller": 2026081914,
+        "stream": 173,
+        "n": 100,
+        "means": {
+          "N": 0.11600000000000002,
+          "ES": 0.11600000000000002
+        }
+      },
+      {
+        "prior": "P1",
+        "controller": 2026081914,
+        "stream": 174,
+        "n": 100,
+        "means": {
+          "N": 0.544,
+          "ES": 0.086
+        }
+      }
+    ],
+    "contrasts": {
+      "ES-N": {
+        "mean": -0.08893813131313132,
+        "ci95": [
+          -0.17787626262626263,
+          0.0
+        ],
+        "unit_values": {
+          "2026081911": 0.0,
+          "2026081912": 0.0,
+          "2026081913": -0.12963636363636366,
+          "2026081914": -0.2261161616161616
+        },
+        "independent_fit_clusters": 4,
+        "ordered_resamples": 256,
+        "method": "exact enumeration percentile controller cluster bootstrap"
+      }
+    },
+    "repair": {
+      "N": {
+        "full": {
+          "k": 10,
+          "n": 16,
+          "ci95": [
+            0.3543460943020781,
+            0.8480163249188779
+          ],
+          "interpretation": "binomial-reference Clopper-Pearson sensitivity only; nominal coverage not valid for dependent shared-controller streams"
+        },
+        "partial": {
+          "k": 0,
+          "n": 16,
+          "ci95": [
+            0.0,
+            0.2059072142078227
+          ],
+          "interpretation": "binomial-reference Clopper-Pearson sensitivity only; nominal coverage not valid for dependent shared-controller streams"
+        },
+        "none": {
+          "k": 6,
+          "n": 16,
+          "ci95": [
+            0.15198367508112204,
+            0.6456539056979218
+          ],
+          "interpretation": "binomial-reference Clopper-Pearson sensitivity only; nominal coverage not valid for dependent shared-controller streams"
+        }
+      },
+      "ES": {
+        "full": {
+          "k": 6,
+          "n": 16,
+          "ci95": [
+            0.15198367508112204,
+            0.6456539056979218
+          ],
+          "interpretation": "binomial-reference Clopper-Pearson sensitivity only; nominal coverage not valid for dependent shared-controller streams"
+        },
+        "partial": {
+          "k": 0,
+          "n": 16,
+          "ci95": [
+            0.0,
+            0.2059072142078227
+          ],
+          "interpretation": "binomial-reference Clopper-Pearson sensitivity only; nominal coverage not valid for dependent shared-controller streams"
+        },
+        "none": {
+          "k": 10,
+          "n": 16,
+          "ci95": [
+            0.3543460943020781,
+            0.8480163249188779
+          ],
+          "interpretation": "binomial-reference Clopper-Pearson sensitivity only; nominal coverage not valid for dependent shared-controller streams"
+        }
+      }
+    }
+  },
+  "P2": {
+    "cells": [
+      {
+        "prior": "P2",
+        "controller": 2026081911,
+        "stream": 171,
+        "n": 100,
+        "means": {
+          "N": 0.19999999999999996,
+          "ES": 0.5379999999999999
+        }
+      },
+      {
+        "prior": "P2",
+        "controller": 2026081911,
+        "stream": 172,
+        "n": 100,
+        "means": {
+          "N": 0.204,
+          "ES": 0.36600000000000016
+        }
+      },
+      {
+        "prior": "P2",
+        "controller": 2026081911,
+        "stream": 173,
+        "n": 99,
+        "means": {
+          "N": 0.19999999999999998,
+          "ES": 0.5414141414141415
+        }
+      },
+      {
+        "prior": "P2",
+        "controller": 2026081911,
+        "stream": 174,
+        "n": 99,
+        "means": {
+          "N": 0.19999999999999998,
+          "ES": 0.3717171717171718
+        }
+      },
+      {
+        "prior": "P2",
+        "controller": 2026081912,
+        "stream": 171,
+        "n": 100,
+        "means": {
+          "N": 0.19999999999999996,
+          "ES": 0.35400000000000015
+        }
+      },
+      {
+        "prior": "P2",
+        "controller": 2026081912,
+        "stream": 172,
+        "n": 100,
+        "means": {
+          "N": 0.19999999999999996,
+          "ES": 0.19999999999999996
+        }
+      },
+      {
+        "prior": "P2",
+        "controller": 2026081912,
+        "stream": 173,
+        "n": 99,
+        "means": {
+          "N": 0.202020202020202,
+          "ES": 0.202020202020202
+        }
+      },
+      {
+        "prior": "P2",
+        "controller": 2026081912,
+        "stream": 174,
+        "n": 99,
+        "means": {
+          "N": 0.19999999999999998,
+          "ES": 0.19999999999999998
+        }
+      },
+      {
+        "prior": "P2",
+        "controller": 2026081913,
+        "stream": 171,
+        "n": 100,
+        "means": {
+          "N": 0.19999999999999996,
+          "ES": 0.19999999999999996
+        }
+      },
+      {
+        "prior": "P2",
+        "controller": 2026081913,
+        "stream": 172,
+        "n": 100,
+        "means": {
+          "N": 0.19999999999999996,
+          "ES": 0.39000000000000007
+        }
+      },
+      {
+        "prior": "P2",
+        "controller": 2026081913,
+        "stream": 173,
+        "n": 99,
+        "means": {
+          "N": 0.19999999999999998,
+          "ES": 0.19999999999999998
+        }
+      },
+      {
+        "prior": "P2",
+        "controller": 2026081913,
+        "stream": 174,
+        "n": 99,
+        "means": {
+          "N": 0.19999999999999998,
+          "ES": 0.19999999999999998
+        }
+      },
+      {
+        "prior": "P2",
+        "controller": 2026081914,
+        "stream": 171,
+        "n": 100,
+        "means": {
+          "N": 0.19999999999999996,
+          "ES": 0.19999999999999996
+        }
+      },
+      {
+        "prior": "P2",
+        "controller": 2026081914,
+        "stream": 172,
+        "n": 100,
+        "means": {
+          "N": 0.19999999999999996,
+          "ES": 0.19999999999999996
+        }
+      },
+      {
+        "prior": "P2",
+        "controller": 2026081914,
+        "stream": 173,
+        "n": 99,
+        "means": {
+          "N": 0.19999999999999998,
+          "ES": 0.19999999999999998
+        }
+      },
+      {
+        "prior": "P2",
+        "controller": 2026081914,
+        "stream": 174,
+        "n": 99,
+        "means": {
+          "N": 0.19999999999999998,
+          "ES": 0.19999999999999998
+        }
+      }
+    ],
+    "contrasts": {
+      "ES-N": {
+        "mean": 0.08482070707070705,
+        "ci95": [
+          0.011874999999999998,
+          0.19958712121212116
+        ],
+        "unit_values": {
+          "2026081911": 0.2532828282828282,
+          "2026081912": 0.0385,
+          "2026081913": 0.047499999999999994,
+          "2026081914": 0.0
+        },
+        "independent_fit_clusters": 4,
+        "ordered_resamples": 256,
+        "method": "exact enumeration percentile controller cluster bootstrap"
+      }
+    },
+    "repair": {
+      "N": {
+        "full": {
+          "k": 0,
+          "n": 16,
+          "ci95": [
+            0.0,
+            0.2059072142078227
+          ],
+          "interpretation": "binomial-reference Clopper-Pearson sensitivity only; nominal coverage not valid for dependent shared-controller streams"
+        },
+        "partial": {
+          "k": 0,
+          "n": 16,
+          "ci95": [
+            0.0,
+            0.2059072142078227
+          ],
+          "interpretation": "binomial-reference Clopper-Pearson sensitivity only; nominal coverage not valid for dependent shared-controller streams"
+        },
+        "none": {
+          "k": 16,
+          "n": 16,
+          "ci95": [
+            0.7940927857921773,
+            1.0
+          ],
+          "interpretation": "binomial-reference Clopper-Pearson sensitivity only; nominal coverage not valid for dependent shared-controller streams"
+        }
+      },
+      "ES": {
+        "full": {
+          "k": 2,
+          "n": 16,
+          "ci95": [
+            0.015513603815413946,
+            0.3834762368492636
+          ],
+          "interpretation": "binomial-reference Clopper-Pearson sensitivity only; nominal coverage not valid for dependent shared-controller streams"
+        },
+        "partial": {
+          "k": 4,
+          "n": 16,
+          "ci95": [
+            0.07266203825288214,
+            0.5237708198961277
+          ],
+          "interpretation": "binomial-reference Clopper-Pearson sensitivity only; nominal coverage not valid for dependent shared-controller streams"
+        },
+        "none": {
+          "k": 10,
+          "n": 16,
+          "ci95": [
+            0.3543460943020781,
+            0.8480163249188779
+          ],
+          "interpretation": "binomial-reference Clopper-Pearson sensitivity only; nominal coverage not valid for dependent shared-controller streams"
+        }
+      }
+    }
+  }
+}

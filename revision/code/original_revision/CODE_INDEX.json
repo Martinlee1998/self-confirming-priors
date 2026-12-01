@@ -1,0 +1,102 @@
+[
+  {
+    "file": "001_evaluate_matched.py",
+    "archive_member": "revision_neucom_20261117/experiments/curricula/evaluate_matched.py"
+  },
+  {
+    "file": "002_summarize.py",
+    "archive_member": "revision_neucom_20261117/experiments/curricula/summarize.py"
+  },
+  {
+    "file": "003_train_matched.py",
+    "archive_member": "revision_neucom_20261117/experiments/curricula/train_matched.py"
+  },
+  {
+    "file": "004_evaluate_batched.py",
+    "archive_member": "revision_neucom_20261117/experiments/curriculum_exposure/evaluate_batched.py"
+  },
+  {
+    "file": "005_run_exposure.py",
+    "archive_member": "revision_neucom_20261117/experiments/curriculum_exposure/run_exposure.py"
+  },
+  {
+    "file": "006_summarize_complete.py",
+    "archive_member": "revision_neucom_20261117/experiments/curriculum_exposure/summarize_complete.py"
+  },
+  {
+    "file": "007_audit_uniform_panel.py",
+    "archive_member": "revision_neucom_20261117/experiments/dtc/audit_uniform_panel.py"
+  },
+  {
+    "file": "008_certify_frozen_n.py",
+    "archive_member": "revision_neucom_20261117/experiments/dtc/certify_frozen_n.py"
+  },
+  {
+    "file": "009_r2_frozen_runner.py",
+    "archive_member": "revision_neucom_20261117/experiments/dtc/r2_frozen_runner.py"
+  },
+  {
+    "file": "010_run_dtc.py",
+    "archive_member": "revision_neucom_20261117/experiments/dtc/run_dtc.py"
+  },
+  {
+    "file": "011_run_s_uniform_gpu.py",
+    "archive_member": "revision_neucom_20261117/experiments/dtc/run_s_uniform_gpu.py"
+  },
+  {
+    "file": "012_run_es_seeds.py",
+    "archive_member": "revision_neucom_20261117/experiments/es_seeds/r2_cpu/run_es_seeds.py"
+  },
+  {
+    "file": "013_run_es_seeds_eligibility.py",
+    "archive_member": "revision_neucom_20261117/experiments/es_seeds/r2_cpu/run_es_seeds_eligibility.py"
+  },
+  {
+    "file": "014_run_es_seeds_unreplayable.py",
+    "archive_member": "revision_neucom_20261117/experiments/es_seeds/r2_cpu/run_es_seeds_unreplayable.py"
+  },
+  {
+    "file": "015_audit_real_priors.py",
+    "archive_member": "revision_neucom_20261117/experiments/real_priors/audit_real_priors.py"
+  },
+  {
+    "file": "016_downstream_sensitivity.py",
+    "archive_member": "revision_neucom_20261117/experiments/real_priors/downstream_sensitivity.py"
+  },
+  {
+    "file": "017_final_native_supplement.py",
+    "archive_member": "revision_neucom_20261117/experiments/real_priors/final_native_supplement.py"
+  },
+  {
+    "file": "018_natural_reset.py",
+    "archive_member": "revision_neucom_20261117/experiments/real_priors/natural_reset.py"
+  },
+  {
+    "file": "019_planner_feasibility.py",
+    "archive_member": "revision_neucom_20261117/experiments/real_priors/planner_feasibility.py"
+  },
+  {
+    "file": "020_validate_final_native.py",
+    "archive_member": "revision_neucom_20261117/experiments/real_priors/validate_final_native.py"
+  },
+  {
+    "file": "021_validate_natural_reset.py",
+    "archive_member": "revision_neucom_20261117/experiments/real_priors/validate_natural_reset.py"
+  },
+  {
+    "file": "022_select_nov17_raw.py",
+    "archive_member": "revision_neucom_20261118_extension/packaging/select_nov17_raw.py"
+  },
+  {
+    "file": "023_historical_raw.py",
+    "archive_member": "revision_neucom_20261118_extension/verification/results_backcheck/historical_raw.py"
+  },
+  {
+    "file": "024_nov17_native_details.py",
+    "archive_member": "revision_neucom_20261118_extension/verification/results_backcheck/nov17_native_details.py"
+  },
+  {
+    "file": "025_nov17_panels.py",
+    "archive_member": "revision_neucom_20261118_extension/verification/results_backcheck/nov17_panels.py"
+  }
+]

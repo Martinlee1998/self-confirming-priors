@@ -1,0 +1,1875 @@
+{
+  "verified": true,
+  "panel": "timing",
+  "physical": 11264,
+  "actions": 773709,
+  "actors": [
+    [
+      "archived_42110001",
+      20000
+    ],
+    [
+      "archived_42110002",
+      20000
+    ],
+    [
+      "enriched512_42110001",
+      20000
+    ],
+    [
+      "enriched512_42110002",
+      20000
+    ],
+    [
+      "enriched_42110001",
+      20000
+    ],
+    [
+      "enriched_42110002",
+      20000
+    ],
+    [
+      "enriched_42110003",
+      20000
+    ],
+    [
+      "enriched_42110004",
+      20000
+    ],
+    [
+      "legacy_41101001",
+      4000
+    ],
+    [
+      "legacy_41101002",
+      4000
+    ],
+    [
+      "script",
+      0
+    ]
+  ],
+  "incomplete_actor_panels_omitted": [],
+  "summaries": [
+    {
+      "actor": "archived_42110001",
+      "stage": 20000,
+      "source": "collect_wood",
+      "target": "place_table",
+      "horizon": 192,
+      "n": 128,
+      "paired_counts": {
+        "both": 83,
+        "now_success_with_incidental_source": 98,
+        "now_only": 15,
+        "defer_only": 14,
+        "neither": 16
+      },
+      "actual_actions": {
+        "now": 6799,
+        "defer": 7675
+      },
+      "delta_hit_rate_now_minus_defer": 0.0078125,
+      "restricted_time_now_minus_defer": -0.9765625
+    },
+    {
+      "actor": "archived_42110001",
+      "stage": 20000,
+      "source": "collect_wood",
+      "target": "place_table",
+      "horizon": 1024,
+      "n": 128,
+      "paired_counts": {
+        "both": 86,
+        "now_success_with_incidental_source": 100,
+        "now_only": 14,
+        "defer_only": 14,
+        "neither": 14
+      },
+      "actual_actions": {
+        "now": 7289,
+        "defer": 8235
+      },
+      "delta_hit_rate_now_minus_defer": 0.0,
+      "restricted_time_now_minus_defer": -1.59375
+    },
+    {
+      "actor": "archived_42110001",
+      "stage": 20000,
+      "source": "place_table",
+      "target": "make_wood_pickaxe",
+      "horizon": 192,
+      "n": 128,
+      "paired_counts": {
+        "now_only": 28,
+        "now_success_with_incidental_source": 88,
+        "both": 60,
+        "neither": 25,
+        "defer_only": 15
+      },
+      "actual_actions": {
+        "now": 9934,
+        "defer": 11287
+      },
+      "delta_hit_rate_now_minus_defer": 0.1015625,
+      "restricted_time_now_minus_defer": -12.796875
+    },
+    {
+      "actor": "archived_42110001",
+      "stage": 20000,
+      "source": "place_table",
+      "target": "make_wood_pickaxe",
+      "horizon": 1024,
+      "n": 128,
+      "paired_counts": {
+        "now_only": 27,
+        "now_success_with_incidental_source": 88,
+        "both": 61,
+        "neither": 25,
+        "defer_only": 15
+      },
+      "actual_actions": {
+        "now": 10486,
+        "defer": 12387
+      },
+      "delta_hit_rate_now_minus_defer": 0.09375,
+      "restricted_time_now_minus_defer": -91.3359375
+    },
+    {
+      "actor": "archived_42110001",
+      "stage": 20000,
+      "source": "make_wood_pickaxe",
+      "target": "collect_stone",
+      "horizon": 192,
+      "n": 128,
+      "paired_counts": {
+        "neither": 40,
+        "defer_only": 34,
+        "now_only": 17,
+        "now_success_with_incidental_source": 54,
+        "both": 37
+      },
+      "actual_actions": {
+        "now": 15578,
+        "defer": 14800
+      },
+      "delta_hit_rate_now_minus_defer": -0.1328125,
+      "restricted_time_now_minus_defer": 8.1484375
+    },
+    {
+      "actor": "archived_42110001",
+      "stage": 20000,
+      "source": "make_wood_pickaxe",
+      "target": "collect_stone",
+      "horizon": 1024,
+      "n": 128,
+      "paired_counts": {
+        "neither": 40,
+        "defer_only": 34,
+        "now_only": 16,
+        "now_success_with_incidental_source": 54,
+        "both": 38
+      },
+      "actual_actions": {
+        "now": 16846,
+        "defer": 15748
+      },
+      "delta_hit_rate_now_minus_defer": -0.140625,
+      "restricted_time_now_minus_defer": 124.90625
+    },
+    {
+      "actor": "archived_42110001",
+      "stage": 20000,
+      "source": "collect_stone",
+      "target": "place_stone",
+      "horizon": 192,
+      "n": 128,
+      "paired_counts": {
+        "now_only": 33,
+        "now_success_with_incidental_source": 65,
+        "defer_only": 16,
+        "neither": 47,
+        "both": 32
+      },
+      "actual_actions": {
+        "now": 15466,
+        "defer": 16506
+      },
+      "delta_hit_rate_now_minus_defer": 0.1328125,
+      "restricted_time_now_minus_defer": -13.8046875
+    },
+    {
+      "actor": "archived_42110001",
+      "stage": 20000,
+      "source": "collect_stone",
+      "target": "place_stone",
+      "horizon": 1024,
+      "n": 128,
+      "paired_counts": {
+        "now_only": 33,
+        "now_success_with_incidental_source": 66,
+        "defer_only": 15,
+        "neither": 47,
+        "both": 33
+      },
+      "actual_actions": {
+        "now": 16355,
+        "defer": 17775
+      },
+      "delta_hit_rate_now_minus_defer": 0.140625,
+      "restricted_time_now_minus_defer": -129.4375
+    },
+    {
+      "actor": "archived_42110002",
+      "stage": 20000,
+      "source": "collect_wood",
+      "target": "place_table",
+      "horizon": 192,
+      "n": 128,
+      "paired_counts": {
+        "both": 83,
+        "now_success_with_incidental_source": 94,
+        "neither": 16,
+        "defer_only": 18,
+        "now_only": 11
+      },
+      "actual_actions": {
+        "now": 7308,
+        "defer": 7315
+      },
+      "delta_hit_rate_now_minus_defer": -0.0546875,
+      "restricted_time_now_minus_defer": 6.4296875
+    },
+    {
+      "actor": "archived_42110002",
+      "stage": 20000,
+      "source": "collect_wood",
+      "target": "place_table",
+      "horizon": 1024,
+      "n": 128,
+      "paired_counts": {
+        "both": 84,
+        "now_success_with_incidental_source": 95,
+        "neither": 15,
+        "defer_only": 18,
+        "now_only": 11
+      },
+      "actual_actions": {
+        "now": 7662,
+        "defer": 7943
+      },
+      "delta_hit_rate_now_minus_defer": -0.0546875,
+      "restricted_time_now_minus_defer": 51.3828125
+    },
+    {
+      "actor": "archived_42110002",
+      "stage": 20000,
+      "source": "place_table",
+      "target": "make_wood_pickaxe",
+      "horizon": 192,
+      "n": 128,
+      "paired_counts": {
+        "now_only": 25,
+        "now_success_with_incidental_source": 85,
+        "both": 60,
+        "neither": 24,
+        "defer_only": 19
+      },
+      "actual_actions": {
+        "now": 9748,
+        "defer": 10274
+      },
+      "delta_hit_rate_now_minus_defer": 0.046875,
+      "restricted_time_now_minus_defer": -5.0546875
+    },
+    {
+      "actor": "archived_42110002",
+      "stage": 20000,
+      "source": "place_table",
+      "target": "make_wood_pickaxe",
+      "horizon": 1024,
+      "n": 128,
+      "paired_counts": {
+        "now_only": 25,
+        "now_success_with_incidental_source": 85,
+        "both": 60,
+        "neither": 24,
+        "defer_only": 19
+      },
+      "actual_actions": {
+        "now": 10542,
+        "defer": 10889
+      },
+      "delta_hit_rate_now_minus_defer": 0.046875,
+      "restricted_time_now_minus_defer": -44.0546875
+    },
+    {
+      "actor": "archived_42110002",
+      "stage": 20000,
+      "source": "make_wood_pickaxe",
+      "target": "collect_stone",
+      "horizon": 192,
+      "n": 128,
+      "paired_counts": {
+        "defer_only": 27,
+        "both": 39,
+        "now_success_with_incidental_source": 66,
+        "now_only": 27,
+        "neither": 35
+      },
+      "actual_actions": {
+        "now": 14270,
+        "defer": 14315
+      },
+      "delta_hit_rate_now_minus_defer": 0.0,
+      "restricted_time_now_minus_defer": -1.7578125
+    },
+    {
+      "actor": "archived_42110002",
+      "stage": 20000,
+      "source": "make_wood_pickaxe",
+      "target": "collect_stone",
+      "horizon": 1024,
+      "n": 128,
+      "paired_counts": {
+        "defer_only": 26,
+        "both": 40,
+        "now_success_with_incidental_source": 67,
+        "now_only": 27,
+        "neither": 35
+      },
+      "actual_actions": {
+        "now": 15275,
+        "defer": 15284
+      },
+      "delta_hit_rate_now_minus_defer": 0.0078125,
+      "restricted_time_now_minus_defer": -7.9765625
+    },
+    {
+      "actor": "archived_42110002",
+      "stage": 20000,
+      "source": "collect_stone",
+      "target": "place_stone",
+      "horizon": 192,
+      "n": 128,
+      "paired_counts": {
+        "neither": 39,
+        "now_only": 27,
+        "now_success_with_incidental_source": 65,
+        "both": 38,
+        "defer_only": 24
+      },
+      "actual_actions": {
+        "now": 15633,
+        "defer": 14963
+      },
+      "delta_hit_rate_now_minus_defer": 0.0234375,
+      "restricted_time_now_minus_defer": 0.765625
+    },
+    {
+      "actor": "archived_42110002",
+      "stage": 20000,
+      "source": "collect_stone",
+      "target": "place_stone",
+      "horizon": 1024,
+      "n": 128,
+      "paired_counts": {
+        "neither": 39,
+        "now_only": 26,
+        "now_success_with_incidental_source": 65,
+        "both": 39,
+        "defer_only": 24
+      },
+      "actual_actions": {
+        "now": 16527,
+        "defer": 15990
+      },
+      "delta_hit_rate_now_minus_defer": 0.015625,
+      "restricted_time_now_minus_defer": -12.234375
+    },
+    {
+      "actor": "enriched512_42110001",
+      "stage": 20000,
+      "source": "collect_wood",
+      "target": "place_table",
+      "horizon": 192,
+      "n": 128,
+      "paired_counts": {
+        "both": 89,
+        "now_success_with_incidental_source": 100,
+        "now_only": 11,
+        "neither": 18,
+        "defer_only": 10
+      },
+      "actual_actions": {
+        "now": 6318,
+        "defer": 6057
+      },
+      "delta_hit_rate_now_minus_defer": 0.0078125,
+      "restricted_time_now_minus_defer": -0.9375
+    },
+    {
+      "actor": "enriched512_42110001",
+      "stage": 20000,
+      "source": "collect_wood",
+      "target": "place_table",
+      "horizon": 1024,
+      "n": 128,
+      "paired_counts": {
+        "both": 92,
+        "now_success_with_incidental_source": 104,
+        "now_only": 12,
+        "defer_only": 8,
+        "neither": 16
+      },
+      "actual_actions": {
+        "now": 6755,
+        "defer": 6320
+      },
+      "delta_hit_rate_now_minus_defer": 0.03125,
+      "restricted_time_now_minus_defer": -26.9296875
+    },
+    {
+      "actor": "enriched512_42110001",
+      "stage": 20000,
+      "source": "place_table",
+      "target": "make_wood_pickaxe",
+      "horizon": 192,
+      "n": 128,
+      "paired_counts": {
+        "both": 72,
+        "now_success_with_incidental_source": 93,
+        "now_only": 21,
+        "defer_only": 9,
+        "neither": 26
+      },
+      "actual_actions": {
+        "now": 8479,
+        "defer": 10286
+      },
+      "delta_hit_rate_now_minus_defer": 0.09375,
+      "restricted_time_now_minus_defer": -15.0859375
+    },
+    {
+      "actor": "enriched512_42110001",
+      "stage": 20000,
+      "source": "place_table",
+      "target": "make_wood_pickaxe",
+      "horizon": 1024,
+      "n": 128,
+      "paired_counts": {
+        "both": 72,
+        "now_success_with_incidental_source": 93,
+        "now_only": 21,
+        "defer_only": 9,
+        "neither": 26
+      },
+      "actual_actions": {
+        "now": 8859,
+        "defer": 11111
+      },
+      "delta_hit_rate_now_minus_defer": 0.09375,
+      "restricted_time_now_minus_defer": -93.0859375
+    },
+    {
+      "actor": "enriched512_42110001",
+      "stage": 20000,
+      "source": "make_wood_pickaxe",
+      "target": "collect_stone",
+      "horizon": 192,
+      "n": 128,
+      "paired_counts": {
+        "neither": 32,
+        "both": 61,
+        "now_success_with_incidental_source": 80,
+        "now_only": 19,
+        "defer_only": 16
+      },
+      "actual_actions": {
+        "now": 12620,
+        "defer": 12847
+      },
+      "delta_hit_rate_now_minus_defer": 0.0234375,
+      "restricted_time_now_minus_defer": -2.7578125
+    },
+    {
+      "actor": "enriched512_42110001",
+      "stage": 20000,
+      "source": "make_wood_pickaxe",
+      "target": "collect_stone",
+      "horizon": 1024,
+      "n": 128,
+      "paired_counts": {
+        "neither": 32,
+        "both": 61,
+        "now_success_with_incidental_source": 80,
+        "now_only": 19,
+        "defer_only": 16
+      },
+      "actual_actions": {
+        "now": 13291,
+        "defer": 13523
+      },
+      "delta_hit_rate_now_minus_defer": 0.0234375,
+      "restricted_time_now_minus_defer": -22.2578125
+    },
+    {
+      "actor": "enriched512_42110001",
+      "stage": 20000,
+      "source": "collect_stone",
+      "target": "place_stone",
+      "horizon": 192,
+      "n": 128,
+      "paired_counts": {
+        "now_only": 27,
+        "now_success_with_incidental_source": 81,
+        "both": 54,
+        "defer_only": 24,
+        "neither": 23
+      },
+      "actual_actions": {
+        "now": 13432,
+        "defer": 13354
+      },
+      "delta_hit_rate_now_minus_defer": 0.0234375,
+      "restricted_time_now_minus_defer": 2.234375
+    },
+    {
+      "actor": "enriched512_42110001",
+      "stage": 20000,
+      "source": "collect_stone",
+      "target": "place_stone",
+      "horizon": 1024,
+      "n": 128,
+      "paired_counts": {
+        "now_only": 27,
+        "now_success_with_incidental_source": 81,
+        "both": 54,
+        "defer_only": 24,
+        "neither": 23
+      },
+      "actual_actions": {
+        "now": 14102,
+        "defer": 14036
+      },
+      "delta_hit_rate_now_minus_defer": 0.0234375,
+      "restricted_time_now_minus_defer": -17.265625
+    },
+    {
+      "actor": "enriched512_42110002",
+      "stage": 20000,
+      "source": "collect_wood",
+      "target": "place_table",
+      "horizon": 192,
+      "n": 128,
+      "paired_counts": {
+        "both": 103,
+        "now_success_with_incidental_source": 110,
+        "now_only": 7,
+        "neither": 11,
+        "defer_only": 7
+      },
+      "actual_actions": {
+        "now": 4906,
+        "defer": 4597
+      },
+      "delta_hit_rate_now_minus_defer": 0.0,
+      "restricted_time_now_minus_defer": -0.078125
+    },
+    {
+      "actor": "enriched512_42110002",
+      "stage": 20000,
+      "source": "collect_wood",
+      "target": "place_table",
+      "horizon": 1024,
+      "n": 128,
+      "paired_counts": {
+        "both": 103,
+        "now_success_with_incidental_source": 110,
+        "now_only": 7,
+        "neither": 11,
+        "defer_only": 7
+      },
+      "actual_actions": {
+        "now": 5057,
+        "defer": 4715
+      },
+      "delta_hit_rate_now_minus_defer": 0.0,
+      "restricted_time_now_minus_defer": -0.078125
+    },
+    {
+      "actor": "enriched512_42110002",
+      "stage": 20000,
+      "source": "place_table",
+      "target": "make_wood_pickaxe",
+      "horizon": 192,
+      "n": 128,
+      "paired_counts": {
+        "both": 91,
+        "now_success_with_incidental_source": 101,
+        "defer_only": 8,
+        "neither": 19,
+        "now_only": 10
+      },
+      "actual_actions": {
+        "now": 6935,
+        "defer": 7356
+      },
+      "delta_hit_rate_now_minus_defer": 0.015625,
+      "restricted_time_now_minus_defer": -0.234375
+    },
+    {
+      "actor": "enriched512_42110002",
+      "stage": 20000,
+      "source": "place_table",
+      "target": "make_wood_pickaxe",
+      "horizon": 1024,
+      "n": 128,
+      "paired_counts": {
+        "both": 91,
+        "now_success_with_incidental_source": 101,
+        "defer_only": 8,
+        "neither": 19,
+        "now_only": 10
+      },
+      "actual_actions": {
+        "now": 7196,
+        "defer": 7512
+      },
+      "delta_hit_rate_now_minus_defer": 0.015625,
+      "restricted_time_now_minus_defer": -13.234375
+    },
+    {
+      "actor": "enriched512_42110002",
+      "stage": 20000,
+      "source": "make_wood_pickaxe",
+      "target": "collect_stone",
+      "horizon": 192,
+      "n": 128,
+      "paired_counts": {
+        "both": 69,
+        "now_success_with_incidental_source": 83,
+        "defer_only": 12,
+        "neither": 33,
+        "now_only": 14
+      },
+      "actual_actions": {
+        "now": 11792,
+        "defer": 11828
+      },
+      "delta_hit_rate_now_minus_defer": 0.015625,
+      "restricted_time_now_minus_defer": -3.953125
+    },
+    {
+      "actor": "enriched512_42110002",
+      "stage": 20000,
+      "source": "make_wood_pickaxe",
+      "target": "collect_stone",
+      "horizon": 1024,
+      "n": 128,
+      "paired_counts": {
+        "both": 70,
+        "now_success_with_incidental_source": 83,
+        "defer_only": 12,
+        "neither": 33,
+        "now_only": 13
+      },
+      "actual_actions": {
+        "now": 12249,
+        "defer": 12219
+      },
+      "delta_hit_rate_now_minus_defer": 0.0078125,
+      "restricted_time_now_minus_defer": -10.515625
+    },
+    {
+      "actor": "enriched512_42110002",
+      "stage": 20000,
+      "source": "collect_stone",
+      "target": "place_stone",
+      "horizon": 192,
+      "n": 128,
+      "paired_counts": {
+        "both": 63,
+        "now_success_with_incidental_source": 82,
+        "now_only": 19,
+        "neither": 26,
+        "defer_only": 20
+      },
+      "actual_actions": {
+        "now": 11962,
+        "defer": 12270
+      },
+      "delta_hit_rate_now_minus_defer": -0.0078125,
+      "restricted_time_now_minus_defer": 1.703125
+    },
+    {
+      "actor": "enriched512_42110002",
+      "stage": 20000,
+      "source": "collect_stone",
+      "target": "place_stone",
+      "horizon": 1024,
+      "n": 128,
+      "paired_counts": {
+        "both": 63,
+        "now_success_with_incidental_source": 82,
+        "now_only": 19,
+        "neither": 26,
+        "defer_only": 20
+      },
+      "actual_actions": {
+        "now": 12447,
+        "defer": 12727
+      },
+      "delta_hit_rate_now_minus_defer": -0.0078125,
+      "restricted_time_now_minus_defer": 8.203125
+    },
+    {
+      "actor": "enriched_42110001",
+      "stage": 20000,
+      "source": "collect_wood",
+      "target": "place_table",
+      "horizon": 192,
+      "n": 128,
+      "paired_counts": {
+        "both": 124,
+        "now_success_with_incidental_source": 126,
+        "now_only": 2,
+        "neither": 2
+      },
+      "actual_actions": {
+        "now": 2461,
+        "defer": 2736
+      },
+      "delta_hit_rate_now_minus_defer": 0.015625,
+      "restricted_time_now_minus_defer": -3.40625
+    },
+    {
+      "actor": "enriched_42110001",
+      "stage": 20000,
+      "source": "collect_wood",
+      "target": "place_table",
+      "horizon": 1024,
+      "n": 128,
+      "paired_counts": {
+        "both": 125,
+        "now_success_with_incidental_source": 126,
+        "now_only": 1,
+        "neither": 2
+      },
+      "actual_actions": {
+        "now": 2461,
+        "defer": 2802
+      },
+      "delta_hit_rate_now_minus_defer": 0.0078125,
+      "restricted_time_now_minus_defer": -10.4140625
+    },
+    {
+      "actor": "enriched_42110001",
+      "stage": 20000,
+      "source": "place_table",
+      "target": "make_wood_pickaxe",
+      "horizon": 192,
+      "n": 128,
+      "paired_counts": {
+        "both": 120,
+        "now_success_with_incidental_source": 125,
+        "neither": 2,
+        "now_only": 5,
+        "defer_only": 1
+      },
+      "actual_actions": {
+        "now": 4003,
+        "defer": 4142
+      },
+      "delta_hit_rate_now_minus_defer": 0.03125,
+      "restricted_time_now_minus_defer": -4.2578125
+    },
+    {
+      "actor": "enriched_42110001",
+      "stage": 20000,
+      "source": "place_table",
+      "target": "make_wood_pickaxe",
+      "horizon": 1024,
+      "n": 128,
+      "paired_counts": {
+        "both": 120,
+        "now_success_with_incidental_source": 125,
+        "neither": 2,
+        "now_only": 5,
+        "defer_only": 1
+      },
+      "actual_actions": {
+        "now": 4003,
+        "defer": 4143
+      },
+      "delta_hit_rate_now_minus_defer": 0.03125,
+      "restricted_time_now_minus_defer": -30.2578125
+    },
+    {
+      "actor": "enriched_42110001",
+      "stage": 20000,
+      "source": "make_wood_pickaxe",
+      "target": "collect_stone",
+      "horizon": 192,
+      "n": 128,
+      "paired_counts": {
+        "both": 107,
+        "now_success_with_incidental_source": 111,
+        "now_only": 4,
+        "neither": 8,
+        "defer_only": 9
+      },
+      "actual_actions": {
+        "now": 7636,
+        "defer": 7304
+      },
+      "delta_hit_rate_now_minus_defer": -0.0390625,
+      "restricted_time_now_minus_defer": 6.9453125
+    },
+    {
+      "actor": "enriched_42110001",
+      "stage": 20000,
+      "source": "make_wood_pickaxe",
+      "target": "collect_stone",
+      "horizon": 1024,
+      "n": 128,
+      "paired_counts": {
+        "both": 107,
+        "now_success_with_incidental_source": 111,
+        "now_only": 4,
+        "neither": 8,
+        "defer_only": 9
+      },
+      "actual_actions": {
+        "now": 7965,
+        "defer": 7736
+      },
+      "delta_hit_rate_now_minus_defer": -0.0390625,
+      "restricted_time_now_minus_defer": 39.4453125
+    },
+    {
+      "actor": "enriched_42110001",
+      "stage": 20000,
+      "source": "collect_stone",
+      "target": "place_stone",
+      "horizon": 192,
+      "n": 128,
+      "paired_counts": {
+        "neither": 8,
+        "both": 94,
+        "now_success_with_incidental_source": 109,
+        "defer_only": 11,
+        "now_only": 15
+      },
+      "actual_actions": {
+        "now": 8086,
+        "defer": 8850
+      },
+      "delta_hit_rate_now_minus_defer": 0.03125,
+      "restricted_time_now_minus_defer": -1.8984375
+    },
+    {
+      "actor": "enriched_42110001",
+      "stage": 20000,
+      "source": "collect_stone",
+      "target": "place_stone",
+      "horizon": 1024,
+      "n": 128,
+      "paired_counts": {
+        "both": 96,
+        "now_success_with_incidental_source": 111,
+        "defer_only": 10,
+        "now_only": 15,
+        "neither": 7
+      },
+      "actual_actions": {
+        "now": 8432,
+        "defer": 9298
+      },
+      "delta_hit_rate_now_minus_defer": 0.0390625,
+      "restricted_time_now_minus_defer": -34
+    },
+    {
+      "actor": "enriched_42110002",
+      "stage": 20000,
+      "source": "collect_wood",
+      "target": "place_table",
+      "horizon": 192,
+      "n": 128,
+      "paired_counts": {
+        "both": 123,
+        "now_success_with_incidental_source": 126,
+        "now_only": 3,
+        "defer_only": 2
+      },
+      "actual_actions": {
+        "now": 2246,
+        "defer": 2527
+      },
+      "delta_hit_rate_now_minus_defer": 0.0078125,
+      "restricted_time_now_minus_defer": -1.5703125
+    },
+    {
+      "actor": "enriched_42110002",
+      "stage": 20000,
+      "source": "collect_wood",
+      "target": "place_table",
+      "horizon": 1024,
+      "n": 128,
+      "paired_counts": {
+        "both": 123,
+        "now_success_with_incidental_source": 126,
+        "now_only": 3,
+        "defer_only": 2
+      },
+      "actual_actions": {
+        "now": 2254,
+        "defer": 2559
+      },
+      "delta_hit_rate_now_minus_defer": 0.0078125,
+      "restricted_time_now_minus_defer": -8.0703125
+    },
+    {
+      "actor": "enriched_42110002",
+      "stage": 20000,
+      "source": "place_table",
+      "target": "make_wood_pickaxe",
+      "horizon": 192,
+      "n": 128,
+      "paired_counts": {
+        "both": 121,
+        "now_success_with_incidental_source": 125,
+        "now_only": 4,
+        "defer_only": 2,
+        "neither": 1
+      },
+      "actual_actions": {
+        "now": 3578,
+        "defer": 3650
+      },
+      "delta_hit_rate_now_minus_defer": 0.015625,
+      "restricted_time_now_minus_defer": -0.3125
+    },
+    {
+      "actor": "enriched_42110002",
+      "stage": 20000,
+      "source": "place_table",
+      "target": "make_wood_pickaxe",
+      "horizon": 1024,
+      "n": 128,
+      "paired_counts": {
+        "both": 121,
+        "now_success_with_incidental_source": 125,
+        "now_only": 4,
+        "defer_only": 2,
+        "neither": 1
+      },
+      "actual_actions": {
+        "now": 3578,
+        "defer": 3658
+      },
+      "delta_hit_rate_now_minus_defer": 0.015625,
+      "restricted_time_now_minus_defer": -13.3125
+    },
+    {
+      "actor": "enriched_42110002",
+      "stage": 20000,
+      "source": "make_wood_pickaxe",
+      "target": "collect_stone",
+      "horizon": 192,
+      "n": 128,
+      "paired_counts": {
+        "both": 114,
+        "now_success_with_incidental_source": 118,
+        "defer_only": 6,
+        "now_only": 4,
+        "neither": 4
+      },
+      "actual_actions": {
+        "now": 6182,
+        "defer": 6252
+      },
+      "delta_hit_rate_now_minus_defer": -0.015625,
+      "restricted_time_now_minus_defer": 1.59375
+    },
+    {
+      "actor": "enriched_42110002",
+      "stage": 20000,
+      "source": "make_wood_pickaxe",
+      "target": "collect_stone",
+      "horizon": 1024,
+      "n": 128,
+      "paired_counts": {
+        "both": 115,
+        "now_success_with_incidental_source": 119,
+        "defer_only": 5,
+        "now_only": 4,
+        "neither": 4
+      },
+      "actual_actions": {
+        "now": 6280,
+        "defer": 6536
+      },
+      "delta_hit_rate_now_minus_defer": -0.0078125,
+      "restricted_time_now_minus_defer": 8.5234375
+    },
+    {
+      "actor": "enriched_42110002",
+      "stage": 20000,
+      "source": "collect_stone",
+      "target": "place_stone",
+      "horizon": 192,
+      "n": 128,
+      "paired_counts": {
+        "both": 106,
+        "now_success_with_incidental_source": 113,
+        "now_only": 7,
+        "defer_only": 11,
+        "neither": 4
+      },
+      "actual_actions": {
+        "now": 7624,
+        "defer": 6743
+      },
+      "delta_hit_rate_now_minus_defer": -0.03125,
+      "restricted_time_now_minus_defer": 3.6796875
+    },
+    {
+      "actor": "enriched_42110002",
+      "stage": 20000,
+      "source": "collect_stone",
+      "target": "place_stone",
+      "horizon": 1024,
+      "n": 128,
+      "paired_counts": {
+        "both": 109,
+        "now_success_with_incidental_source": 115,
+        "now_only": 6,
+        "defer_only": 9,
+        "neither": 4
+      },
+      "actual_actions": {
+        "now": 7987,
+        "defer": 6857
+      },
+      "delta_hit_rate_now_minus_defer": -0.0234375,
+      "restricted_time_now_minus_defer": 24.34375
+    },
+    {
+      "actor": "enriched_42110003",
+      "stage": 20000,
+      "source": "collect_wood",
+      "target": "place_table",
+      "horizon": 192,
+      "n": 128,
+      "paired_counts": {
+        "both": 123,
+        "now_success_with_incidental_source": 124,
+        "neither": 2,
+        "defer_only": 2,
+        "now_only": 1
+      },
+      "actual_actions": {
+        "now": 2454,
+        "defer": 2626
+      },
+      "delta_hit_rate_now_minus_defer": -0.0078125,
+      "restricted_time_now_minus_defer": -1.1796875
+    },
+    {
+      "actor": "enriched_42110003",
+      "stage": 20000,
+      "source": "collect_wood",
+      "target": "place_table",
+      "horizon": 1024,
+      "n": 128,
+      "paired_counts": {
+        "both": 124,
+        "now_success_with_incidental_source": 125,
+        "neither": 2,
+        "defer_only": 1,
+        "now_only": 1
+      },
+      "actual_actions": {
+        "now": 2571,
+        "defer": 2692
+      },
+      "delta_hit_rate_now_minus_defer": 0.0,
+      "restricted_time_now_minus_defer": -0.96875
+    },
+    {
+      "actor": "enriched_42110003",
+      "stage": 20000,
+      "source": "place_table",
+      "target": "make_wood_pickaxe",
+      "horizon": 192,
+      "n": 128,
+      "paired_counts": {
+        "both": 119,
+        "now_success_with_incidental_source": 121,
+        "neither": 3,
+        "defer_only": 4,
+        "now_only": 2
+      },
+      "actual_actions": {
+        "now": 3744,
+        "defer": 3709
+      },
+      "delta_hit_rate_now_minus_defer": -0.015625,
+      "restricted_time_now_minus_defer": 2.0546875
+    },
+    {
+      "actor": "enriched_42110003",
+      "stage": 20000,
+      "source": "place_table",
+      "target": "make_wood_pickaxe",
+      "horizon": 1024,
+      "n": 128,
+      "paired_counts": {
+        "both": 119,
+        "now_success_with_incidental_source": 121,
+        "neither": 2,
+        "defer_only": 5,
+        "now_only": 2
+      },
+      "actual_actions": {
+        "now": 3817,
+        "defer": 3829
+      },
+      "delta_hit_rate_now_minus_defer": -0.0234375,
+      "restricted_time_now_minus_defer": 21.3203125
+    },
+    {
+      "actor": "enriched_42110003",
+      "stage": 20000,
+      "source": "make_wood_pickaxe",
+      "target": "collect_stone",
+      "horizon": 192,
+      "n": 128,
+      "paired_counts": {
+        "both": 116,
+        "now_success_with_incidental_source": 120,
+        "now_only": 4,
+        "neither": 7,
+        "defer_only": 1
+      },
+      "actual_actions": {
+        "now": 7151,
+        "defer": 7207
+      },
+      "delta_hit_rate_now_minus_defer": 0.0234375,
+      "restricted_time_now_minus_defer": -3.28125
+    },
+    {
+      "actor": "enriched_42110003",
+      "stage": 20000,
+      "source": "make_wood_pickaxe",
+      "target": "collect_stone",
+      "horizon": 1024,
+      "n": 128,
+      "paired_counts": {
+        "both": 116,
+        "now_success_with_incidental_source": 120,
+        "now_only": 4,
+        "neither": 7,
+        "defer_only": 1
+      },
+      "actual_actions": {
+        "now": 7217,
+        "defer": 7309
+      },
+      "delta_hit_rate_now_minus_defer": 0.0234375,
+      "restricted_time_now_minus_defer": -22.78125
+    },
+    {
+      "actor": "enriched_42110003",
+      "stage": 20000,
+      "source": "collect_stone",
+      "target": "place_stone",
+      "horizon": 192,
+      "n": 128,
+      "paired_counts": {
+        "both": 105,
+        "now_success_with_incidental_source": 114,
+        "now_only": 9,
+        "defer_only": 10,
+        "neither": 4
+      },
+      "actual_actions": {
+        "now": 7892,
+        "defer": 8412
+      },
+      "delta_hit_rate_now_minus_defer": -0.0078125,
+      "restricted_time_now_minus_defer": -0.78125
+    },
+    {
+      "actor": "enriched_42110003",
+      "stage": 20000,
+      "source": "collect_stone",
+      "target": "place_stone",
+      "horizon": 1024,
+      "n": 128,
+      "paired_counts": {
+        "both": 106,
+        "now_success_with_incidental_source": 114,
+        "now_only": 8,
+        "defer_only": 10,
+        "neither": 4
+      },
+      "actual_actions": {
+        "now": 8027,
+        "defer": 8640
+      },
+      "delta_hit_rate_now_minus_defer": -0.015625,
+      "restricted_time_now_minus_defer": 12.21875
+    },
+    {
+      "actor": "enriched_42110004",
+      "stage": 20000,
+      "source": "collect_wood",
+      "target": "place_table",
+      "horizon": 192,
+      "n": 128,
+      "paired_counts": {
+        "both": 125,
+        "now_success_with_incidental_source": 126,
+        "now_only": 1,
+        "defer_only": 2
+      },
+      "actual_actions": {
+        "now": 2586,
+        "defer": 2581
+      },
+      "delta_hit_rate_now_minus_defer": -0.0078125,
+      "restricted_time_now_minus_defer": 0.1640625
+    },
+    {
+      "actor": "enriched_42110004",
+      "stage": 20000,
+      "source": "collect_wood",
+      "target": "place_table",
+      "horizon": 1024,
+      "n": 128,
+      "paired_counts": {
+        "both": 125,
+        "now_success_with_incidental_source": 126,
+        "now_only": 1,
+        "defer_only": 2
+      },
+      "actual_actions": {
+        "now": 2586,
+        "defer": 2581
+      },
+      "delta_hit_rate_now_minus_defer": -0.0078125,
+      "restricted_time_now_minus_defer": 6.6640625
+    },
+    {
+      "actor": "enriched_42110004",
+      "stage": 20000,
+      "source": "place_table",
+      "target": "make_wood_pickaxe",
+      "horizon": 192,
+      "n": 128,
+      "paired_counts": {
+        "both": 123,
+        "now_success_with_incidental_source": 126,
+        "now_only": 3,
+        "defer_only": 2
+      },
+      "actual_actions": {
+        "now": 3862,
+        "defer": 4062
+      },
+      "delta_hit_rate_now_minus_defer": 0.0078125,
+      "restricted_time_now_minus_defer": -2.953125
+    },
+    {
+      "actor": "enriched_42110004",
+      "stage": 20000,
+      "source": "place_table",
+      "target": "make_wood_pickaxe",
+      "horizon": 1024,
+      "n": 128,
+      "paired_counts": {
+        "both": 123,
+        "now_success_with_incidental_source": 126,
+        "now_only": 3,
+        "defer_only": 2
+      },
+      "actual_actions": {
+        "now": 4010,
+        "defer": 4062
+      },
+      "delta_hit_rate_now_minus_defer": 0.0078125,
+      "restricted_time_now_minus_defer": -9.453125
+    },
+    {
+      "actor": "enriched_42110004",
+      "stage": 20000,
+      "source": "make_wood_pickaxe",
+      "target": "collect_stone",
+      "horizon": 192,
+      "n": 128,
+      "paired_counts": {
+        "both": 112,
+        "now_success_with_incidental_source": 116,
+        "now_only": 4,
+        "defer_only": 9,
+        "neither": 3
+      },
+      "actual_actions": {
+        "now": 7163,
+        "defer": 6768
+      },
+      "delta_hit_rate_now_minus_defer": -0.0390625,
+      "restricted_time_now_minus_defer": 6.28125
+    },
+    {
+      "actor": "enriched_42110004",
+      "stage": 20000,
+      "source": "make_wood_pickaxe",
+      "target": "collect_stone",
+      "horizon": 1024,
+      "n": 128,
+      "paired_counts": {
+        "both": 112,
+        "now_success_with_incidental_source": 116,
+        "now_only": 4,
+        "defer_only": 9,
+        "neither": 3
+      },
+      "actual_actions": {
+        "now": 7590,
+        "defer": 6947
+      },
+      "delta_hit_rate_now_minus_defer": -0.0390625,
+      "restricted_time_now_minus_defer": 38.78125
+    },
+    {
+      "actor": "enriched_42110004",
+      "stage": 20000,
+      "source": "collect_stone",
+      "target": "place_stone",
+      "horizon": 192,
+      "n": 128,
+      "paired_counts": {
+        "both": 108,
+        "now_success_with_incidental_source": 118,
+        "defer_only": 6,
+        "now_only": 10,
+        "neither": 4
+      },
+      "actual_actions": {
+        "now": 7647,
+        "defer": 7940
+      },
+      "delta_hit_rate_now_minus_defer": 0.03125,
+      "restricted_time_now_minus_defer": -1.453125
+    },
+    {
+      "actor": "enriched_42110004",
+      "stage": 20000,
+      "source": "collect_stone",
+      "target": "place_stone",
+      "horizon": 1024,
+      "n": 128,
+      "paired_counts": {
+        "both": 108,
+        "now_success_with_incidental_source": 118,
+        "defer_only": 6,
+        "now_only": 10,
+        "neither": 4
+      },
+      "actual_actions": {
+        "now": 7812,
+        "defer": 8377
+      },
+      "delta_hit_rate_now_minus_defer": 0.03125,
+      "restricted_time_now_minus_defer": -27.453125
+    },
+    {
+      "actor": "legacy_41101001",
+      "stage": 4000,
+      "source": "collect_wood",
+      "target": "place_table",
+      "horizon": 192,
+      "n": 128,
+      "paired_counts": {
+        "both": 84,
+        "now_success_with_incidental_source": 97,
+        "neither": 14,
+        "defer_only": 17,
+        "now_only": 13
+      },
+      "actual_actions": {
+        "now": 7984,
+        "defer": 7397
+      },
+      "delta_hit_rate_now_minus_defer": -0.03125,
+      "restricted_time_now_minus_defer": 6.828125
+    },
+    {
+      "actor": "legacy_41101001",
+      "stage": 4000,
+      "source": "collect_wood",
+      "target": "place_table",
+      "horizon": 1024,
+      "n": 128,
+      "paired_counts": {
+        "both": 86,
+        "now_success_with_incidental_source": 100,
+        "neither": 12,
+        "defer_only": 16,
+        "now_only": 14
+      },
+      "actual_actions": {
+        "now": 8626,
+        "defer": 7738
+      },
+      "delta_hit_rate_now_minus_defer": -0.015625,
+      "restricted_time_now_minus_defer": 20.1015625
+    },
+    {
+      "actor": "legacy_41101001",
+      "stage": 4000,
+      "source": "place_table",
+      "target": "make_wood_pickaxe",
+      "horizon": 192,
+      "n": 128,
+      "paired_counts": {
+        "both": 56,
+        "now_success_with_incidental_source": 81,
+        "defer_only": 18,
+        "now_only": 25,
+        "neither": 29
+      },
+      "actual_actions": {
+        "now": 11355,
+        "defer": 11451
+      },
+      "delta_hit_rate_now_minus_defer": 0.0546875,
+      "restricted_time_now_minus_defer": -2.2734375
+    },
+    {
+      "actor": "legacy_41101001",
+      "stage": 4000,
+      "source": "place_table",
+      "target": "make_wood_pickaxe",
+      "horizon": 1024,
+      "n": 128,
+      "paired_counts": {
+        "both": 56,
+        "now_success_with_incidental_source": 81,
+        "defer_only": 19,
+        "now_only": 25,
+        "neither": 28
+      },
+      "actual_actions": {
+        "now": 12199,
+        "defer": 12381
+      },
+      "delta_hit_rate_now_minus_defer": 0.046875,
+      "restricted_time_now_minus_defer": -41.8359375
+    },
+    {
+      "actor": "legacy_41101001",
+      "stage": 4000,
+      "source": "make_wood_pickaxe",
+      "target": "collect_stone",
+      "horizon": 192,
+      "n": 128,
+      "paired_counts": {
+        "both": 31,
+        "now_success_with_incidental_source": 51,
+        "neither": 46,
+        "defer_only": 31,
+        "now_only": 20
+      },
+      "actual_actions": {
+        "now": 15591,
+        "defer": 16006
+      },
+      "delta_hit_rate_now_minus_defer": -0.0859375,
+      "restricted_time_now_minus_defer": 5.3359375
+    },
+    {
+      "actor": "legacy_41101001",
+      "stage": 4000,
+      "source": "make_wood_pickaxe",
+      "target": "collect_stone",
+      "horizon": 1024,
+      "n": 128,
+      "paired_counts": {
+        "both": 31,
+        "now_success_with_incidental_source": 51,
+        "neither": 45,
+        "defer_only": 32,
+        "now_only": 20
+      },
+      "actual_actions": {
+        "now": 16443,
+        "defer": 17253
+      },
+      "delta_hit_rate_now_minus_defer": -0.09375,
+      "restricted_time_now_minus_defer": 82.71875
+    },
+    {
+      "actor": "legacy_41101001",
+      "stage": 4000,
+      "source": "collect_stone",
+      "target": "place_stone",
+      "horizon": 192,
+      "n": 128,
+      "paired_counts": {
+        "both": 23,
+        "now_success_with_incidental_source": 57,
+        "now_only": 34,
+        "neither": 51,
+        "defer_only": 20
+      },
+      "actual_actions": {
+        "now": 16436,
+        "defer": 16481
+      },
+      "delta_hit_rate_now_minus_defer": 0.109375,
+      "restricted_time_now_minus_defer": -10.1796875
+    },
+    {
+      "actor": "legacy_41101001",
+      "stage": 4000,
+      "source": "collect_stone",
+      "target": "place_stone",
+      "horizon": 1024,
+      "n": 128,
+      "paired_counts": {
+        "both": 27,
+        "now_success_with_incidental_source": 59,
+        "now_only": 32,
+        "neither": 51,
+        "defer_only": 18
+      },
+      "actual_actions": {
+        "now": 17872,
+        "defer": 17485
+      },
+      "delta_hit_rate_now_minus_defer": 0.109375,
+      "restricted_time_now_minus_defer": -100.1796875
+    },
+    {
+      "actor": "legacy_41101002",
+      "stage": 4000,
+      "source": "collect_wood",
+      "target": "place_table",
+      "horizon": 192,
+      "n": 128,
+      "paired_counts": {
+        "both": 96,
+        "now_success_with_incidental_source": 106,
+        "defer_only": 10,
+        "now_only": 10,
+        "neither": 12
+      },
+      "actual_actions": {
+        "now": 6304,
+        "defer": 6155
+      },
+      "delta_hit_rate_now_minus_defer": 0.0,
+      "restricted_time_now_minus_defer": 2.0625
+    },
+    {
+      "actor": "legacy_41101002",
+      "stage": 4000,
+      "source": "collect_wood",
+      "target": "place_table",
+      "horizon": 1024,
+      "n": 128,
+      "paired_counts": {
+        "both": 97,
+        "now_success_with_incidental_source": 107,
+        "defer_only": 10,
+        "now_only": 10,
+        "neither": 11
+      },
+      "actual_actions": {
+        "now": 6609,
+        "defer": 6493
+      },
+      "delta_hit_rate_now_minus_defer": 0.0,
+      "restricted_time_now_minus_defer": 2.0625
+    },
+    {
+      "actor": "legacy_41101002",
+      "stage": 4000,
+      "source": "place_table",
+      "target": "make_wood_pickaxe",
+      "horizon": 192,
+      "n": 128,
+      "paired_counts": {
+        "defer_only": 16,
+        "both": 73,
+        "now_success_with_incidental_source": 87,
+        "now_only": 14,
+        "neither": 25
+      },
+      "actual_actions": {
+        "now": 10544,
+        "defer": 10161
+      },
+      "delta_hit_rate_now_minus_defer": -0.015625,
+      "restricted_time_now_minus_defer": 5.75
+    },
+    {
+      "actor": "legacy_41101002",
+      "stage": 4000,
+      "source": "place_table",
+      "target": "make_wood_pickaxe",
+      "horizon": 1024,
+      "n": 128,
+      "paired_counts": {
+        "defer_only": 16,
+        "both": 73,
+        "now_success_with_incidental_source": 87,
+        "now_only": 14,
+        "neither": 25
+      },
+      "actual_actions": {
+        "now": 11325,
+        "defer": 10843
+      },
+      "delta_hit_rate_now_minus_defer": -0.015625,
+      "restricted_time_now_minus_defer": 18.75
+    },
+    {
+      "actor": "legacy_41101002",
+      "stage": 4000,
+      "source": "make_wood_pickaxe",
+      "target": "collect_stone",
+      "horizon": 192,
+      "n": 128,
+      "paired_counts": {
+        "neither": 41,
+        "defer_only": 23,
+        "both": 43,
+        "now_success_with_incidental_source": 64,
+        "now_only": 21
+      },
+      "actual_actions": {
+        "now": 14340,
+        "defer": 15437
+      },
+      "delta_hit_rate_now_minus_defer": -0.015625,
+      "restricted_time_now_minus_defer": -7.4921875
+    },
+    {
+      "actor": "legacy_41101002",
+      "stage": 4000,
+      "source": "make_wood_pickaxe",
+      "target": "collect_stone",
+      "horizon": 1024,
+      "n": 128,
+      "paired_counts": {
+        "neither": 40,
+        "defer_only": 24,
+        "both": 44,
+        "now_success_with_incidental_source": 64,
+        "now_only": 20
+      },
+      "actual_actions": {
+        "now": 15420,
+        "defer": 16423
+      },
+      "delta_hit_rate_now_minus_defer": -0.03125,
+      "restricted_time_now_minus_defer": 18.4609375
+    },
+    {
+      "actor": "legacy_41101002",
+      "stage": 4000,
+      "source": "collect_stone",
+      "target": "place_stone",
+      "horizon": 192,
+      "n": 128,
+      "paired_counts": {
+        "neither": 41,
+        "now_only": 25,
+        "now_success_with_incidental_source": 65,
+        "both": 40,
+        "defer_only": 22
+      },
+      "actual_actions": {
+        "now": 15922,
+        "defer": 14947
+      },
+      "delta_hit_rate_now_minus_defer": 0.0234375,
+      "restricted_time_now_minus_defer": 1.734375
+    },
+    {
+      "actor": "legacy_41101002",
+      "stage": 4000,
+      "source": "collect_stone",
+      "target": "place_stone",
+      "horizon": 1024,
+      "n": 128,
+      "paired_counts": {
+        "neither": 40,
+        "now_only": 25,
+        "now_success_with_incidental_source": 67,
+        "both": 42,
+        "defer_only": 21
+      },
+      "actual_actions": {
+        "now": 17091,
+        "defer": 16032
+      },
+      "delta_hit_rate_now_minus_defer": 0.03125,
+      "restricted_time_now_minus_defer": -23.4296875
+    },
+    {
+      "actor": "script",
+      "stage": 0,
+      "source": "collect_wood",
+      "target": "place_table",
+      "horizon": 192,
+      "n": 128,
+      "paired_counts": {
+        "both": 128,
+        "now_success_with_incidental_source": 128
+      },
+      "actual_actions": {
+        "now": 1490,
+        "defer": 1490
+      },
+      "delta_hit_rate_now_minus_defer": 0.0,
+      "restricted_time_now_minus_defer": 0
+    },
+    {
+      "actor": "script",
+      "stage": 0,
+      "source": "collect_wood",
+      "target": "place_table",
+      "horizon": 1024,
+      "n": 128,
+      "paired_counts": {
+        "both": 128,
+        "now_success_with_incidental_source": 128
+      },
+      "actual_actions": {
+        "now": 1490,
+        "defer": 1490
+      },
+      "delta_hit_rate_now_minus_defer": 0.0,
+      "restricted_time_now_minus_defer": 0
+    },
+    {
+      "actor": "script",
+      "stage": 0,
+      "source": "place_table",
+      "target": "make_wood_pickaxe",
+      "horizon": 192,
+      "n": 128,
+      "paired_counts": {
+        "both": 128,
+        "now_success_with_incidental_source": 128
+      },
+      "actual_actions": {
+        "now": 2313,
+        "defer": 2313
+      },
+      "delta_hit_rate_now_minus_defer": 0.0,
+      "restricted_time_now_minus_defer": 0
+    },
+    {
+      "actor": "script",
+      "stage": 0,
+      "source": "place_table",
+      "target": "make_wood_pickaxe",
+      "horizon": 1024,
+      "n": 128,
+      "paired_counts": {
+        "both": 128,
+        "now_success_with_incidental_source": 128
+      },
+      "actual_actions": {
+        "now": 2313,
+        "defer": 2313
+      },
+      "delta_hit_rate_now_minus_defer": 0.0,
+      "restricted_time_now_minus_defer": 0
+    },
+    {
+      "actor": "script",
+      "stage": 0,
+      "source": "make_wood_pickaxe",
+      "target": "collect_stone",
+      "horizon": 192,
+      "n": 128,
+      "paired_counts": {
+        "both": 127,
+        "now_success_with_incidental_source": 127,
+        "neither": 1
+      },
+      "actual_actions": {
+        "now": 3347,
+        "defer": 3347
+      },
+      "delta_hit_rate_now_minus_defer": 0.0,
+      "restricted_time_now_minus_defer": 0
+    },
+    {
+      "actor": "script",
+      "stage": 0,
+      "source": "make_wood_pickaxe",
+      "target": "collect_stone",
+      "horizon": 1024,
+      "n": 128,
+      "paired_counts": {
+        "both": 127,
+        "now_success_with_incidental_source": 127,
+        "neither": 1
+      },
+      "actual_actions": {
+        "now": 3347,
+        "defer": 3347
+      },
+      "delta_hit_rate_now_minus_defer": 0.0,
+      "restricted_time_now_minus_defer": 0
+    },
+    {
+      "actor": "script",
+      "stage": 0,
+      "source": "collect_stone",
+      "target": "place_stone",
+      "horizon": 192,
+      "n": 128,
+      "paired_counts": {
+        "both": 127,
+        "now_success_with_incidental_source": 127,
+        "neither": 1
+      },
+      "actual_actions": {
+        "now": 3604,
+        "defer": 3604
+      },
+      "delta_hit_rate_now_minus_defer": 0.0,
+      "restricted_time_now_minus_defer": 0
+    },
+    {
+      "actor": "script",
+      "stage": 0,
+      "source": "collect_stone",
+      "target": "place_stone",
+      "horizon": 1024,
+      "n": 128,
+      "paired_counts": {
+        "both": 127,
+        "now_success_with_incidental_source": 127,
+        "neither": 1
+      },
+      "actual_actions": {
+        "now": 3604,
+        "defer": 3604
+      },
+      "delta_hit_rate_now_minus_defer": 0.0,
+      "restricted_time_now_minus_defer": 0
+    }
+  ]
+}

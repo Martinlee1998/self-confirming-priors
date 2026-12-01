@@ -1,0 +1,1070 @@
+[
+  {
+    "prior": "P2",
+    "window": 100,
+    "group": "all",
+    "N_R": 0.20000000000000004,
+    "DTC_R": 0.20000000000000004,
+    "contrast": {
+      "mean": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "unit_values": {
+        "2026081911": 0.0,
+        "2026081912": 0.0,
+        "2026081913": 0.0,
+        "2026081914": 0.0,
+        "29001101": 0.0,
+        "29001102": 0.0
+      },
+      "independent_fit_clusters": 6,
+      "ordered_resamples": 1024,
+      "method": "exact enumeration percentile controller cluster bootstrap stratified by PPO/imitation training recipe",
+      "unstratified_sensitivity": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "unit_values": {
+          "2026081911": 0.0,
+          "2026081912": 0.0,
+          "2026081913": 0.0,
+          "2026081914": 0.0,
+          "29001101": 0.0,
+          "29001102": 0.0
+        },
+        "independent_fit_clusters": 6,
+        "ordered_resamples": 46656,
+        "method": "exact enumeration percentile controller cluster bootstrap"
+      }
+    },
+    "repairs": {
+      "N": {
+        "full": {
+          "k": 0,
+          "n": 12,
+          "ci95": [
+            0.0,
+            0.26464846939705133
+          ],
+          "interpretation": "binomial-reference Clopper-Pearson sensitivity only; nominal coverage not valid for dependent shared-controller streams"
+        },
+        "partial": {
+          "k": 0,
+          "n": 12,
+          "ci95": [
+            0.0,
+            0.26464846939705133
+          ],
+          "interpretation": "binomial-reference Clopper-Pearson sensitivity only; nominal coverage not valid for dependent shared-controller streams"
+        },
+        "none": {
+          "k": 12,
+          "n": 12,
+          "ci95": [
+            0.7353515306029486,
+            1.0
+          ],
+          "interpretation": "binomial-reference Clopper-Pearson sensitivity only; nominal coverage not valid for dependent shared-controller streams"
+        }
+      },
+      "DTC": {
+        "full": {
+          "k": 0,
+          "n": 12,
+          "ci95": [
+            0.0,
+            0.26464846939705133
+          ],
+          "interpretation": "binomial-reference Clopper-Pearson sensitivity only; nominal coverage not valid for dependent shared-controller streams"
+        },
+        "partial": {
+          "k": 0,
+          "n": 12,
+          "ci95": [
+            0.0,
+            0.26464846939705133
+          ],
+          "interpretation": "binomial-reference Clopper-Pearson sensitivity only; nominal coverage not valid for dependent shared-controller streams"
+        },
+        "none": {
+          "k": 12,
+          "n": 12,
+          "ci95": [
+            0.7353515306029486,
+            1.0
+          ],
+          "interpretation": "binomial-reference Clopper-Pearson sensitivity only; nominal coverage not valid for dependent shared-controller streams"
+        }
+      }
+    }
+  },
+  {
+    "prior": "P2",
+    "window": 100,
+    "group": "original4",
+    "N_R": 0.201,
+    "DTC_R": 0.201,
+    "contrast": {
+      "mean": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "unit_values": {
+        "2026081911": 0.0,
+        "2026081912": 0.0,
+        "2026081913": 0.0,
+        "2026081914": 0.0
+      },
+      "independent_fit_clusters": 4,
+      "ordered_resamples": 256,
+      "method": "exact enumeration percentile controller cluster bootstrap"
+    },
+    "repairs": {
+      "N": {
+        "full": {
+          "k": 0,
+          "n": 8,
+          "ci95": [
+            0.0,
+            0.3694166475528192
+          ],
+          "interpretation": "binomial-reference Clopper-Pearson sensitivity only; nominal coverage not valid for dependent shared-controller streams"
+        },
+        "partial": {
+          "k": 0,
+          "n": 8,
+          "ci95": [
+            0.0,
+            0.3694166475528192
+          ],
+          "interpretation": "binomial-reference Clopper-Pearson sensitivity only; nominal coverage not valid for dependent shared-controller streams"
+        },
+        "none": {
+          "k": 8,
+          "n": 8,
+          "ci95": [
+            0.6305833524471809,
+            1.0
+          ],
+          "interpretation": "binomial-reference Clopper-Pearson sensitivity only; nominal coverage not valid for dependent shared-controller streams"
+        }
+      },
+      "DTC": {
+        "full": {
+          "k": 0,
+          "n": 8,
+          "ci95": [
+            0.0,
+            0.3694166475528192
+          ],
+          "interpretation": "binomial-reference Clopper-Pearson sensitivity only; nominal coverage not valid for dependent shared-controller streams"
+        },
+        "partial": {
+          "k": 0,
+          "n": 8,
+          "ci95": [
+            0.0,
+            0.3694166475528192
+          ],
+          "interpretation": "binomial-reference Clopper-Pearson sensitivity only; nominal coverage not valid for dependent shared-controller streams"
+        },
+        "none": {
+          "k": 8,
+          "n": 8,
+          "ci95": [
+            0.6305833524471809,
+            1.0
+          ],
+          "interpretation": "binomial-reference Clopper-Pearson sensitivity only; nominal coverage not valid for dependent shared-controller streams"
+        }
+      }
+    }
+  },
+  {
+    "prior": "P2",
+    "window": 100,
+    "group": "imitation2",
+    "N_R": 0.198,
+    "DTC_R": 0.198,
+    "contrast": {
+      "mean": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "unit_values": {
+        "29001101": 0.0,
+        "29001102": 0.0
+      },
+      "independent_fit_clusters": 2,
+      "ordered_resamples": 4,
+      "method": "exact enumeration percentile controller cluster bootstrap"
+    },
+    "repairs": {
+      "N": {
+        "full": {
+          "k": 0,
+          "n": 4,
+          "ci95": [
+            0.0,
+            0.6023646356164747
+          ],
+          "interpretation": "binomial-reference Clopper-Pearson sensitivity only; nominal coverage not valid for dependent shared-controller streams"
+        },
+        "partial": {
+          "k": 0,
+          "n": 4,
+          "ci95": [
+            0.0,
+            0.6023646356164747
+          ],
+          "interpretation": "binomial-reference Clopper-Pearson sensitivity only; nominal coverage not valid for dependent shared-controller streams"
+        },
+        "none": {
+          "k": 4,
+          "n": 4,
+          "ci95": [
+            0.3976353643835252,
+            1.0
+          ],
+          "interpretation": "binomial-reference Clopper-Pearson sensitivity only; nominal coverage not valid for dependent shared-controller streams"
+        }
+      },
+      "DTC": {
+        "full": {
+          "k": 0,
+          "n": 4,
+          "ci95": [
+            0.0,
+            0.6023646356164747
+          ],
+          "interpretation": "binomial-reference Clopper-Pearson sensitivity only; nominal coverage not valid for dependent shared-controller streams"
+        },
+        "partial": {
+          "k": 0,
+          "n": 4,
+          "ci95": [
+            0.0,
+            0.6023646356164747
+          ],
+          "interpretation": "binomial-reference Clopper-Pearson sensitivity only; nominal coverage not valid for dependent shared-controller streams"
+        },
+        "none": {
+          "k": 4,
+          "n": 4,
+          "ci95": [
+            0.3976353643835252,
+            1.0
+          ],
+          "interpretation": "binomial-reference Clopper-Pearson sensitivity only; nominal coverage not valid for dependent shared-controller streams"
+        }
+      }
+    }
+  },
+  {
+    "prior": "P2",
+    "window": 1000,
+    "group": "all",
+    "N_R": 0.19983333333333334,
+    "DTC_R": 0.19983333333333334,
+    "contrast": {
+      "mean": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "unit_values": {
+        "2026081911": 0.0,
+        "2026081912": 0.0,
+        "2026081913": 0.0,
+        "2026081914": 0.0,
+        "29001101": 0.0,
+        "29001102": 0.0
+      },
+      "independent_fit_clusters": 6,
+      "ordered_resamples": 1024,
+      "method": "exact enumeration percentile controller cluster bootstrap stratified by PPO/imitation training recipe",
+      "unstratified_sensitivity": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "unit_values": {
+          "2026081911": 0.0,
+          "2026081912": 0.0,
+          "2026081913": 0.0,
+          "2026081914": 0.0,
+          "29001101": 0.0,
+          "29001102": 0.0
+        },
+        "independent_fit_clusters": 6,
+        "ordered_resamples": 46656,
+        "method": "exact enumeration percentile controller cluster bootstrap"
+      }
+    },
+    "repairs": {
+      "N": {
+        "full": {
+          "k": 0,
+          "n": 12,
+          "ci95": [
+            0.0,
+            0.26464846939705133
+          ],
+          "interpretation": "binomial-reference Clopper-Pearson sensitivity only; nominal coverage not valid for dependent shared-controller streams"
+        },
+        "partial": {
+          "k": 0,
+          "n": 12,
+          "ci95": [
+            0.0,
+            0.26464846939705133
+          ],
+          "interpretation": "binomial-reference Clopper-Pearson sensitivity only; nominal coverage not valid for dependent shared-controller streams"
+        },
+        "none": {
+          "k": 12,
+          "n": 12,
+          "ci95": [
+            0.7353515306029486,
+            1.0
+          ],
+          "interpretation": "binomial-reference Clopper-Pearson sensitivity only; nominal coverage not valid for dependent shared-controller streams"
+        }
+      },
+      "DTC": {
+        "full": {
+          "k": 0,
+          "n": 12,
+          "ci95": [
+            0.0,
+            0.26464846939705133
+          ],
+          "interpretation": "binomial-reference Clopper-Pearson sensitivity only; nominal coverage not valid for dependent shared-controller streams"
+        },
+        "partial": {
+          "k": 0,
+          "n": 12,
+          "ci95": [
+            0.0,
+            0.26464846939705133
+          ],
+          "interpretation": "binomial-reference Clopper-Pearson sensitivity only; nominal coverage not valid for dependent shared-controller streams"
+        },
+        "none": {
+          "k": 12,
+          "n": 12,
+          "ci95": [
+            0.7353515306029486,
+            1.0
+          ],
+          "interpretation": "binomial-reference Clopper-Pearson sensitivity only; nominal coverage not valid for dependent shared-controller streams"
+        }
+      }
+    }
+  },
+  {
+    "prior": "P2",
+    "window": 1000,
+    "group": "original4",
+    "N_R": 0.20075,
+    "DTC_R": 0.20075,
+    "contrast": {
+      "mean": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "unit_values": {
+        "2026081911": 0.0,
+        "2026081912": 0.0,
+        "2026081913": 0.0,
+        "2026081914": 0.0
+      },
+      "independent_fit_clusters": 4,
+      "ordered_resamples": 256,
+      "method": "exact enumeration percentile controller cluster bootstrap"
+    },
+    "repairs": {
+      "N": {
+        "full": {
+          "k": 0,
+          "n": 8,
+          "ci95": [
+            0.0,
+            0.3694166475528192
+          ],
+          "interpretation": "binomial-reference Clopper-Pearson sensitivity only; nominal coverage not valid for dependent shared-controller streams"
+        },
+        "partial": {
+          "k": 0,
+          "n": 8,
+          "ci95": [
+            0.0,
+            0.3694166475528192
+          ],
+          "interpretation": "binomial-reference Clopper-Pearson sensitivity only; nominal coverage not valid for dependent shared-controller streams"
+        },
+        "none": {
+          "k": 8,
+          "n": 8,
+          "ci95": [
+            0.6305833524471809,
+            1.0
+          ],
+          "interpretation": "binomial-reference Clopper-Pearson sensitivity only; nominal coverage not valid for dependent shared-controller streams"
+        }
+      },
+      "DTC": {
+        "full": {
+          "k": 0,
+          "n": 8,
+          "ci95": [
+            0.0,
+            0.3694166475528192
+          ],
+          "interpretation": "binomial-reference Clopper-Pearson sensitivity only; nominal coverage not valid for dependent shared-controller streams"
+        },
+        "partial": {
+          "k": 0,
+          "n": 8,
+          "ci95": [
+            0.0,
+            0.3694166475528192
+          ],
+          "interpretation": "binomial-reference Clopper-Pearson sensitivity only; nominal coverage not valid for dependent shared-controller streams"
+        },
+        "none": {
+          "k": 8,
+          "n": 8,
+          "ci95": [
+            0.6305833524471809,
+            1.0
+          ],
+          "interpretation": "binomial-reference Clopper-Pearson sensitivity only; nominal coverage not valid for dependent shared-controller streams"
+        }
+      }
+    }
+  },
+  {
+    "prior": "P2",
+    "window": 1000,
+    "group": "imitation2",
+    "N_R": 0.198,
+    "DTC_R": 0.198,
+    "contrast": {
+      "mean": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "unit_values": {
+        "29001101": 0.0,
+        "29001102": 0.0
+      },
+      "independent_fit_clusters": 2,
+      "ordered_resamples": 4,
+      "method": "exact enumeration percentile controller cluster bootstrap"
+    },
+    "repairs": {
+      "N": {
+        "full": {
+          "k": 0,
+          "n": 4,
+          "ci95": [
+            0.0,
+            0.6023646356164747
+          ],
+          "interpretation": "binomial-reference Clopper-Pearson sensitivity only; nominal coverage not valid for dependent shared-controller streams"
+        },
+        "partial": {
+          "k": 0,
+          "n": 4,
+          "ci95": [
+            0.0,
+            0.6023646356164747
+          ],
+          "interpretation": "binomial-reference Clopper-Pearson sensitivity only; nominal coverage not valid for dependent shared-controller streams"
+        },
+        "none": {
+          "k": 4,
+          "n": 4,
+          "ci95": [
+            0.3976353643835252,
+            1.0
+          ],
+          "interpretation": "binomial-reference Clopper-Pearson sensitivity only; nominal coverage not valid for dependent shared-controller streams"
+        }
+      },
+      "DTC": {
+        "full": {
+          "k": 0,
+          "n": 4,
+          "ci95": [
+            0.0,
+            0.6023646356164747
+          ],
+          "interpretation": "binomial-reference Clopper-Pearson sensitivity only; nominal coverage not valid for dependent shared-controller streams"
+        },
+        "partial": {
+          "k": 0,
+          "n": 4,
+          "ci95": [
+            0.0,
+            0.6023646356164747
+          ],
+          "interpretation": "binomial-reference Clopper-Pearson sensitivity only; nominal coverage not valid for dependent shared-controller streams"
+        },
+        "none": {
+          "k": 4,
+          "n": 4,
+          "ci95": [
+            0.3976353643835252,
+            1.0
+          ],
+          "interpretation": "binomial-reference Clopper-Pearson sensitivity only; nominal coverage not valid for dependent shared-controller streams"
+        }
+      }
+    }
+  },
+  {
+    "prior": "P1",
+    "window": 100,
+    "group": "all",
+    "N_R": 0.20099999999999998,
+    "DTC_R": 0.6075,
+    "contrast": {
+      "mean": 0.40650000000000003,
+      "ci95": [
+        0.24916666666666668,
+        0.5653208333333332
+      ],
+      "unit_values": {
+        "2026081911": 0.0,
+        "2026081912": 0.51,
+        "2026081913": 0.0,
+        "2026081914": 0.434,
+        "29001101": 0.737,
+        "29001102": 0.758
+      },
+      "independent_fit_clusters": 6,
+      "ordered_resamples": 1024,
+      "method": "exact enumeration percentile controller cluster bootstrap stratified by PPO/imitation training recipe",
+      "unstratified_sensitivity": {
+        "mean": 0.40650000000000003,
+        "ci95": [
+          0.15733333333333333,
+          0.6486666666666667
+        ],
+        "unit_values": {
+          "2026081911": 0.0,
+          "2026081912": 0.51,
+          "2026081913": 0.0,
+          "2026081914": 0.434,
+          "29001101": 0.737,
+          "29001102": 0.758
+        },
+        "independent_fit_clusters": 6,
+        "ordered_resamples": 46656,
+        "method": "exact enumeration percentile controller cluster bootstrap"
+      }
+    },
+    "repairs": {
+      "N": {
+        "full": {
+          "k": 4,
+          "n": 12,
+          "ci95": [
+            0.09924609114958333,
+            0.651124493581186
+          ],
+          "interpretation": "binomial-reference Clopper-Pearson sensitivity only; nominal coverage not valid for dependent shared-controller streams"
+        },
+        "partial": {
+          "k": 0,
+          "n": 12,
+          "ci95": [
+            0.0,
+            0.26464846939705133
+          ],
+          "interpretation": "binomial-reference Clopper-Pearson sensitivity only; nominal coverage not valid for dependent shared-controller streams"
+        },
+        "none": {
+          "k": 8,
+          "n": 12,
+          "ci95": [
+            0.34887550641881415,
+            0.9007539088504166
+          ],
+          "interpretation": "binomial-reference Clopper-Pearson sensitivity only; nominal coverage not valid for dependent shared-controller streams"
+        }
+      },
+      "DTC": {
+        "full": {
+          "k": 12,
+          "n": 12,
+          "ci95": [
+            0.7353515306029486,
+            1.0
+          ],
+          "interpretation": "binomial-reference Clopper-Pearson sensitivity only; nominal coverage not valid for dependent shared-controller streams"
+        },
+        "partial": {
+          "k": 0,
+          "n": 12,
+          "ci95": [
+            0.0,
+            0.26464846939705133
+          ],
+          "interpretation": "binomial-reference Clopper-Pearson sensitivity only; nominal coverage not valid for dependent shared-controller streams"
+        },
+        "none": {
+          "k": 0,
+          "n": 12,
+          "ci95": [
+            0.0,
+            0.26464846939705133
+          ],
+          "interpretation": "binomial-reference Clopper-Pearson sensitivity only; nominal coverage not valid for dependent shared-controller streams"
+        }
+      }
+    }
+  },
+  {
+    "prior": "P1",
+    "window": 100,
+    "group": "original4",
+    "N_R": 0.30025,
+    "DTC_R": 0.53625,
+    "contrast": {
+      "mean": 0.236,
+      "ci95": [
+        0.0,
+        0.472
+      ],
+      "unit_values": {
+        "2026081911": 0.0,
+        "2026081912": 0.51,
+        "2026081913": 0.0,
+        "2026081914": 0.434
+      },
+      "independent_fit_clusters": 4,
+      "ordered_resamples": 256,
+      "method": "exact enumeration percentile controller cluster bootstrap"
+    },
+    "repairs": {
+      "N": {
+        "full": {
+          "k": 4,
+          "n": 8,
+          "ci95": [
+            0.15701277048705792,
+            0.8429872295129419
+          ],
+          "interpretation": "binomial-reference Clopper-Pearson sensitivity only; nominal coverage not valid for dependent shared-controller streams"
+        },
+        "partial": {
+          "k": 0,
+          "n": 8,
+          "ci95": [
+            0.0,
+            0.3694166475528192
+          ],
+          "interpretation": "binomial-reference Clopper-Pearson sensitivity only; nominal coverage not valid for dependent shared-controller streams"
+        },
+        "none": {
+          "k": 4,
+          "n": 8,
+          "ci95": [
+            0.15701277048705792,
+            0.8429872295129419
+          ],
+          "interpretation": "binomial-reference Clopper-Pearson sensitivity only; nominal coverage not valid for dependent shared-controller streams"
+        }
+      },
+      "DTC": {
+        "full": {
+          "k": 8,
+          "n": 8,
+          "ci95": [
+            0.6305833524471809,
+            1.0
+          ],
+          "interpretation": "binomial-reference Clopper-Pearson sensitivity only; nominal coverage not valid for dependent shared-controller streams"
+        },
+        "partial": {
+          "k": 0,
+          "n": 8,
+          "ci95": [
+            0.0,
+            0.3694166475528192
+          ],
+          "interpretation": "binomial-reference Clopper-Pearson sensitivity only; nominal coverage not valid for dependent shared-controller streams"
+        },
+        "none": {
+          "k": 0,
+          "n": 8,
+          "ci95": [
+            0.0,
+            0.3694166475528192
+          ],
+          "interpretation": "binomial-reference Clopper-Pearson sensitivity only; nominal coverage not valid for dependent shared-controller streams"
+        }
+      }
+    }
+  },
+  {
+    "prior": "P1",
+    "window": 100,
+    "group": "imitation2",
+    "N_R": 0.0025,
+    "DTC_R": 0.75,
+    "contrast": {
+      "mean": 0.7475,
+      "ci95": [
+        0.7377875,
+        0.7572125
+      ],
+      "unit_values": {
+        "29001101": 0.737,
+        "29001102": 0.758
+      },
+      "independent_fit_clusters": 2,
+      "ordered_resamples": 4,
+      "method": "exact enumeration percentile controller cluster bootstrap"
+    },
+    "repairs": {
+      "N": {
+        "full": {
+          "k": 0,
+          "n": 4,
+          "ci95": [
+            0.0,
+            0.6023646356164747
+          ],
+          "interpretation": "binomial-reference Clopper-Pearson sensitivity only; nominal coverage not valid for dependent shared-controller streams"
+        },
+        "partial": {
+          "k": 0,
+          "n": 4,
+          "ci95": [
+            0.0,
+            0.6023646356164747
+          ],
+          "interpretation": "binomial-reference Clopper-Pearson sensitivity only; nominal coverage not valid for dependent shared-controller streams"
+        },
+        "none": {
+          "k": 4,
+          "n": 4,
+          "ci95": [
+            0.3976353643835252,
+            1.0
+          ],
+          "interpretation": "binomial-reference Clopper-Pearson sensitivity only; nominal coverage not valid for dependent shared-controller streams"
+        }
+      },
+      "DTC": {
+        "full": {
+          "k": 4,
+          "n": 4,
+          "ci95": [
+            0.3976353643835252,
+            1.0
+          ],
+          "interpretation": "binomial-reference Clopper-Pearson sensitivity only; nominal coverage not valid for dependent shared-controller streams"
+        },
+        "partial": {
+          "k": 0,
+          "n": 4,
+          "ci95": [
+            0.0,
+            0.6023646356164747
+          ],
+          "interpretation": "binomial-reference Clopper-Pearson sensitivity only; nominal coverage not valid for dependent shared-controller streams"
+        },
+        "none": {
+          "k": 0,
+          "n": 4,
+          "ci95": [
+            0.0,
+            0.6023646356164747
+          ],
+          "interpretation": "binomial-reference Clopper-Pearson sensitivity only; nominal coverage not valid for dependent shared-controller streams"
+        }
+      }
+    }
+  },
+  {
+    "prior": "P1",
+    "window": 1000,
+    "group": "all",
+    "N_R": 0.23616666666666666,
+    "DTC_R": 0.23616666666666666,
+    "contrast": {
+      "mean": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "unit_values": {
+        "2026081911": 0.0,
+        "2026081912": 0.0,
+        "2026081913": 0.0,
+        "2026081914": 0.0,
+        "29001101": 0.0,
+        "29001102": 0.0
+      },
+      "independent_fit_clusters": 6,
+      "ordered_resamples": 1024,
+      "method": "exact enumeration percentile controller cluster bootstrap stratified by PPO/imitation training recipe",
+      "unstratified_sensitivity": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "unit_values": {
+          "2026081911": 0.0,
+          "2026081912": 0.0,
+          "2026081913": 0.0,
+          "2026081914": 0.0,
+          "29001101": 0.0,
+          "29001102": 0.0
+        },
+        "independent_fit_clusters": 6,
+        "ordered_resamples": 46656,
+        "method": "exact enumeration percentile controller cluster bootstrap"
+      }
+    },
+    "repairs": {
+      "N": {
+        "full": {
+          "k": 5,
+          "n": 12,
+          "ci95": [
+            0.15165222980843013,
+            0.7233303143178942
+          ],
+          "interpretation": "binomial-reference Clopper-Pearson sensitivity only; nominal coverage not valid for dependent shared-controller streams"
+        },
+        "partial": {
+          "k": 0,
+          "n": 12,
+          "ci95": [
+            0.0,
+            0.26464846939705133
+          ],
+          "interpretation": "binomial-reference Clopper-Pearson sensitivity only; nominal coverage not valid for dependent shared-controller streams"
+        },
+        "none": {
+          "k": 7,
+          "n": 12,
+          "ci95": [
+            0.2766696856821059,
+            0.8483477701915698
+          ],
+          "interpretation": "binomial-reference Clopper-Pearson sensitivity only; nominal coverage not valid for dependent shared-controller streams"
+        }
+      },
+      "DTC": {
+        "full": {
+          "k": 5,
+          "n": 12,
+          "ci95": [
+            0.15165222980843013,
+            0.7233303143178942
+          ],
+          "interpretation": "binomial-reference Clopper-Pearson sensitivity only; nominal coverage not valid for dependent shared-controller streams"
+        },
+        "partial": {
+          "k": 0,
+          "n": 12,
+          "ci95": [
+            0.0,
+            0.26464846939705133
+          ],
+          "interpretation": "binomial-reference Clopper-Pearson sensitivity only; nominal coverage not valid for dependent shared-controller streams"
+        },
+        "none": {
+          "k": 7,
+          "n": 12,
+          "ci95": [
+            0.2766696856821059,
+            0.8483477701915698
+          ],
+          "interpretation": "binomial-reference Clopper-Pearson sensitivity only; nominal coverage not valid for dependent shared-controller streams"
+        }
+      }
+    }
+  },
+  {
+    "prior": "P1",
+    "window": 1000,
+    "group": "original4",
+    "N_R": 0.353,
+    "DTC_R": 0.353,
+    "contrast": {
+      "mean": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "unit_values": {
+        "2026081911": 0.0,
+        "2026081912": 0.0,
+        "2026081913": 0.0,
+        "2026081914": 0.0
+      },
+      "independent_fit_clusters": 4,
+      "ordered_resamples": 256,
+      "method": "exact enumeration percentile controller cluster bootstrap"
+    },
+    "repairs": {
+      "N": {
+        "full": {
+          "k": 5,
+          "n": 8,
+          "ci95": [
+            0.24486321636655156,
+            0.9147665858627465
+          ],
+          "interpretation": "binomial-reference Clopper-Pearson sensitivity only; nominal coverage not valid for dependent shared-controller streams"
+        },
+        "partial": {
+          "k": 0,
+          "n": 8,
+          "ci95": [
+            0.0,
+            0.3694166475528192
+          ],
+          "interpretation": "binomial-reference Clopper-Pearson sensitivity only; nominal coverage not valid for dependent shared-controller streams"
+        },
+        "none": {
+          "k": 3,
+          "n": 8,
+          "ci95": [
+            0.08523341413725344,
+            0.7551367836334484
+          ],
+          "interpretation": "binomial-reference Clopper-Pearson sensitivity only; nominal coverage not valid for dependent shared-controller streams"
+        }
+      },
+      "DTC": {
+        "full": {
+          "k": 5,
+          "n": 8,
+          "ci95": [
+            0.24486321636655156,
+            0.9147665858627465
+          ],
+          "interpretation": "binomial-reference Clopper-Pearson sensitivity only; nominal coverage not valid for dependent shared-controller streams"
+        },
+        "partial": {
+          "k": 0,
+          "n": 8,
+          "ci95": [
+            0.0,
+            0.3694166475528192
+          ],
+          "interpretation": "binomial-reference Clopper-Pearson sensitivity only; nominal coverage not valid for dependent shared-controller streams"
+        },
+        "none": {
+          "k": 3,
+          "n": 8,
+          "ci95": [
+            0.08523341413725344,
+            0.7551367836334484
+          ],
+          "interpretation": "binomial-reference Clopper-Pearson sensitivity only; nominal coverage not valid for dependent shared-controller streams"
+        }
+      }
+    }
+  },
+  {
+    "prior": "P1",
+    "window": 1000,
+    "group": "imitation2",
+    "N_R": 0.0025,
+    "DTC_R": 0.0025,
+    "contrast": {
+      "mean": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "unit_values": {
+        "29001101": 0.0,
+        "29001102": 0.0
+      },
+      "independent_fit_clusters": 2,
+      "ordered_resamples": 4,
+      "method": "exact enumeration percentile controller cluster bootstrap"
+    },
+    "repairs": {
+      "N": {
+        "full": {
+          "k": 0,
+          "n": 4,
+          "ci95": [
+            0.0,
+            0.6023646356164747
+          ],
+          "interpretation": "binomial-reference Clopper-Pearson sensitivity only; nominal coverage not valid for dependent shared-controller streams"
+        },
+        "partial": {
+          "k": 0,
+          "n": 4,
+          "ci95": [
+            0.0,
+            0.6023646356164747
+          ],
+          "interpretation": "binomial-reference Clopper-Pearson sensitivity only; nominal coverage not valid for dependent shared-controller streams"
+        },
+        "none": {
+          "k": 4,
+          "n": 4,
+          "ci95": [
+            0.3976353643835252,
+            1.0
+          ],
+          "interpretation": "binomial-reference Clopper-Pearson sensitivity only; nominal coverage not valid for dependent shared-controller streams"
+        }
+      },
+      "DTC": {
+        "full": {
+          "k": 0,
+          "n": 4,
+          "ci95": [
+            0.0,
+            0.6023646356164747
+          ],
+          "interpretation": "binomial-reference Clopper-Pearson sensitivity only; nominal coverage not valid for dependent shared-controller streams"
+        },
+        "partial": {
+          "k": 0,
+          "n": 4,
+          "ci95": [
+            0.0,
+            0.6023646356164747
+          ],
+          "interpretation": "binomial-reference Clopper-Pearson sensitivity only; nominal coverage not valid for dependent shared-controller streams"
+        },
+        "none": {
+          "k": 4,
+          "n": 4,
+          "ci95": [
+            0.3976353643835252,
+            1.0
+          ],
+          "interpretation": "binomial-reference Clopper-Pearson sensitivity only; nominal coverage not valid for dependent shared-controller streams"
+        }
+      }
+    }
+  }
+]

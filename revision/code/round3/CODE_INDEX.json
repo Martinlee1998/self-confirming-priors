@@ -1,0 +1,198 @@
+[
+  {
+    "file": "001_audit_panel.py",
+    "archive_member": "revision_neucom_20261120_round3/experiments/native_types/audit_panel.py"
+  },
+  {
+    "file": "002_brief.py",
+    "archive_member": "revision_neucom_20261120_round3/experiments/native_types/brief.py"
+  },
+  {
+    "file": "003_check_api_receipts.py",
+    "archive_member": "revision_neucom_20261120_round3/experiments/native_types/check_api_receipts.py"
+  },
+  {
+    "file": "004_closed_panel.py",
+    "archive_member": "revision_neucom_20261120_round3/experiments/native_types/closed_panel.py"
+  },
+  {
+    "file": "005_cost_receipt.py",
+    "archive_member": "revision_neucom_20261120_round3/experiments/native_types/cost_receipt.py"
+  },
+  {
+    "file": "006_direct_baseline.py",
+    "archive_member": "revision_neucom_20261120_round3/experiments/native_types/direct_baseline.py"
+  },
+  {
+    "file": "007_panel.py",
+    "archive_member": "revision_neucom_20261120_round3/experiments/native_types/panel.py"
+  },
+  {
+    "file": "008_realized_distinct.py",
+    "archive_member": "revision_neucom_20261120_round3/experiments/native_types/realized_distinct.py"
+  },
+  {
+    "file": "009_audit_replay.py",
+    "archive_member": "revision_neucom_20261120_round3/experiments/complex_structures/audit_replay.py"
+  },
+  {
+    "file": "010_check_windows.py",
+    "archive_member": "revision_neucom_20261120_round3/experiments/complex_structures/check_windows.py"
+  },
+  {
+    "file": "011_replay_feasibility.py",
+    "archive_member": "revision_neucom_20261120_round3/experiments/complex_structures/replay_feasibility.py"
+  },
+  {
+    "file": "012_witness_panel.py",
+    "archive_member": "revision_neucom_20261120_round3/experiments/complex_structures/witness_panel.py"
+  },
+  {
+    "file": "013_bundle.py",
+    "archive_member": "revision_neucom_20261120_round3/experiments/matched_comparators/bundle.py"
+  },
+  {
+    "file": "014_checks.py",
+    "archive_member": "revision_neucom_20261120_round3/experiments/matched_comparators/checks.py"
+  },
+  {
+    "file": "015_reduce.py",
+    "archive_member": "revision_neucom_20261120_round3/experiments/matched_comparators/reduce.py"
+  },
+  {
+    "file": "016_run.py",
+    "archive_member": "revision_neucom_20261120_round3/experiments/matched_comparators/run.py"
+  },
+  {
+    "file": "017_frontier.py",
+    "archive_member": "revision_neucom_20261120_round3/experiments/matched_comparators/runtime_source/alpagd-pc3-v9-observation-consistent-20260818-r1/experiments/alpagd_rl/formal_20260810/oracle/frontier.py"
+  },
+  {
+    "file": "018_contract.py",
+    "archive_member": "revision_neucom_20261120_round3/experiments/matched_comparators/runtime_source/alpagd-pc3-v9-observation-consistent-20260818-r1/experiments/alpagd_rl/formal_20260810/pc3_long_horizon/contract.py"
+  },
+  {
+    "file": "019_handoff.py",
+    "archive_member": "revision_neucom_20261120_round3/experiments/matched_comparators/runtime_source/alpagd-pc3-v9-observation-consistent-20260818-r1/experiments/alpagd_rl/formal_20260810/pc3_long_horizon/handoff.py"
+  },
+  {
+    "file": "020___init__.py",
+    "archive_member": "revision_neucom_20261120_round3/experiments/matched_comparators/runtime_source/alpagd-pc3-v9-observation-consistent-20260818-r1/experiments/alpagd_rl/formal_20260810/pc3_v9_observation_consistent/__init__.py"
+  },
+  {
+    "file": "021_contract.py",
+    "archive_member": "revision_neucom_20261120_round3/experiments/matched_comparators/runtime_source/alpagd-pc3-v9-observation-consistent-20260818-r1/experiments/alpagd_rl/formal_20260810/pc3_v9_observation_consistent/contract.py"
+  },
+  {
+    "file": "022_live_adapter.py",
+    "archive_member": "revision_neucom_20261120_round3/experiments/matched_comparators/runtime_source/alpagd-pc3-v9-observation-consistent-20260818-r1/experiments/alpagd_rl/formal_20260810/pc3_v9_observation_consistent/live_adapter.py"
+  },
+  {
+    "file": "023_model.py",
+    "archive_member": "revision_neucom_20261120_round3/experiments/matched_comparators/runtime_source/alpagd-pc3-v9-observation-consistent-20260818-r1/experiments/alpagd_rl/formal_20260810/pc3_v9_observation_consistent/model.py"
+  },
+  {
+    "file": "024_observable.py",
+    "archive_member": "revision_neucom_20261120_round3/experiments/matched_comparators/runtime_source/alpagd-pc3-v9-observation-consistent-20260818-r1/experiments/alpagd_rl/formal_20260810/pc3_v9_observation_consistent/observable.py"
+  },
+  {
+    "file": "025_builder.py",
+    "archive_member": "revision_neucom_20261120_round3/experiments/matched_comparators/runtime_source/alpagd-pc3-v9-observation-consistent-20260818-r1/experiments/alpagd_rl/formal_20260810/q0_state_bank/builder.py"
+  },
+  {
+    "file": "026_planner.py",
+    "archive_member": "revision_neucom_20261120_round3/experiments/matched_comparators/runtime_source/alpagd-pc3-v9-observation-consistent-20260818-r1/experiments/alpagd_rl/formal_20260810/q0_state_bank/planner.py"
+  },
+  {
+    "file": "027_schema.py",
+    "archive_member": "revision_neucom_20261120_round3/experiments/matched_comparators/runtime_source/alpagd-pc3-v9-observation-consistent-20260818-r1/experiments/alpagd_rl/formal_20260810/q0_state_bank/schema.py"
+  },
+  {
+    "file": "028_formal_patch.py",
+    "archive_member": "revision_neucom_20261120_round3/experiments/matched_comparators/runtime_source/alpagd-pc3-v9-observation-consistent-20260818-r1/experiments/alpagd_rl/formal_20260810/runtime/formal_patch.py"
+  },
+  {
+    "file": "029_patching.py",
+    "archive_member": "revision_neucom_20261120_round3/experiments/matched_comparators/runtime_source/alpagd-pc3-v9-observation-consistent-20260818-r1/experiments/alpagd_rl/formal_20260810/runtime/patching.py"
+  },
+  {
+    "file": "030_environment_contract.py",
+    "archive_member": "revision_neucom_20261120_round3/experiments/matched_comparators/runtime_source/alpagd-pc3-v9-observation-consistent-20260818-r1/experiments/alpagd_rl/formal_20260810/training/environment_contract.py"
+  },
+  {
+    "file": "031_memory.py",
+    "archive_member": "revision_neucom_20261120_round3/experiments/matched_comparators/runtime_source/alpagd-pc3-v9-observation-consistent-20260818-r1/experiments/alpagd_rl/formal_20260810/training/memory.py"
+  },
+  {
+    "file": "032_models.py",
+    "archive_member": "revision_neucom_20261120_round3/experiments/matched_comparators/runtime_source/alpagd-pc3-v9-observation-consistent-20260818-r1/experiments/alpagd_rl/formal_20260810/training/models.py"
+  },
+  {
+    "file": "033_development_smoke.py",
+    "archive_member": "revision_neucom_20261120_round3/experiments/matched_comparators/runtime_source/pc3_v10_real_20260820/src/development_smoke.py"
+  },
+  {
+    "file": "034_four_controller_bc_pilot.py",
+    "archive_member": "revision_neucom_20261120_round3/experiments/matched_comparators/runtime_source/pc3_v10_real_20260820/src/four_controller_bc_pilot.py"
+  },
+  {
+    "file": "035_four_controller_fixed_contrast.py",
+    "archive_member": "revision_neucom_20261120_round3/experiments/matched_comparators/runtime_source/pc3_v10_real_20260820/src/four_controller_fixed_contrast.py"
+  },
+  {
+    "file": "036_run_graph_recovery.py",
+    "archive_member": "revision_neucom_20261120_round3/experiments/matched_comparators/runtime_source/pc3_v11_graph_recovery_20260826/src/run_graph_recovery.py"
+  },
+  {
+    "file": "037_run_evidence_seeking.py",
+    "archive_member": "revision_neucom_20261120_round3/experiments/matched_comparators/runtime_source/pc3_v13_evidence_seeking_20260827/src/run_evidence_seeking.py"
+  },
+  {
+    "file": "038_run_p1_evidence_seeking.py",
+    "archive_member": "revision_neucom_20261120_round3/experiments/matched_comparators/runtime_source/pc3_v15_p1_evidence_seeking_20260828/src/run_p1_evidence_seeking.py"
+  },
+  {
+    "file": "039_run_sea_adapted_dependency_recovery.py",
+    "archive_member": "revision_neucom_20261120_round3/experiments/matched_comparators/runtime_source/pc3_v16_sea_adapted_20260828/src/pc3_v16_sea_adapted_dependency_recovery/run_sea_adapted_dependency_recovery.py"
+  },
+  {
+    "file": "040_selector_rules.py",
+    "archive_member": "revision_neucom_20261120_round3/experiments/matched_comparators/runtime_source/pc3_v18_selector_fixtures_20260828/src/pc3_v18_discriminating_selector_baselines/selector_rules.py"
+  },
+  {
+    "file": "041_runtime_support.py",
+    "archive_member": "revision_neucom_20261120_round3/experiments/matched_comparators/runtime_support.py"
+  },
+  {
+    "file": "042_shard.py",
+    "archive_member": "revision_neucom_20261120_round3/experiments/matched_comparators/shard.py"
+  },
+  {
+    "file": "043_capture_cohort.py",
+    "archive_member": "revision_neucom_20261120_round3/experiments/api_cohort/capture_cohort.py"
+  },
+  {
+    "file": "044_run.py",
+    "archive_member": "revision_neucom_20261120_round3/experiments/natural_omission/run.py"
+  },
+  {
+    "file": "045_reduce.py",
+    "archive_member": "revision_neucom_20261120_round3/experiments/natural_omission/reduce.py"
+  },
+  {
+    "file": "046_independent_checks.py",
+    "archive_member": "revision_neucom_20261120_round3/verification/independent_checks.py"
+  },
+  {
+    "file": "047_check_fresh_hard_edges.py",
+    "archive_member": "revision_neucom_20261120_round3/verification/check_fresh_hard_edges.py"
+  },
+  {
+    "file": "048_matched_comparison.py",
+    "archive_member": "revision_neucom_20261120_round3/figures_src/matched_comparison.py"
+  },
+  {
+    "file": "049_style.py",
+    "archive_member": "revision_neucom_20261120_round3/figures_src/style.py"
+  }
+]

@@ -1,0 +1,294 @@
+{
+  "verified": true,
+  "physical": 11264,
+  "target_successes": 8765,
+  "successful_trials_without_strict_source_before_target": 0,
+  "horizon_summaries": [
+    {
+      "horizon": 192,
+      "actor_pair_cells": 44,
+      "signed_now_minus_defer": {
+        "positive": 22,
+        "equal": 7,
+        "negative": 15
+      }
+    },
+    {
+      "horizon": 1024,
+      "actor_pair_cells": 44,
+      "signed_now_minus_defer": {
+        "positive": 22,
+        "equal": 8,
+        "negative": 14
+      }
+    }
+  ],
+  "full_corpus_placement": [
+    {
+      "actor": "enriched_42110001",
+      "n": 128,
+      "now": 111,
+      "defer": 106,
+      "now_only": 15,
+      "defer_only": 10
+    },
+    {
+      "actor": "enriched_42110002",
+      "n": 128,
+      "now": 115,
+      "defer": 118,
+      "now_only": 6,
+      "defer_only": 9
+    },
+    {
+      "actor": "enriched_42110003",
+      "n": 128,
+      "now": 114,
+      "defer": 116,
+      "now_only": 8,
+      "defer_only": 10
+    },
+    {
+      "actor": "enriched_42110004",
+      "n": 128,
+      "now": 118,
+      "defer": 114,
+      "now_only": 10,
+      "defer_only": 6
+    }
+  ],
+  "enrollment_strata": [
+    {
+      "enrollment": "primary_actors",
+      "actors": [
+        "legacy_41101001",
+        "legacy_41101002",
+        "enriched_42110001",
+        "enriched_42110002",
+        "enriched_42110003",
+        "enriched_42110004",
+        "script"
+      ],
+      "physical": 7168,
+      "horizon_summaries": [
+        {
+          "horizon": 192,
+          "actor_pair_cells": 28,
+          "signed_now_minus_defer": {
+            "positive": 11,
+            "equal": 5,
+            "negative": 12
+          },
+          "per_pair": [
+            {
+              "source": "collect_stone",
+              "target": "place_stone",
+              "actor_cells": 7,
+              "signed_now_minus_defer": {
+                "positive": 4,
+                "equal": 1,
+                "negative": 2
+              }
+            },
+            {
+              "source": "collect_wood",
+              "target": "place_table",
+              "actor_cells": 7,
+              "signed_now_minus_defer": {
+                "positive": 2,
+                "equal": 2,
+                "negative": 3
+              }
+            },
+            {
+              "source": "make_wood_pickaxe",
+              "target": "collect_stone",
+              "actor_cells": 7,
+              "signed_now_minus_defer": {
+                "positive": 1,
+                "equal": 1,
+                "negative": 5
+              }
+            },
+            {
+              "source": "place_table",
+              "target": "make_wood_pickaxe",
+              "actor_cells": 7,
+              "signed_now_minus_defer": {
+                "positive": 4,
+                "equal": 1,
+                "negative": 2
+              }
+            }
+          ]
+        },
+        {
+          "horizon": 1024,
+          "actor_pair_cells": 28,
+          "signed_now_minus_defer": {
+            "positive": 11,
+            "equal": 6,
+            "negative": 11
+          },
+          "per_pair": [
+            {
+              "source": "collect_stone",
+              "target": "place_stone",
+              "actor_cells": 7,
+              "signed_now_minus_defer": {
+                "positive": 4,
+                "equal": 1,
+                "negative": 2
+              }
+            },
+            {
+              "source": "collect_wood",
+              "target": "place_table",
+              "actor_cells": 7,
+              "signed_now_minus_defer": {
+                "positive": 2,
+                "equal": 3,
+                "negative": 2
+              }
+            },
+            {
+              "source": "make_wood_pickaxe",
+              "target": "collect_stone",
+              "actor_cells": 7,
+              "signed_now_minus_defer": {
+                "positive": 1,
+                "equal": 1,
+                "negative": 5
+              }
+            },
+            {
+              "source": "place_table",
+              "target": "make_wood_pickaxe",
+              "actor_cells": 7,
+              "signed_now_minus_defer": {
+                "positive": 4,
+                "equal": 1,
+                "negative": 2
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "enrollment": "secondary_corpus_controls",
+      "actors": [
+        "archived_42110001",
+        "archived_42110002",
+        "enriched512_42110001",
+        "enriched512_42110002"
+      ],
+      "physical": 4096,
+      "horizon_summaries": [
+        {
+          "horizon": 192,
+          "actor_pair_cells": 16,
+          "signed_now_minus_defer": {
+            "positive": 11,
+            "equal": 2,
+            "negative": 3
+          },
+          "per_pair": [
+            {
+              "source": "collect_stone",
+              "target": "place_stone",
+              "actor_cells": 4,
+              "signed_now_minus_defer": {
+                "positive": 3,
+                "equal": 0,
+                "negative": 1
+              }
+            },
+            {
+              "source": "collect_wood",
+              "target": "place_table",
+              "actor_cells": 4,
+              "signed_now_minus_defer": {
+                "positive": 2,
+                "equal": 1,
+                "negative": 1
+              }
+            },
+            {
+              "source": "make_wood_pickaxe",
+              "target": "collect_stone",
+              "actor_cells": 4,
+              "signed_now_minus_defer": {
+                "positive": 2,
+                "equal": 1,
+                "negative": 1
+              }
+            },
+            {
+              "source": "place_table",
+              "target": "make_wood_pickaxe",
+              "actor_cells": 4,
+              "signed_now_minus_defer": {
+                "positive": 4,
+                "equal": 0,
+                "negative": 0
+              }
+            }
+          ]
+        },
+        {
+          "horizon": 1024,
+          "actor_pair_cells": 16,
+          "signed_now_minus_defer": {
+            "positive": 11,
+            "equal": 2,
+            "negative": 3
+          },
+          "per_pair": [
+            {
+              "source": "collect_stone",
+              "target": "place_stone",
+              "actor_cells": 4,
+              "signed_now_minus_defer": {
+                "positive": 3,
+                "equal": 0,
+                "negative": 1
+              }
+            },
+            {
+              "source": "collect_wood",
+              "target": "place_table",
+              "actor_cells": 4,
+              "signed_now_minus_defer": {
+                "positive": 1,
+                "equal": 2,
+                "negative": 1
+              }
+            },
+            {
+              "source": "make_wood_pickaxe",
+              "target": "collect_stone",
+              "actor_cells": 4,
+              "signed_now_minus_defer": {
+                "positive": 3,
+                "equal": 0,
+                "negative": 1
+              }
+            },
+            {
+              "source": "place_table",
+              "target": "make_wood_pickaxe",
+              "actor_cells": 4,
+              "signed_now_minus_defer": {
+                "positive": 4,
+                "equal": 0,
+                "negative": 0
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sign_summary_scope": "Descriptive actor-pair counts, not independent fits; primary actors and secondary controls were enrolled separately."
+}

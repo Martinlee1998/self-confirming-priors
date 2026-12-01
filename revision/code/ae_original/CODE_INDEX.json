@@ -1,0 +1,106 @@
+[
+  {
+    "file": "001_run_evaluation.py",
+    "archive_member": "api_validation/run_evaluation.py"
+  },
+  {
+    "file": "002_historical_extract.py",
+    "archive_member": "dependencies/historical_parser/historical_extract.py"
+  },
+  {
+    "file": "003_parse_validate_graph_prior_output_v1.py",
+    "archive_member": "dependencies/historical_parser/parse_validate_graph_prior_output_v1.py"
+  },
+  {
+    "file": "004_audit_selector22.py",
+    "archive_member": "dependencies/round2/compute/audit_selector22.py"
+  },
+  {
+    "file": "005_eval_selector22.py",
+    "archive_member": "dependencies/round2/compute/eval_selector22.py"
+  },
+  {
+    "file": "006_neural22.py",
+    "archive_member": "dependencies/round2/compute/neural22.py"
+  },
+  {
+    "file": "007_frontier.py",
+    "archive_member": "dependencies/round2/pinned_project/experiments/alpagd_rl/formal_20260810/oracle/frontier.py"
+  },
+  {
+    "file": "008_run_graph_recovery.py",
+    "archive_member": "dependencies/round2/pinned_project/experiments/alpagd_rl/formal_20260810/pc3_v11_graph_recovery/run_graph_recovery.py"
+  },
+  {
+    "file": "009_run_evidence_seeking.py",
+    "archive_member": "dependencies/round2/pinned_project/experiments/alpagd_rl/formal_20260810/pc3_v13_evidence_seeking/run_evidence_seeking.py"
+  },
+  {
+    "file": "010_model.py",
+    "archive_member": "dependencies/round2/pinned_project/experiments/alpagd_rl/formal_20260810/pc3_v9_observation_consistent/model.py"
+  },
+  {
+    "file": "011_observable.py",
+    "archive_member": "dependencies/round2/pinned_project/experiments/alpagd_rl/formal_20260810/pc3_v9_observation_consistent/observable.py"
+  },
+  {
+    "file": "012_memory.py",
+    "archive_member": "dependencies/round2/pinned_project/experiments/alpagd_rl/formal_20260810/training/memory.py"
+  },
+  {
+    "file": "013_models.py",
+    "archive_member": "dependencies/round2/pinned_project/experiments/alpagd_rl/formal_20260810/training/models.py"
+  },
+  {
+    "file": "014_engine.py",
+    "archive_member": "type_increment/engine.py"
+  },
+  {
+    "file": "015_persistent.py",
+    "archive_member": "type_increment/persistent.py"
+  },
+  {
+    "file": "016_prefetch_pool.py",
+    "archive_member": "type_increment/prefetch_pool.py"
+  },
+  {
+    "file": "017_reduce.py",
+    "archive_member": "type_increment/reduce.py"
+  },
+  {
+    "file": "018_reset_cache.py",
+    "archive_member": "type_increment/reset_cache.py"
+  },
+  {
+    "file": "019_run.py",
+    "archive_member": "type_increment/run.py"
+  },
+  {
+    "file": "020_shared_rollout.py",
+    "archive_member": "type_increment/shared_rollout.py"
+  },
+  {
+    "file": "021_A_first_divergence.py",
+    "archive_member": "verification/A_first_divergence.py"
+  },
+  {
+    "file": "022_audit_e_slots.py",
+    "archive_member": "verification/audit_e_slots.py"
+  },
+  {
+    "file": "023_audit_native_increment.py",
+    "archive_member": "verification/audit_native_increment.py"
+  },
+  {
+    "file": "024_check_ae_manifest.py",
+    "archive_member": "verification/check_ae_manifest.py"
+  },
+  {
+    "file": "025_E_first_divergence.py",
+    "archive_member": "verification/E_first_divergence.py"
+  },
+  {
+    "file": "026_prepare_ae_checkpoints.py",
+    "archive_member": "verification/prepare_ae_checkpoints.py"
+  }
+]

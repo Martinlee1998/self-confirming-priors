@@ -1,0 +1,313 @@
+{
+  "P1": {
+    "N:full": {
+      "mean": 0.625,
+      "ci95": [
+        0.25,
+        1.0
+      ],
+      "unit_values": {
+        "2026081911": 1.0,
+        "2026081912": 0.0,
+        "2026081913": 1.0,
+        "2026081914": 0.5
+      },
+      "independent_fit_clusters": 4,
+      "ordered_resamples": 256,
+      "method": "exact enumeration percentile controller cluster bootstrap"
+    },
+    "N:partial": {
+      "mean": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "unit_values": {
+        "2026081911": 0.0,
+        "2026081912": 0.0,
+        "2026081913": 0.0,
+        "2026081914": 0.0
+      },
+      "independent_fit_clusters": 4,
+      "ordered_resamples": 256,
+      "method": "exact enumeration percentile controller cluster bootstrap"
+    },
+    "ES:full": {
+      "mean": 0.375,
+      "ci95": [
+        0.0,
+        0.75
+      ],
+      "unit_values": {
+        "2026081911": 1.0,
+        "2026081912": 0.0,
+        "2026081913": 0.5,
+        "2026081914": 0.0
+      },
+      "independent_fit_clusters": 4,
+      "ordered_resamples": 256,
+      "method": "exact enumeration percentile controller cluster bootstrap"
+    },
+    "ES:partial": {
+      "mean": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "unit_values": {
+        "2026081911": 0.0,
+        "2026081912": 0.0,
+        "2026081913": 0.0,
+        "2026081914": 0.0
+      },
+      "independent_fit_clusters": 4,
+      "ordered_resamples": 256,
+      "method": "exact enumeration percentile controller cluster bootstrap"
+    },
+    "ES-N:full": {
+      "mean": -0.25,
+      "ci95": [
+        -0.5,
+        0.0
+      ],
+      "unit_values": {
+        "2026081911": 0.0,
+        "2026081912": 0.0,
+        "2026081913": -0.5,
+        "2026081914": -0.5
+      },
+      "independent_fit_clusters": 4,
+      "ordered_resamples": 256,
+      "method": "exact enumeration percentile controller cluster bootstrap"
+    }
+  },
+  "P2": {
+    "N:full": {
+      "mean": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "unit_values": {
+        "2026081911": 0.0,
+        "2026081912": 0.0,
+        "2026081913": 0.0,
+        "2026081914": 0.0
+      },
+      "independent_fit_clusters": 4,
+      "ordered_resamples": 256,
+      "method": "exact enumeration percentile controller cluster bootstrap"
+    },
+    "N:partial": {
+      "mean": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "unit_values": {
+        "2026081911": 0.0,
+        "2026081912": 0.0,
+        "2026081913": 0.0,
+        "2026081914": 0.0
+      },
+      "independent_fit_clusters": 4,
+      "ordered_resamples": 256,
+      "method": "exact enumeration percentile controller cluster bootstrap"
+    },
+    "ES:full": {
+      "mean": 0.125,
+      "ci95": [
+        0.0,
+        0.375
+      ],
+      "unit_values": {
+        "2026081911": 0.5,
+        "2026081912": 0.0,
+        "2026081913": 0.0,
+        "2026081914": 0.0
+      },
+      "independent_fit_clusters": 4,
+      "ordered_resamples": 256,
+      "method": "exact enumeration percentile controller cluster bootstrap"
+    },
+    "ES:partial": {
+      "mean": 0.25,
+      "ci95": [
+        0.0625,
+        0.4375
+      ],
+      "unit_values": {
+        "2026081911": 0.5,
+        "2026081912": 0.25,
+        "2026081913": 0.25,
+        "2026081914": 0.0
+      },
+      "independent_fit_clusters": 4,
+      "ordered_resamples": 256,
+      "method": "exact enumeration percentile controller cluster bootstrap"
+    },
+    "ES-N:full": {
+      "mean": 0.125,
+      "ci95": [
+        0.0,
+        0.375
+      ],
+      "unit_values": {
+        "2026081911": 0.5,
+        "2026081912": 0.0,
+        "2026081913": 0.0,
+        "2026081914": 0.0
+      },
+      "independent_fit_clusters": 4,
+      "ordered_resamples": 256,
+      "method": "exact enumeration percentile controller cluster bootstrap"
+    }
+  },
+  "DTC": {
+    "P1:100:DTC-N:full": {
+      "mean": 0.6666666666666666,
+      "ci95": [
+        0.3333333333333333,
+        1.0
+      ],
+      "unit_values": {
+        "2026081911": 0.0,
+        "2026081912": 1.0,
+        "2026081913": 0.0,
+        "2026081914": 1.0,
+        "29001101": 1.0,
+        "29001102": 1.0
+      },
+      "independent_fit_clusters": 6,
+      "ordered_resamples": 1024,
+      "method": "exact enumeration percentile controller cluster bootstrap stratified by PPO/imitation training recipe",
+      "unstratified_sensitivity": {
+        "mean": 0.6666666666666666,
+        "ci95": [
+          0.3333333333333333,
+          1.0
+        ],
+        "unit_values": {
+          "2026081911": 0.0,
+          "2026081912": 1.0,
+          "2026081913": 0.0,
+          "2026081914": 1.0,
+          "29001101": 1.0,
+          "29001102": 1.0
+        },
+        "independent_fit_clusters": 6,
+        "ordered_resamples": 46656,
+        "method": "exact enumeration percentile controller cluster bootstrap"
+      }
+    },
+    "P1:1000:DTC-N:full": {
+      "mean": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "unit_values": {
+        "2026081911": 0.0,
+        "2026081912": 0.0,
+        "2026081913": 0.0,
+        "2026081914": 0.0,
+        "29001101": 0.0,
+        "29001102": 0.0
+      },
+      "independent_fit_clusters": 6,
+      "ordered_resamples": 1024,
+      "method": "exact enumeration percentile controller cluster bootstrap stratified by PPO/imitation training recipe",
+      "unstratified_sensitivity": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "unit_values": {
+          "2026081911": 0.0,
+          "2026081912": 0.0,
+          "2026081913": 0.0,
+          "2026081914": 0.0,
+          "29001101": 0.0,
+          "29001102": 0.0
+        },
+        "independent_fit_clusters": 6,
+        "ordered_resamples": 46656,
+        "method": "exact enumeration percentile controller cluster bootstrap"
+      }
+    },
+    "P2:100:DTC-N:full": {
+      "mean": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "unit_values": {
+        "2026081911": 0.0,
+        "2026081912": 0.0,
+        "2026081913": 0.0,
+        "2026081914": 0.0,
+        "29001101": 0.0,
+        "29001102": 0.0
+      },
+      "independent_fit_clusters": 6,
+      "ordered_resamples": 1024,
+      "method": "exact enumeration percentile controller cluster bootstrap stratified by PPO/imitation training recipe",
+      "unstratified_sensitivity": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "unit_values": {
+          "2026081911": 0.0,
+          "2026081912": 0.0,
+          "2026081913": 0.0,
+          "2026081914": 0.0,
+          "29001101": 0.0,
+          "29001102": 0.0
+        },
+        "independent_fit_clusters": 6,
+        "ordered_resamples": 46656,
+        "method": "exact enumeration percentile controller cluster bootstrap"
+      }
+    },
+    "P2:1000:DTC-N:full": {
+      "mean": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "unit_values": {
+        "2026081911": 0.0,
+        "2026081912": 0.0,
+        "2026081913": 0.0,
+        "2026081914": 0.0,
+        "29001101": 0.0,
+        "29001102": 0.0
+      },
+      "independent_fit_clusters": 6,
+      "ordered_resamples": 1024,
+      "method": "exact enumeration percentile controller cluster bootstrap stratified by PPO/imitation training recipe",
+      "unstratified_sensitivity": {
+        "mean": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "unit_values": {
+          "2026081911": 0.0,
+          "2026081912": 0.0,
+          "2026081913": 0.0,
+          "2026081914": 0.0,
+          "29001101": 0.0,
+          "29001102": 0.0
+        },
+        "independent_fit_clusters": 6,
+        "ordered_resamples": 46656,
+        "method": "exact enumeration percentile controller cluster bootstrap"
+      }
+    }
+  },
+  "interpretation": "Descriptive empirical cluster intervals preserve all streams with each fit; all-zero/all-one clusters yield degenerate intervals, not a bound on population failure probability. Marginal CP intervals assume independent trials and are not nominal run-population intervals here."
+}

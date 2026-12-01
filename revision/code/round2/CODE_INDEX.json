@@ -1,0 +1,138 @@
+[
+  {
+    "file": "001_capture_compare.py",
+    "archive_member": "revision_neucom_20261119_round2/api_semantics/capture_compare.py"
+  },
+  {
+    "file": "002_test_capture_compare.py",
+    "archive_member": "revision_neucom_20261119_round2/api_semantics/test_capture_compare.py"
+  },
+  {
+    "file": "003_after_training.py",
+    "archive_member": "revision_neucom_20261119_round2/compute/after_training.py"
+  },
+  {
+    "file": "004_audit_complete.py",
+    "archive_member": "revision_neucom_20261119_round2/compute/audit_complete.py"
+  },
+  {
+    "file": "005_audit_individual.py",
+    "archive_member": "revision_neucom_20261119_round2/compute/audit_individual.py"
+  },
+  {
+    "file": "006_audit_selector22.py",
+    "archive_member": "revision_neucom_20261119_round2/compute/audit_selector22.py"
+  },
+  {
+    "file": "007_check_contract.py",
+    "archive_member": "revision_neucom_20261119_round2/compute/check_contract.py"
+  },
+  {
+    "file": "008_check_selector22.py",
+    "archive_member": "revision_neucom_20261119_round2/compute/check_selector22.py"
+  },
+  {
+    "file": "009_corpus_audit.py",
+    "archive_member": "revision_neucom_20261119_round2/compute/corpus_audit.py"
+  },
+  {
+    "file": "010_eval_selector22.py",
+    "archive_member": "revision_neucom_20261119_round2/compute/eval_selector22.py"
+  },
+  {
+    "file": "011_independent_mean_audit.py",
+    "archive_member": "revision_neucom_20261119_round2/compute/independent_mean_audit.py"
+  },
+  {
+    "file": "012_individual_frozen.py",
+    "archive_member": "revision_neucom_20261119_round2/compute/individual_frozen.py"
+  },
+  {
+    "file": "013_neural22.py",
+    "archive_member": "revision_neucom_20261119_round2/compute/neural22.py"
+  },
+  {
+    "file": "014_audit_multiblocker.py",
+    "archive_member": "revision_neucom_20261119_round2/director/audit_multiblocker.py"
+  },
+  {
+    "file": "015_run_start_test.py",
+    "archive_member": "revision_neucom_20261119_round2/director/run_start_test.py"
+  },
+  {
+    "file": "016_summarize_starts.py",
+    "archive_member": "revision_neucom_20261119_round2/director/summarize_starts.py"
+  },
+  {
+    "file": "017_checkpoint_replay.py",
+    "archive_member": "revision_neucom_20261119_round2/packaging/checkpoint_replay.py"
+  },
+  {
+    "file": "018_offline_replay.py",
+    "archive_member": "revision_neucom_20261119_round2/packaging/offline_replay.py"
+  },
+  {
+    "file": "019_frontier.py",
+    "archive_member": "revision_neucom_20261119_round2/packaging/pinned_project/experiments/alpagd_rl/formal_20260810/oracle/frontier.py"
+  },
+  {
+    "file": "020_run_graph_recovery.py",
+    "archive_member": "revision_neucom_20261119_round2/packaging/pinned_project/experiments/alpagd_rl/formal_20260810/pc3_v11_graph_recovery/run_graph_recovery.py"
+  },
+  {
+    "file": "021_run_evidence_seeking.py",
+    "archive_member": "revision_neucom_20261119_round2/packaging/pinned_project/experiments/alpagd_rl/formal_20260810/pc3_v13_evidence_seeking/run_evidence_seeking.py"
+  },
+  {
+    "file": "022_model.py",
+    "archive_member": "revision_neucom_20261119_round2/packaging/pinned_project/experiments/alpagd_rl/formal_20260810/pc3_v9_observation_consistent/model.py"
+  },
+  {
+    "file": "023_observable.py",
+    "archive_member": "revision_neucom_20261119_round2/packaging/pinned_project/experiments/alpagd_rl/formal_20260810/pc3_v9_observation_consistent/observable.py"
+  },
+  {
+    "file": "024_memory.py",
+    "archive_member": "revision_neucom_20261119_round2/packaging/pinned_project/experiments/alpagd_rl/formal_20260810/training/memory.py"
+  },
+  {
+    "file": "025_models.py",
+    "archive_member": "revision_neucom_20261119_round2/packaging/pinned_project/experiments/alpagd_rl/formal_20260810/training/models.py"
+  },
+  {
+    "file": "026_evidence_repairs.py",
+    "archive_member": "revision_neucom_20261119_round2/verification/evidence_repairs.py"
+  },
+  {
+    "file": "027_hard_edge_witness_audit.py",
+    "archive_member": "revision_neucom_20261119_round2/verification/hard_edge_witness_audit.py"
+  },
+  {
+    "file": "028_test_evidence_repairs.py",
+    "archive_member": "revision_neucom_20261119_round2/verification/test_evidence_repairs.py"
+  },
+  {
+    "file": "029_capture.py",
+    "archive_member": "revision_neucom_20261118_extension/experiments/deepseek_flash/capture.py"
+  },
+  {
+    "file": "030_analyze.py",
+    "archive_member": "revision_neucom_20261118_extension/experiments/deepseek_flash/analyze.py"
+  },
+  {
+    "file": "031_run_g7_prompt_schema_repair_capture_v1.py",
+    "archive_member": "experiments/alpagd_rl/scripts/run_g7_prompt_schema_repair_capture_v1.py"
+  },
+  {
+    "file": "032_run_g6_llm_prior_capture_pilot_v1.py",
+    "archive_member": "experiments/alpagd_rl/scripts/run_g6_llm_prior_capture_pilot_v1.py"
+  },
+  {
+    "file": "033_parse_validate_graph_prior_output_v1.py",
+    "archive_member": "experiments/alpagd_rl/scripts/parse_validate_graph_prior_output_v1.py"
+  },
+  {
+    "file": "034_validate_archives.py",
+    "archive_member": "revision_neucom_20261119_round2/packaging/validate_archives.py"
+  }
+]

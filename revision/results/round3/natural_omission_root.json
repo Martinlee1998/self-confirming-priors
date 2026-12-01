@@ -1,0 +1,139 @@
+{
+  "passed": true,
+  "rows": 512,
+  "independent_alpha_beta_and_primitive_first_hits": true,
+  "groups": [
+    {
+      "stream": 0,
+      "phase": "acquisition",
+      "arm": "N",
+      "n": 64,
+      "placements": 12,
+      "coverage": 356,
+      "actions": 11539,
+      "premature_requests": 12,
+      "successful_premature": 10
+    },
+    {
+      "stream": 0,
+      "phase": "acquisition",
+      "arm": "ES",
+      "n": 64,
+      "placements": 26,
+      "coverage": 618,
+      "actions": 11907,
+      "premature_requests": 7,
+      "successful_premature": 7
+    },
+    {
+      "stream": 0,
+      "phase": "frozen",
+      "arm": "raw",
+      "n": 32,
+      "placements": 19,
+      "coverage": 230,
+      "actions": 5566,
+      "premature_requests": 21,
+      "successful_premature": 19
+    },
+    {
+      "stream": 0,
+      "phase": "frozen",
+      "arm": "one_edge",
+      "n": 32,
+      "placements": 2,
+      "coverage": 160,
+      "actions": 5492,
+      "premature_requests": 0,
+      "successful_premature": 0
+    },
+    {
+      "stream": 0,
+      "phase": "frozen",
+      "arm": "N",
+      "n": 32,
+      "placements": 0,
+      "coverage": 145,
+      "actions": 5524,
+      "premature_requests": 0,
+      "successful_premature": 0
+    },
+    {
+      "stream": 0,
+      "phase": "frozen",
+      "arm": "ES",
+      "n": 32,
+      "placements": 0,
+      "coverage": 136,
+      "actions": 5658,
+      "premature_requests": 0,
+      "successful_premature": 0
+    },
+    {
+      "stream": 1,
+      "phase": "acquisition",
+      "arm": "N",
+      "n": 64,
+      "placements": 15,
+      "coverage": 425,
+      "actions": 11494,
+      "premature_requests": 10,
+      "successful_premature": 10
+    },
+    {
+      "stream": 1,
+      "phase": "acquisition",
+      "arm": "ES",
+      "n": 64,
+      "placements": 24,
+      "coverage": 557,
+      "actions": 11399,
+      "premature_requests": 9,
+      "successful_premature": 9
+    },
+    {
+      "stream": 1,
+      "phase": "frozen",
+      "arm": "raw",
+      "n": 32,
+      "placements": 18,
+      "coverage": 255,
+      "actions": 5078,
+      "premature_requests": 21,
+      "successful_premature": 18
+    },
+    {
+      "stream": 1,
+      "phase": "frozen",
+      "arm": "one_edge",
+      "n": 32,
+      "placements": 3,
+      "coverage": 200,
+      "actions": 5514,
+      "premature_requests": 0,
+      "successful_premature": 0
+    },
+    {
+      "stream": 1,
+      "phase": "frozen",
+      "arm": "N",
+      "n": 32,
+      "placements": 2,
+      "coverage": 151,
+      "actions": 5122,
+      "premature_requests": 0,
+      "successful_premature": 0
+    },
+    {
+      "stream": 1,
+      "phase": "frozen",
+      "arm": "ES",
+      "n": 32,
+      "placements": 0,
+      "coverage": 133,
+      "actions": 5027,
+      "premature_requests": 0,
+      "successful_premature": 0
+    }
+  ]
+}

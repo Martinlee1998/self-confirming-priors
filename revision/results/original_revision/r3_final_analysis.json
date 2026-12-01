@@ -1,0 +1,1765 @@
+{
+  "complete": true,
+  "fixtures": {
+    "P1": {
+      "acquisition_rows": 320,
+      "evaluation_rows": 800,
+      "heldout_DTC_minus_N": 0.18575,
+      "descriptive_world_t95": [
+        0.1777652059809465,
+        0.1937347940190535
+      ],
+      "world_clusters": 100,
+      "controllers": 4,
+      "streams_per_controller": 2,
+      "heldout_mean_R": {
+        "FROZEN_DTC": 0.537,
+        "FROZEN_N": 0.35125,
+        "UNIFORM": 0.1395
+      },
+      "full_repair": {
+        "DTC": 8,
+        "N": 5
+      },
+      "partial_repair": {
+        "DTC": 0,
+        "N": 0
+      },
+      "controller_mean_DTC_minus_N": {
+        "2026081911": 0.0,
+        "2026081912": 0.515,
+        "2026081913": 0.0,
+        "2026081914": 0.228
+      },
+      "costs": {
+        "acquisition": {
+          "DTC": {
+            "actions": 54407,
+            "windows": 1346,
+            "challenges": 257,
+            "challenge_actions": 13258,
+            "timeouts": 318,
+            "cpu_worker_wall_seconds": 796.6685434280007
+          },
+          "N": {
+            "actions": 52499,
+            "windows": 976,
+            "challenges": 0,
+            "challenge_actions": 0,
+            "timeouts": 311,
+            "cpu_worker_wall_seconds": 766.858769700998
+          },
+          "UNIFORM": {
+            "actions": 50593,
+            "windows": 783,
+            "challenges": 0,
+            "challenge_actions": 0,
+            "timeouts": 327,
+            "cpu_worker_wall_seconds": 737.9499325020038
+          }
+        },
+        "evaluation": {
+          "FROZEN_DTC": {
+            "actions": 146319,
+            "windows": 3793,
+            "challenges": 0,
+            "challenge_actions": 0,
+            "timeouts": 847,
+            "cpu_worker_wall_seconds": 2146.037808341998
+          },
+          "FROZEN_N": {
+            "actions": 138375,
+            "windows": 3008,
+            "challenges": 0,
+            "challenge_actions": 0,
+            "timeouts": 824,
+            "cpu_worker_wall_seconds": 2019.9905536079968
+          },
+          "UNIFORM": {
+            "actions": 138483,
+            "windows": 2150,
+            "challenges": 0,
+            "challenge_actions": 0,
+            "timeouts": 924,
+            "cpu_worker_wall_seconds": 2020.6527444370076
+          }
+        }
+      }
+    },
+    "P2": {
+      "acquisition_rows": 320,
+      "evaluation_rows": 800,
+      "heldout_DTC_minus_N": 0.0,
+      "descriptive_world_t95": [
+        0.0,
+        0.0
+      ],
+      "world_clusters": 100,
+      "controllers": 4,
+      "streams_per_controller": 2,
+      "heldout_mean_R": {
+        "FROZEN_DTC": 0.2005,
+        "FROZEN_N": 0.2005,
+        "UNIFORM": 0.12175
+      },
+      "full_repair": {
+        "DTC": 0,
+        "N": 0
+      },
+      "partial_repair": {
+        "DTC": 0,
+        "N": 0
+      },
+      "controller_mean_DTC_minus_N": {
+        "2026081911": 0.0,
+        "2026081912": 0.0,
+        "2026081913": 0.0,
+        "2026081914": 0.0
+      },
+      "costs": {
+        "acquisition": {
+          "DTC": {
+            "actions": 48574,
+            "windows": 1010,
+            "challenges": 280,
+            "challenge_actions": 16194,
+            "timeouts": 331,
+            "cpu_worker_wall_seconds": 708.3385880200003
+          },
+          "N": {
+            "actions": 51272,
+            "windows": 998,
+            "challenges": 0,
+            "challenge_actions": 0,
+            "timeouts": 358,
+            "cpu_worker_wall_seconds": 749.4346036859993
+          },
+          "UNIFORM": {
+            "actions": 47970,
+            "windows": 769,
+            "challenges": 0,
+            "challenge_actions": 0,
+            "timeouts": 313,
+            "cpu_worker_wall_seconds": 700.1123919729976
+          }
+        },
+        "evaluation": {
+          "FROZEN_DTC": {
+            "actions": 135630,
+            "windows": 2532,
+            "challenges": 0,
+            "challenge_actions": 0,
+            "timeouts": 931,
+            "cpu_worker_wall_seconds": 2005.918798755999
+          },
+          "FROZEN_N": {
+            "actions": 135630,
+            "windows": 2532,
+            "challenges": 0,
+            "challenge_actions": 0,
+            "timeouts": 931,
+            "cpu_worker_wall_seconds": 2007.9037791599935
+          },
+          "UNIFORM": {
+            "actions": 131004,
+            "windows": 2042,
+            "challenges": 0,
+            "challenge_actions": 0,
+            "timeouts": 872,
+            "cpu_worker_wall_seconds": 1937.4541231989997
+          }
+        }
+      }
+    }
+  },
+  "chains": [
+    {
+      "identity": [
+        "P1",
+        2026081911,
+        0
+      ],
+      "repair": {
+        "DTC": {
+          "wrong_probability": 0.18,
+          "correct_probability": 0.82,
+          "wrong_inactive": true,
+          "correct_active": true,
+          "full": true,
+          "partial": false,
+          "wrong_counter_net": 40.0,
+          "correct_positive_net": 40.0
+        },
+        "N": {
+          "wrong_probability": 0.1956521739130435,
+          "correct_probability": 0.8043478260869565,
+          "wrong_inactive": true,
+          "correct_active": true,
+          "full": true,
+          "partial": false,
+          "wrong_counter_net": 36.0,
+          "correct_positive_net": 36.0
+        }
+      },
+      "first_repair_world": {
+        "DTC": {
+          "wrong_inactive": 1400008,
+          "full": 1400009
+        },
+        "N": {
+          "wrong_inactive": 1400010,
+          "full": 1400013
+        }
+      },
+      "heldout_mean_R": {
+        "FROZEN_DTC": 0.536,
+        "FROZEN_N": 0.536,
+        "UNIFORM": 0.146
+      },
+      "heldout_DTC_minus_N": 0.0,
+      "cost": {
+        "acquisition": {
+          "DTC": {
+            "actions": 7587,
+            "windows": 184,
+            "challenges": 36,
+            "challenge_actions": 2103,
+            "timeouts": 45,
+            "cpu_worker_wall_seconds": 112.12232487299934
+          },
+          "N": {
+            "actions": 7510,
+            "windows": 171,
+            "challenges": 0,
+            "challenge_actions": 0,
+            "timeouts": 43,
+            "cpu_worker_wall_seconds": 110.7157726789992
+          },
+          "UNIFORM": {
+            "actions": 7171,
+            "windows": 108,
+            "challenges": 0,
+            "challenge_actions": 0,
+            "timeouts": 48,
+            "cpu_worker_wall_seconds": 104.67684444300039
+          }
+        },
+        "evaluation": {
+          "FROZEN_DTC": {
+            "actions": 18274,
+            "windows": 467,
+            "challenges": 0,
+            "challenge_actions": 0,
+            "timeouts": 99,
+            "cpu_worker_wall_seconds": 265.6755977489961
+          },
+          "FROZEN_N": {
+            "actions": 18274,
+            "windows": 467,
+            "challenges": 0,
+            "challenge_actions": 0,
+            "timeouts": 99,
+            "cpu_worker_wall_seconds": 265.0290856859956
+          },
+          "UNIFORM": {
+            "actions": 17493,
+            "windows": 269,
+            "challenges": 0,
+            "challenge_actions": 0,
+            "timeouts": 119,
+            "cpu_worker_wall_seconds": 250.77735755700223
+          }
+        }
+      }
+    },
+    {
+      "identity": [
+        "P1",
+        2026081911,
+        1
+      ],
+      "repair": {
+        "DTC": {
+          "wrong_probability": 0.19148936170212766,
+          "correct_probability": 0.8085106382978723,
+          "wrong_inactive": true,
+          "correct_active": true,
+          "full": true,
+          "partial": false,
+          "wrong_counter_net": 37.0,
+          "correct_positive_net": 37.0
+        },
+        "N": {
+          "wrong_probability": 0.21428571428571427,
+          "correct_probability": 0.7857142857142857,
+          "wrong_inactive": true,
+          "correct_active": true,
+          "full": true,
+          "partial": false,
+          "wrong_counter_net": 32.0,
+          "correct_positive_net": 32.0
+        }
+      },
+      "first_repair_world": {
+        "DTC": {
+          "wrong_inactive": 1400009,
+          "full": 1400010
+        },
+        "N": {
+          "wrong_inactive": 1400014,
+          "full": 1400015
+        }
+      },
+      "heldout_mean_R": {
+        "FROZEN_DTC": 0.5559999999999999,
+        "FROZEN_N": 0.5559999999999999,
+        "UNIFORM": 0.196
+      },
+      "heldout_DTC_minus_N": 0.0,
+      "cost": {
+        "acquisition": {
+          "DTC": {
+            "actions": 6938,
+            "windows": 172,
+            "challenges": 29,
+            "challenge_actions": 1624,
+            "timeouts": 36,
+            "cpu_worker_wall_seconds": 101.85836745300139
+          },
+          "N": {
+            "actions": 6797,
+            "windows": 155,
+            "challenges": 0,
+            "challenge_actions": 0,
+            "timeouts": 36,
+            "cpu_worker_wall_seconds": 99.76734803800036
+          },
+          "UNIFORM": {
+            "actions": 6115,
+            "windows": 101,
+            "challenges": 0,
+            "challenge_actions": 0,
+            "timeouts": 37,
+            "cpu_worker_wall_seconds": 88.93895792299963
+          }
+        },
+        "evaluation": {
+          "FROZEN_DTC": {
+            "actions": 18082,
+            "windows": 470,
+            "challenges": 0,
+            "challenge_actions": 0,
+            "timeouts": 92,
+            "cpu_worker_wall_seconds": 265.4076592719998
+          },
+          "FROZEN_N": {
+            "actions": 18082,
+            "windows": 470,
+            "challenges": 0,
+            "challenge_actions": 0,
+            "timeouts": 92,
+            "cpu_worker_wall_seconds": 264.4804261629979
+          },
+          "UNIFORM": {
+            "actions": 16961,
+            "windows": 272,
+            "challenges": 0,
+            "challenge_actions": 0,
+            "timeouts": 100,
+            "cpu_worker_wall_seconds": 247.30305419200113
+          }
+        }
+      }
+    },
+    {
+      "identity": [
+        "P1",
+        2026081912,
+        0
+      ],
+      "repair": {
+        "DTC": {
+          "wrong_probability": 0.21428571428571427,
+          "correct_probability": 0.7857142857142857,
+          "wrong_inactive": true,
+          "correct_active": true,
+          "full": true,
+          "partial": false,
+          "wrong_counter_net": 32.0,
+          "correct_positive_net": 32.0
+        },
+        "N": {
+          "wrong_probability": 0.8181818181818182,
+          "correct_probability": 0.18181818181818182,
+          "wrong_inactive": false,
+          "correct_active": false,
+          "full": false,
+          "partial": false,
+          "wrong_counter_net": 1.0,
+          "correct_positive_net": 1.0
+        }
+      },
+      "first_repair_world": {
+        "DTC": {
+          "wrong_inactive": 1400014,
+          "full": 1400016
+        },
+        "N": {
+          "wrong_inactive": null,
+          "full": null
+        }
+      },
+      "heldout_mean_R": {
+        "FROZEN_DTC": 0.518,
+        "FROZEN_N": 0.0,
+        "UNIFORM": 0.094
+      },
+      "heldout_DTC_minus_N": 0.518,
+      "cost": {
+        "acquisition": {
+          "DTC": {
+            "actions": 6834,
+            "windows": 161,
+            "challenges": 32,
+            "challenge_actions": 1674,
+            "timeouts": 42,
+            "cpu_worker_wall_seconds": 99.8687997470006
+          },
+          "N": {
+            "actions": 6286,
+            "windows": 84,
+            "challenges": 0,
+            "challenge_actions": 0,
+            "timeouts": 43,
+            "cpu_worker_wall_seconds": 91.20855280500064
+          },
+          "UNIFORM": {
+            "actions": 6899,
+            "windows": 107,
+            "challenges": 0,
+            "challenge_actions": 0,
+            "timeouts": 48,
+            "cpu_worker_wall_seconds": 100.63085124899908
+          }
+        },
+        "evaluation": {
+          "FROZEN_DTC": {
+            "actions": 17543,
+            "windows": 459,
+            "challenges": 0,
+            "challenge_actions": 0,
+            "timeouts": 100,
+            "cpu_worker_wall_seconds": 258.04613292899785
+          },
+          "FROZEN_N": {
+            "actions": 15648,
+            "windows": 203,
+            "challenges": 0,
+            "challenge_actions": 0,
+            "timeouts": 103,
+            "cpu_worker_wall_seconds": 228.26423080200266
+          },
+          "UNIFORM": {
+            "actions": 17231,
+            "windows": 260,
+            "challenges": 0,
+            "challenge_actions": 0,
+            "timeouts": 117,
+            "cpu_worker_wall_seconds": 252.81006048900053
+          }
+        }
+      }
+    },
+    {
+      "identity": [
+        "P1",
+        2026081912,
+        1
+      ],
+      "repair": {
+        "DTC": {
+          "wrong_probability": 0.21428571428571427,
+          "correct_probability": 0.7857142857142857,
+          "wrong_inactive": true,
+          "correct_active": true,
+          "full": true,
+          "partial": false,
+          "wrong_counter_net": 32.0,
+          "correct_positive_net": 32.0
+        },
+        "N": {
+          "wrong_probability": 0.8181818181818182,
+          "correct_probability": 0.18181818181818182,
+          "wrong_inactive": false,
+          "correct_active": false,
+          "full": false,
+          "partial": false,
+          "wrong_counter_net": 1.0,
+          "correct_positive_net": 1.0
+        }
+      },
+      "first_repair_world": {
+        "DTC": {
+          "wrong_inactive": 1400016,
+          "full": 1400017
+        },
+        "N": {
+          "wrong_inactive": null,
+          "full": null
+        }
+      },
+      "heldout_mean_R": {
+        "FROZEN_DTC": 0.522,
+        "FROZEN_N": 0.01,
+        "UNIFORM": 0.114
+      },
+      "heldout_DTC_minus_N": 0.512,
+      "cost": {
+        "acquisition": {
+          "DTC": {
+            "actions": 6531,
+            "windows": 163,
+            "challenges": 36,
+            "challenge_actions": 1683,
+            "timeouts": 44,
+            "cpu_worker_wall_seconds": 95.63564508199988
+          },
+          "N": {
+            "actions": 6477,
+            "windows": 83,
+            "challenges": 0,
+            "challenge_actions": 0,
+            "timeouts": 42,
+            "cpu_worker_wall_seconds": 94.84510153200063
+          },
+          "UNIFORM": {
+            "actions": 5923,
+            "windows": 95,
+            "challenges": 0,
+            "challenge_actions": 0,
+            "timeouts": 40,
+            "cpu_worker_wall_seconds": 86.85962492100225
+          }
+        },
+        "evaluation": {
+          "FROZEN_DTC": {
+            "actions": 18252,
+            "windows": 468,
+            "challenges": 0,
+            "challenge_actions": 0,
+            "timeouts": 107,
+            "cpu_worker_wall_seconds": 269.5663094110005
+          },
+          "FROZEN_N": {
+            "actions": 15819,
+            "windows": 202,
+            "challenges": 0,
+            "challenge_actions": 0,
+            "timeouts": 99,
+            "cpu_worker_wall_seconds": 231.94425960800072
+          },
+          "UNIFORM": {
+            "actions": 16735,
+            "windows": 263,
+            "challenges": 0,
+            "challenge_actions": 0,
+            "timeouts": 111,
+            "cpu_worker_wall_seconds": 246.24128722000387
+          }
+        }
+      }
+    },
+    {
+      "identity": [
+        "P1",
+        2026081913,
+        0
+      ],
+      "repair": {
+        "DTC": {
+          "wrong_probability": 0.23076923076923078,
+          "correct_probability": 0.7692307692307693,
+          "wrong_inactive": true,
+          "correct_active": true,
+          "full": true,
+          "partial": false,
+          "wrong_counter_net": 29.0,
+          "correct_positive_net": 29.0
+        },
+        "N": {
+          "wrong_probability": 0.2647058823529412,
+          "correct_probability": 0.7352941176470589,
+          "wrong_inactive": true,
+          "correct_active": true,
+          "full": true,
+          "partial": false,
+          "wrong_counter_net": 24.0,
+          "correct_positive_net": 24.0
+        }
+      },
+      "first_repair_world": {
+        "DTC": {
+          "wrong_inactive": 1400017,
+          "full": 1400020
+        },
+        "N": {
+          "wrong_inactive": 1400023,
+          "full": 1400025
+        }
+      },
+      "heldout_mean_R": {
+        "FROZEN_DTC": 0.532,
+        "FROZEN_N": 0.532,
+        "UNIFORM": 0.14600000000000002
+      },
+      "heldout_DTC_minus_N": 0.0,
+      "cost": {
+        "acquisition": {
+          "DTC": {
+            "actions": 6027,
+            "windows": 147,
+            "challenges": 25,
+            "challenge_actions": 1152,
+            "timeouts": 31,
+            "cpu_worker_wall_seconds": 87.41126434499938
+          },
+          "N": {
+            "actions": 6371,
+            "windows": 130,
+            "challenges": 0,
+            "challenge_actions": 0,
+            "timeouts": 34,
+            "cpu_worker_wall_seconds": 92.67872279399944
+          },
+          "UNIFORM": {
+            "actions": 6478,
+            "windows": 99,
+            "challenges": 0,
+            "challenge_actions": 0,
+            "timeouts": 42,
+            "cpu_worker_wall_seconds": 94.06123723700102
+          }
+        },
+        "evaluation": {
+          "FROZEN_DTC": {
+            "actions": 17620,
+            "windows": 468,
+            "challenges": 0,
+            "challenge_actions": 0,
+            "timeouts": 103,
+            "cpu_worker_wall_seconds": 260.94144034600004
+          },
+          "FROZEN_N": {
+            "actions": 17620,
+            "windows": 468,
+            "challenges": 0,
+            "challenge_actions": 0,
+            "timeouts": 103,
+            "cpu_worker_wall_seconds": 258.93214610099994
+          },
+          "UNIFORM": {
+            "actions": 17677,
+            "windows": 268,
+            "challenges": 0,
+            "challenge_actions": 0,
+            "timeouts": 115,
+            "cpu_worker_wall_seconds": 259.842375440001
+          }
+        }
+      }
+    },
+    {
+      "identity": [
+        "P1",
+        2026081913,
+        1
+      ],
+      "repair": {
+        "DTC": {
+          "wrong_probability": 0.1956521739130435,
+          "correct_probability": 0.8043478260869565,
+          "wrong_inactive": true,
+          "correct_active": true,
+          "full": true,
+          "partial": false,
+          "wrong_counter_net": 36.0,
+          "correct_positive_net": 36.0
+        },
+        "N": {
+          "wrong_probability": 0.1875,
+          "correct_probability": 0.8125,
+          "wrong_inactive": true,
+          "correct_active": true,
+          "full": true,
+          "partial": false,
+          "wrong_counter_net": 38.0,
+          "correct_positive_net": 38.0
+        }
+      },
+      "first_repair_world": {
+        "DTC": {
+          "wrong_inactive": 1400011,
+          "full": 1400013
+        },
+        "N": {
+          "wrong_inactive": 1400010,
+          "full": 1400011
+        }
+      },
+      "heldout_mean_R": {
+        "FROZEN_DTC": 0.538,
+        "FROZEN_N": 0.538,
+        "UNIFORM": 0.156
+      },
+      "heldout_DTC_minus_N": 0.0,
+      "cost": {
+        "acquisition": {
+          "DTC": {
+            "actions": 6783,
+            "windows": 165,
+            "challenges": 29,
+            "challenge_actions": 1679,
+            "timeouts": 38,
+            "cpu_worker_wall_seconds": 99.30978797600073
+          },
+          "N": {
+            "actions": 6850,
+            "windows": 167,
+            "challenges": 0,
+            "challenge_actions": 0,
+            "timeouts": 36,
+            "cpu_worker_wall_seconds": 100.09221649399933
+          },
+          "UNIFORM": {
+            "actions": 5902,
+            "windows": 95,
+            "challenges": 0,
+            "challenge_actions": 0,
+            "timeouts": 37,
+            "cpu_worker_wall_seconds": 86.24760395299927
+          }
+        },
+        "evaluation": {
+          "FROZEN_DTC": {
+            "actions": 17632,
+            "windows": 471,
+            "challenges": 0,
+            "challenge_actions": 0,
+            "timeouts": 102,
+            "cpu_worker_wall_seconds": 258.7630221860022
+          },
+          "FROZEN_N": {
+            "actions": 17632,
+            "windows": 471,
+            "challenges": 0,
+            "challenge_actions": 0,
+            "timeouts": 102,
+            "cpu_worker_wall_seconds": 258.6476938980022
+          },
+          "UNIFORM": {
+            "actions": 17280,
+            "windows": 276,
+            "challenges": 0,
+            "challenge_actions": 0,
+            "timeouts": 114,
+            "cpu_worker_wall_seconds": 252.30306820799842
+          }
+        }
+      }
+    },
+    {
+      "identity": [
+        "P1",
+        2026081914,
+        0
+      ],
+      "repair": {
+        "DTC": {
+          "wrong_probability": 0.19148936170212766,
+          "correct_probability": 0.8085106382978723,
+          "wrong_inactive": true,
+          "correct_active": true,
+          "full": true,
+          "partial": false,
+          "wrong_counter_net": 37.0,
+          "correct_positive_net": 37.0
+        },
+        "N": {
+          "wrong_probability": 0.42857142857142855,
+          "correct_probability": 0.5714285714285714,
+          "wrong_inactive": true,
+          "correct_active": true,
+          "full": true,
+          "partial": false,
+          "wrong_counter_net": 11.0,
+          "correct_positive_net": 11.0
+        }
+      },
+      "first_repair_world": {
+        "DTC": {
+          "wrong_inactive": 1400011,
+          "full": 1400012
+        },
+        "N": {
+          "wrong_inactive": 1400036,
+          "full": 1400038
+        }
+      },
+      "heldout_mean_R": {
+        "FROZEN_DTC": 0.55,
+        "FROZEN_N": 0.55,
+        "UNIFORM": 0.114
+      },
+      "heldout_DTC_minus_N": 0.0,
+      "cost": {
+        "acquisition": {
+          "DTC": {
+            "actions": 7327,
+            "windows": 180,
+            "challenges": 35,
+            "challenge_actions": 1806,
+            "timeouts": 43,
+            "cpu_worker_wall_seconds": 107.25035558200034
+          },
+          "N": {
+            "actions": 6156,
+            "windows": 100,
+            "challenges": 0,
+            "challenge_actions": 0,
+            "timeouts": 40,
+            "cpu_worker_wall_seconds": 89.56845441299993
+          },
+          "UNIFORM": {
+            "actions": 6196,
+            "windows": 89,
+            "challenges": 0,
+            "challenge_actions": 0,
+            "timeouts": 38,
+            "cpu_worker_wall_seconds": 90.21312096400152
+          }
+        },
+        "evaluation": {
+          "FROZEN_DTC": {
+            "actions": 19352,
+            "windows": 496,
+            "challenges": 0,
+            "challenge_actions": 0,
+            "timeouts": 122,
+            "cpu_worker_wall_seconds": 279.0072630320001
+          },
+          "FROZEN_N": {
+            "actions": 19352,
+            "windows": 496,
+            "challenges": 0,
+            "challenge_actions": 0,
+            "timeouts": 122,
+            "cpu_worker_wall_seconds": 278.364125323998
+          },
+          "UNIFORM": {
+            "actions": 17988,
+            "windows": 272,
+            "challenges": 0,
+            "challenge_actions": 0,
+            "timeouts": 129,
+            "cpu_worker_wall_seconds": 260.34568321600136
+          }
+        }
+      }
+    },
+    {
+      "identity": [
+        "P1",
+        2026081914,
+        1
+      ],
+      "repair": {
+        "DTC": {
+          "wrong_probability": 0.19148936170212766,
+          "correct_probability": 0.8085106382978723,
+          "wrong_inactive": true,
+          "correct_active": true,
+          "full": true,
+          "partial": false,
+          "wrong_counter_net": 37.0,
+          "correct_positive_net": 37.0
+        },
+        "N": {
+          "wrong_probability": 0.5294117647058824,
+          "correct_probability": 0.47058823529411764,
+          "wrong_inactive": false,
+          "correct_active": false,
+          "full": false,
+          "partial": false,
+          "wrong_counter_net": 7.0,
+          "correct_positive_net": 7.0
+        }
+      },
+      "first_repair_world": {
+        "DTC": {
+          "wrong_inactive": 1400011,
+          "full": 1400012
+        },
+        "N": {
+          "wrong_inactive": null,
+          "full": null
+        }
+      },
+      "heldout_mean_R": {
+        "FROZEN_DTC": 0.544,
+        "FROZEN_N": 0.088,
+        "UNIFORM": 0.15
+      },
+      "heldout_DTC_minus_N": 0.456,
+      "cost": {
+        "acquisition": {
+          "DTC": {
+            "actions": 6380,
+            "windows": 174,
+            "challenges": 35,
+            "challenge_actions": 1537,
+            "timeouts": 39,
+            "cpu_worker_wall_seconds": 93.21199836999904
+          },
+          "N": {
+            "actions": 6052,
+            "windows": 86,
+            "challenges": 0,
+            "challenge_actions": 0,
+            "timeouts": 37,
+            "cpu_worker_wall_seconds": 87.98260094599846
+          },
+          "UNIFORM": {
+            "actions": 5909,
+            "windows": 89,
+            "challenges": 0,
+            "challenge_actions": 0,
+            "timeouts": 37,
+            "cpu_worker_wall_seconds": 86.32169181200061
+          }
+        },
+        "evaluation": {
+          "FROZEN_DTC": {
+            "actions": 19564,
+            "windows": 494,
+            "challenges": 0,
+            "challenge_actions": 0,
+            "timeouts": 122,
+            "cpu_worker_wall_seconds": 288.6303834170012
+          },
+          "FROZEN_N": {
+            "actions": 15948,
+            "windows": 231,
+            "challenges": 0,
+            "challenge_actions": 0,
+            "timeouts": 104,
+            "cpu_worker_wall_seconds": 234.3285860259998
+          },
+          "UNIFORM": {
+            "actions": 17118,
+            "windows": 270,
+            "challenges": 0,
+            "challenge_actions": 0,
+            "timeouts": 119,
+            "cpu_worker_wall_seconds": 251.02985811499912
+          }
+        }
+      }
+    },
+    {
+      "identity": [
+        "P2",
+        2026081911,
+        0
+      ],
+      "repair": {
+        "DTC": {
+          "wrong_probability": 0.6,
+          "correct_probability": 0.4,
+          "wrong_inactive": false,
+          "correct_active": false,
+          "full": false,
+          "partial": false,
+          "wrong_counter_net": 5.0,
+          "correct_positive_net": 5.0
+        },
+        "N": {
+          "wrong_probability": 0.9,
+          "correct_probability": 0.1,
+          "wrong_inactive": false,
+          "correct_active": false,
+          "full": false,
+          "partial": false,
+          "wrong_counter_net": 0.0,
+          "correct_positive_net": 0.0
+        }
+      },
+      "first_repair_world": {
+        "DTC": {
+          "wrong_inactive": null,
+          "full": null
+        },
+        "N": {
+          "wrong_inactive": null,
+          "full": null
+        }
+      },
+      "heldout_mean_R": {
+        "FROZEN_DTC": 0.2,
+        "FROZEN_N": 0.2,
+        "UNIFORM": 0.14
+      },
+      "heldout_DTC_minus_N": 0.0,
+      "cost": {
+        "acquisition": {
+          "DTC": {
+            "actions": 5891,
+            "windows": 130,
+            "challenges": 33,
+            "challenge_actions": 1828,
+            "timeouts": 39,
+            "cpu_worker_wall_seconds": 84.9353576489998
+          },
+          "N": {
+            "actions": 6113,
+            "windows": 121,
+            "challenges": 0,
+            "challenge_actions": 0,
+            "timeouts": 41,
+            "cpu_worker_wall_seconds": 88.18515343699937
+          },
+          "UNIFORM": {
+            "actions": 6460,
+            "windows": 105,
+            "challenges": 0,
+            "challenge_actions": 0,
+            "timeouts": 41,
+            "cpu_worker_wall_seconds": 93.85051392800051
+          }
+        },
+        "evaluation": {
+          "FROZEN_DTC": {
+            "actions": 16752,
+            "windows": 311,
+            "challenges": 0,
+            "challenge_actions": 0,
+            "timeouts": 111,
+            "cpu_worker_wall_seconds": 246.16301055499616
+          },
+          "FROZEN_N": {
+            "actions": 16752,
+            "windows": 311,
+            "challenges": 0,
+            "challenge_actions": 0,
+            "timeouts": 111,
+            "cpu_worker_wall_seconds": 246.48155848199576
+          },
+          "UNIFORM": {
+            "actions": 17469,
+            "windows": 268,
+            "challenges": 0,
+            "challenge_actions": 0,
+            "timeouts": 115,
+            "cpu_worker_wall_seconds": 257.2956303279984
+          }
+        }
+      }
+    },
+    {
+      "identity": [
+        "P2",
+        2026081911,
+        1
+      ],
+      "repair": {
+        "DTC": {
+          "wrong_probability": 0.6428571428571429,
+          "correct_probability": 0.35714285714285715,
+          "wrong_inactive": false,
+          "correct_active": false,
+          "full": false,
+          "partial": false,
+          "wrong_counter_net": 4.0,
+          "correct_positive_net": 4.0
+        },
+        "N": {
+          "wrong_probability": 0.9,
+          "correct_probability": 0.1,
+          "wrong_inactive": false,
+          "correct_active": false,
+          "full": false,
+          "partial": false,
+          "wrong_counter_net": 0.0,
+          "correct_positive_net": 0.0
+        }
+      },
+      "first_repair_world": {
+        "DTC": {
+          "wrong_inactive": null,
+          "full": null
+        },
+        "N": {
+          "wrong_inactive": null,
+          "full": null
+        }
+      },
+      "heldout_mean_R": {
+        "FROZEN_DTC": 0.2,
+        "FROZEN_N": 0.2,
+        "UNIFORM": 0.166
+      },
+      "heldout_DTC_minus_N": 0.0,
+      "cost": {
+        "acquisition": {
+          "DTC": {
+            "actions": 5848,
+            "windows": 131,
+            "challenges": 34,
+            "challenge_actions": 1720,
+            "timeouts": 37,
+            "cpu_worker_wall_seconds": 85.3884738930019
+          },
+          "N": {
+            "actions": 6162,
+            "windows": 121,
+            "challenges": 0,
+            "challenge_actions": 0,
+            "timeouts": 41,
+            "cpu_worker_wall_seconds": 90.28534149899906
+          },
+          "UNIFORM": {
+            "actions": 5469,
+            "windows": 92,
+            "challenges": 0,
+            "challenge_actions": 0,
+            "timeouts": 34,
+            "cpu_worker_wall_seconds": 79.85174794799968
+          }
+        },
+        "evaluation": {
+          "FROZEN_DTC": {
+            "actions": 16990,
+            "windows": 313,
+            "challenges": 0,
+            "challenge_actions": 0,
+            "timeouts": 113,
+            "cpu_worker_wall_seconds": 249.95069053600128
+          },
+          "FROZEN_N": {
+            "actions": 16990,
+            "windows": 313,
+            "challenges": 0,
+            "challenge_actions": 0,
+            "timeouts": 113,
+            "cpu_worker_wall_seconds": 251.1126166740005
+          },
+          "UNIFORM": {
+            "actions": 16962,
+            "windows": 266,
+            "challenges": 0,
+            "challenge_actions": 0,
+            "timeouts": 108,
+            "cpu_worker_wall_seconds": 250.5602851339986
+          }
+        }
+      }
+    },
+    {
+      "identity": [
+        "P2",
+        2026081912,
+        0
+      ],
+      "repair": {
+        "DTC": {
+          "wrong_probability": 0.75,
+          "correct_probability": 0.25,
+          "wrong_inactive": false,
+          "correct_active": false,
+          "full": false,
+          "partial": false,
+          "wrong_counter_net": 2.0,
+          "correct_positive_net": 2.0
+        },
+        "N": {
+          "wrong_probability": 0.9,
+          "correct_probability": 0.1,
+          "wrong_inactive": false,
+          "correct_active": false,
+          "full": false,
+          "partial": false,
+          "wrong_counter_net": 0.0,
+          "correct_positive_net": 0.0
+        }
+      },
+      "first_repair_world": {
+        "DTC": {
+          "wrong_inactive": null,
+          "full": null
+        },
+        "N": {
+          "wrong_inactive": null,
+          "full": null
+        }
+      },
+      "heldout_mean_R": {
+        "FROZEN_DTC": 0.2,
+        "FROZEN_N": 0.2,
+        "UNIFORM": 0.064
+      },
+      "heldout_DTC_minus_N": 0.0,
+      "cost": {
+        "acquisition": {
+          "DTC": {
+            "actions": 5903,
+            "windows": 124,
+            "challenges": 33,
+            "challenge_actions": 2092,
+            "timeouts": 41,
+            "cpu_worker_wall_seconds": 86.09584065000172
+          },
+          "N": {
+            "actions": 6195,
+            "windows": 123,
+            "challenges": 0,
+            "challenge_actions": 0,
+            "timeouts": 43,
+            "cpu_worker_wall_seconds": 90.72507330799999
+          },
+          "UNIFORM": {
+            "actions": 5947,
+            "windows": 91,
+            "challenges": 0,
+            "challenge_actions": 0,
+            "timeouts": 41,
+            "cpu_worker_wall_seconds": 86.82487255200112
+          }
+        },
+        "evaluation": {
+          "FROZEN_DTC": {
+            "actions": 16011,
+            "windows": 311,
+            "challenges": 0,
+            "challenge_actions": 0,
+            "timeouts": 111,
+            "cpu_worker_wall_seconds": 238.36105592399917
+          },
+          "FROZEN_N": {
+            "actions": 16011,
+            "windows": 311,
+            "challenges": 0,
+            "challenge_actions": 0,
+            "timeouts": 111,
+            "cpu_worker_wall_seconds": 237.3742720220007
+          },
+          "UNIFORM": {
+            "actions": 15919,
+            "windows": 238,
+            "challenges": 0,
+            "challenge_actions": 0,
+            "timeouts": 109,
+            "cpu_worker_wall_seconds": 236.04746818600097
+          }
+        }
+      }
+    },
+    {
+      "identity": [
+        "P2",
+        2026081912,
+        1
+      ],
+      "repair": {
+        "DTC": {
+          "wrong_probability": 0.8181818181818182,
+          "correct_probability": 0.18181818181818182,
+          "wrong_inactive": false,
+          "correct_active": false,
+          "full": false,
+          "partial": false,
+          "wrong_counter_net": 1.0,
+          "correct_positive_net": 1.0
+        },
+        "N": {
+          "wrong_probability": 0.9,
+          "correct_probability": 0.1,
+          "wrong_inactive": false,
+          "correct_active": false,
+          "full": false,
+          "partial": false,
+          "wrong_counter_net": 0.0,
+          "correct_positive_net": 0.0
+        }
+      },
+      "first_repair_world": {
+        "DTC": {
+          "wrong_inactive": null,
+          "full": null
+        },
+        "N": {
+          "wrong_inactive": null,
+          "full": null
+        }
+      },
+      "heldout_mean_R": {
+        "FROZEN_DTC": 0.20400000000000001,
+        "FROZEN_N": 0.20400000000000001,
+        "UNIFORM": 0.08
+      },
+      "heldout_DTC_minus_N": 0.0,
+      "cost": {
+        "acquisition": {
+          "DTC": {
+            "actions": 6219,
+            "windows": 124,
+            "challenges": 37,
+            "challenge_actions": 2175,
+            "timeouts": 41,
+            "cpu_worker_wall_seconds": 91.30684621800037
+          },
+          "N": {
+            "actions": 6181,
+            "windows": 125,
+            "challenges": 0,
+            "challenge_actions": 0,
+            "timeouts": 45,
+            "cpu_worker_wall_seconds": 91.08077750000166
+          },
+          "UNIFORM": {
+            "actions": 5826,
+            "windows": 89,
+            "challenges": 0,
+            "challenge_actions": 0,
+            "timeouts": 38,
+            "cpu_worker_wall_seconds": 85.40588412399984
+          }
+        },
+        "evaluation": {
+          "FROZEN_DTC": {
+            "actions": 16328,
+            "windows": 313,
+            "challenges": 0,
+            "challenge_actions": 0,
+            "timeouts": 112,
+            "cpu_worker_wall_seconds": 242.46178544500208
+          },
+          "FROZEN_N": {
+            "actions": 16328,
+            "windows": 313,
+            "challenges": 0,
+            "challenge_actions": 0,
+            "timeouts": 112,
+            "cpu_worker_wall_seconds": 243.14568205399928
+          },
+          "UNIFORM": {
+            "actions": 15241,
+            "windows": 245,
+            "challenges": 0,
+            "challenge_actions": 0,
+            "timeouts": 108,
+            "cpu_worker_wall_seconds": 225.67401655399954
+          }
+        }
+      }
+    },
+    {
+      "identity": [
+        "P2",
+        2026081913,
+        0
+      ],
+      "repair": {
+        "DTC": {
+          "wrong_probability": 0.9,
+          "correct_probability": 0.1,
+          "wrong_inactive": false,
+          "correct_active": false,
+          "full": false,
+          "partial": false,
+          "wrong_counter_net": 0.0,
+          "correct_positive_net": 0.0
+        },
+        "N": {
+          "wrong_probability": 0.9,
+          "correct_probability": 0.1,
+          "wrong_inactive": false,
+          "correct_active": false,
+          "full": false,
+          "partial": false,
+          "wrong_counter_net": 0.0,
+          "correct_positive_net": 0.0
+        }
+      },
+      "first_repair_world": {
+        "DTC": {
+          "wrong_inactive": null,
+          "full": null
+        },
+        "N": {
+          "wrong_inactive": null,
+          "full": null
+        }
+      },
+      "heldout_mean_R": {
+        "FROZEN_DTC": 0.2,
+        "FROZEN_N": 0.2,
+        "UNIFORM": 0.156
+      },
+      "heldout_DTC_minus_N": 0.0,
+      "cost": {
+        "acquisition": {
+          "DTC": {
+            "actions": 6469,
+            "windows": 125,
+            "challenges": 37,
+            "challenge_actions": 2326,
+            "timeouts": 44,
+            "cpu_worker_wall_seconds": 93.54506133099949
+          },
+          "N": {
+            "actions": 6845,
+            "windows": 128,
+            "challenges": 0,
+            "challenge_actions": 0,
+            "timeouts": 48,
+            "cpu_worker_wall_seconds": 99.96150371800059
+          },
+          "UNIFORM": {
+            "actions": 6023,
+            "windows": 101,
+            "challenges": 0,
+            "challenge_actions": 0,
+            "timeouts": 39,
+            "cpu_worker_wall_seconds": 87.77271461999999
+          }
+        },
+        "evaluation": {
+          "FROZEN_DTC": {
+            "actions": 16910,
+            "windows": 315,
+            "challenges": 0,
+            "challenge_actions": 0,
+            "timeouts": 115,
+            "cpu_worker_wall_seconds": 250.58890122900038
+          },
+          "FROZEN_N": {
+            "actions": 16910,
+            "windows": 315,
+            "challenges": 0,
+            "challenge_actions": 0,
+            "timeouts": 115,
+            "cpu_worker_wall_seconds": 250.33452407299683
+          },
+          "UNIFORM": {
+            "actions": 17410,
+            "windows": 270,
+            "challenges": 0,
+            "challenge_actions": 0,
+            "timeouts": 115,
+            "cpu_worker_wall_seconds": 257.1315237219992
+          }
+        }
+      }
+    },
+    {
+      "identity": [
+        "P2",
+        2026081913,
+        1
+      ],
+      "repair": {
+        "DTC": {
+          "wrong_probability": 0.9,
+          "correct_probability": 0.1,
+          "wrong_inactive": false,
+          "correct_active": false,
+          "full": false,
+          "partial": false,
+          "wrong_counter_net": 0.0,
+          "correct_positive_net": 0.0
+        },
+        "N": {
+          "wrong_probability": 0.9,
+          "correct_probability": 0.1,
+          "wrong_inactive": false,
+          "correct_active": false,
+          "full": false,
+          "partial": false,
+          "wrong_counter_net": 0.0,
+          "correct_positive_net": 0.0
+        }
+      },
+      "first_repair_world": {
+        "DTC": {
+          "wrong_inactive": null,
+          "full": null
+        },
+        "N": {
+          "wrong_inactive": null,
+          "full": null
+        }
+      },
+      "heldout_mean_R": {
+        "FROZEN_DTC": 0.2,
+        "FROZEN_N": 0.2,
+        "UNIFORM": 0.146
+      },
+      "heldout_DTC_minus_N": 0.0,
+      "cost": {
+        "acquisition": {
+          "DTC": {
+            "actions": 7287,
+            "windows": 137,
+            "challenges": 42,
+            "challenge_actions": 2639,
+            "timeouts": 56,
+            "cpu_worker_wall_seconds": 106.64779332799799
+          },
+          "N": {
+            "actions": 6985,
+            "windows": 129,
+            "challenges": 0,
+            "challenge_actions": 0,
+            "timeouts": 49,
+            "cpu_worker_wall_seconds": 102.13829593999799
+          },
+          "UNIFORM": {
+            "actions": 5970,
+            "windows": 94,
+            "challenges": 0,
+            "challenge_actions": 0,
+            "timeouts": 38,
+            "cpu_worker_wall_seconds": 87.32387873299831
+          }
+        },
+        "evaluation": {
+          "FROZEN_DTC": {
+            "actions": 17320,
+            "windows": 317,
+            "challenges": 0,
+            "challenge_actions": 0,
+            "timeouts": 117,
+            "cpu_worker_wall_seconds": 253.92059122799947
+          },
+          "FROZEN_N": {
+            "actions": 17320,
+            "windows": 317,
+            "challenges": 0,
+            "challenge_actions": 0,
+            "timeouts": 117,
+            "cpu_worker_wall_seconds": 254.53681898800005
+          },
+          "UNIFORM": {
+            "actions": 15804,
+            "windows": 255,
+            "challenges": 0,
+            "challenge_actions": 0,
+            "timeouts": 99,
+            "cpu_worker_wall_seconds": 232.36918634800213
+          }
+        }
+      }
+    },
+    {
+      "identity": [
+        "P2",
+        2026081914,
+        0
+      ],
+      "repair": {
+        "DTC": {
+          "wrong_probability": 0.8181818181818182,
+          "correct_probability": 0.18181818181818182,
+          "wrong_inactive": false,
+          "correct_active": false,
+          "full": false,
+          "partial": false,
+          "wrong_counter_net": 1.0,
+          "correct_positive_net": 1.0
+        },
+        "N": {
+          "wrong_probability": 0.9,
+          "correct_probability": 0.1,
+          "wrong_inactive": false,
+          "correct_active": false,
+          "full": false,
+          "partial": false,
+          "wrong_counter_net": 0.0,
+          "correct_positive_net": 0.0
+        }
+      },
+      "first_repair_world": {
+        "DTC": {
+          "wrong_inactive": null,
+          "full": null
+        },
+        "N": {
+          "wrong_inactive": null,
+          "full": null
+        }
+      },
+      "heldout_mean_R": {
+        "FROZEN_DTC": 0.2,
+        "FROZEN_N": 0.2,
+        "UNIFORM": 0.098
+      },
+      "heldout_DTC_minus_N": 0.0,
+      "cost": {
+        "acquisition": {
+          "DTC": {
+            "actions": 5475,
+            "windows": 118,
+            "challenges": 31,
+            "challenge_actions": 1691,
+            "timeouts": 35,
+            "cpu_worker_wall_seconds": 79.9065629959996
+          },
+          "N": {
+            "actions": 6251,
+            "windows": 122,
+            "challenges": 0,
+            "challenge_actions": 0,
+            "timeouts": 42,
+            "cpu_worker_wall_seconds": 91.24917857500122
+          },
+          "UNIFORM": {
+            "actions": 6357,
+            "windows": 98,
+            "challenges": 0,
+            "challenge_actions": 0,
+            "timeouts": 42,
+            "cpu_worker_wall_seconds": 92.522458129999
+          }
+        },
+        "evaluation": {
+          "FROZEN_DTC": {
+            "actions": 18303,
+            "windows": 331,
+            "challenges": 0,
+            "challenge_actions": 0,
+            "timeouts": 131,
+            "cpu_worker_wall_seconds": 270.70114772400075
+          },
+          "FROZEN_N": {
+            "actions": 18303,
+            "windows": 331,
+            "challenges": 0,
+            "challenge_actions": 0,
+            "timeouts": 131,
+            "cpu_worker_wall_seconds": 271.0214388200011
+          },
+          "UNIFORM": {
+            "actions": 15649,
+            "windows": 242,
+            "challenges": 0,
+            "challenge_actions": 0,
+            "timeouts": 108,
+            "cpu_worker_wall_seconds": 231.22904825599971
+          }
+        }
+      }
+    },
+    {
+      "identity": [
+        "P2",
+        2026081914,
+        1
+      ],
+      "repair": {
+        "DTC": {
+          "wrong_probability": 0.8181818181818182,
+          "correct_probability": 0.18181818181818182,
+          "wrong_inactive": false,
+          "correct_active": false,
+          "full": false,
+          "partial": false,
+          "wrong_counter_net": 1.0,
+          "correct_positive_net": 1.0
+        },
+        "N": {
+          "wrong_probability": 0.9,
+          "correct_probability": 0.1,
+          "wrong_inactive": false,
+          "correct_active": false,
+          "full": false,
+          "partial": false,
+          "wrong_counter_net": 0.0,
+          "correct_positive_net": 0.0
+        }
+      },
+      "first_repair_world": {
+        "DTC": {
+          "wrong_inactive": null,
+          "full": null
+        },
+        "N": {
+          "wrong_inactive": null,
+          "full": null
+        }
+      },
+      "heldout_mean_R": {
+        "FROZEN_DTC": 0.2,
+        "FROZEN_N": 0.2,
+        "UNIFORM": 0.124
+      },
+      "heldout_DTC_minus_N": 0.0,
+      "cost": {
+        "acquisition": {
+          "DTC": {
+            "actions": 5482,
+            "windows": 121,
+            "challenges": 33,
+            "challenge_actions": 1723,
+            "timeouts": 38,
+            "cpu_worker_wall_seconds": 80.51265195499946
+          },
+          "N": {
+            "actions": 6540,
+            "windows": 129,
+            "challenges": 0,
+            "challenge_actions": 0,
+            "timeouts": 49,
+            "cpu_worker_wall_seconds": 95.80927970899938
+          },
+          "UNIFORM": {
+            "actions": 5918,
+            "windows": 99,
+            "challenges": 0,
+            "challenge_actions": 0,
+            "timeouts": 40,
+            "cpu_worker_wall_seconds": 86.5603219379991
+          }
+        },
+        "evaluation": {
+          "FROZEN_DTC": {
+            "actions": 17016,
+            "windows": 321,
+            "challenges": 0,
+            "challenge_actions": 0,
+            "timeouts": 121,
+            "cpu_worker_wall_seconds": 253.7716161149997
+          },
+          "FROZEN_N": {
+            "actions": 17016,
+            "windows": 321,
+            "challenges": 0,
+            "challenge_actions": 0,
+            "timeouts": 121,
+            "cpu_worker_wall_seconds": 253.89686804699932
+          },
+          "UNIFORM": {
+            "actions": 16550,
+            "windows": 258,
+            "challenges": 0,
+            "challenge_actions": 0,
+            "timeouts": 110,
+            "cpu_worker_wall_seconds": 247.14696467100111
+          }
+        }
+      }
+    }
+  ],
+  "violations": [],
+  "repair_thresholds": "Initial wrong Beta(9,1) becomes inactive at8 net opposite-order observations; initially absent correct Beta(1,9) becomes active strictly after9 net observations. Full requires both, partial=wrong inactive but correct not active.",
+  "inference_context": "Exploratory fixed100-action window, kappa1, original normalization min(age,1000)/1000, same100 schedule/flush for N and DTC. Frozen four controllers, no training. After40 acquisition worlds, learned graphs freeze and100 disjoint original held-out worlds use ordinary provider selection, no challenge or update. Policy sees observables,target onehot,age,recurrent carry, never graph/trigger/history.",
+  "statistical_context": "Within each fixture, average paired DTC-minus-N across8 controller/stream trajectories per world, then mean across100 shared held-out worlds. t95 is descriptive world-cluster conditional on the4 fixed controllers, not8 independent trained controllers, no confirmatory significance or unconditional theorem claim. Controller and stream means provided separately. Do not pool with original1000-action experiment."
+}
