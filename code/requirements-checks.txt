@@ -1,0 +1,2 @@
+# Only the small provider unit tests need a third-party package.
+numpy>=1.26,<3

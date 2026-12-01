@@ -1,0 +1,626 @@
+{
+  "provenance": {
+    "source": "revision_neucom_20261121_supervisor/figures_src/matched_results.json",
+    "source_sha256": "c31f17337c657dcbf0f63d8824ce3c9ac599aa109f0e7fec83b25465d2134bd7",
+    "description": "Field-only projection of the existing final Figure 9 input. No statistics recomputed.",
+    "fields": [
+      "verified",
+      "chain_count",
+      "chains[].prior",
+      "chains[].controller",
+      "chains[].stream",
+      "chains[].frozen_GO_distances[arm].equivalent_GO_all31",
+      "chains[].frozen_GO_distances[arm].equivalent_GO_reachable5",
+      "per_prior[prior].paired_R[arm-N].mean",
+      "per_prior[prior].paired_R[arm-N].exact_empirical_controller_bootstrap_95"
+    ]
+  },
+  "verified": true,
+  "chain_count": 16,
+  "chains": [
+    {
+      "prior": "P1",
+      "controller": 2026081911,
+      "stream": 301,
+      "frozen_GO_distances": {
+        "ES": {
+          "equivalent_GO_all31": true,
+          "equivalent_GO_reachable5": true
+        },
+        "G": {
+          "equivalent_GO_all31": true,
+          "equivalent_GO_reachable5": true
+        },
+        "SEA-A": {
+          "equivalent_GO_all31": false,
+          "equivalent_GO_reachable5": false
+        },
+        "Random": {
+          "equivalent_GO_all31": false,
+          "equivalent_GO_reachable5": false
+        },
+        "Uncertainty": {
+          "equivalent_GO_all31": false,
+          "equivalent_GO_reachable5": false
+        },
+        "DI": {
+          "equivalent_GO_all31": false,
+          "equivalent_GO_reachable5": false
+        }
+      }
+    },
+    {
+      "prior": "P1",
+      "controller": 2026081911,
+      "stream": 302,
+      "frozen_GO_distances": {
+        "ES": {
+          "equivalent_GO_all31": true,
+          "equivalent_GO_reachable5": true
+        },
+        "G": {
+          "equivalent_GO_all31": true,
+          "equivalent_GO_reachable5": true
+        },
+        "SEA-A": {
+          "equivalent_GO_all31": false,
+          "equivalent_GO_reachable5": false
+        },
+        "Random": {
+          "equivalent_GO_all31": false,
+          "equivalent_GO_reachable5": false
+        },
+        "Uncertainty": {
+          "equivalent_GO_all31": false,
+          "equivalent_GO_reachable5": false
+        },
+        "DI": {
+          "equivalent_GO_all31": false,
+          "equivalent_GO_reachable5": false
+        }
+      }
+    },
+    {
+      "prior": "P2",
+      "controller": 2026081911,
+      "stream": 301,
+      "frozen_GO_distances": {
+        "ES": {
+          "equivalent_GO_all31": true,
+          "equivalent_GO_reachable5": true
+        },
+        "G": {
+          "equivalent_GO_all31": true,
+          "equivalent_GO_reachable5": true
+        },
+        "SEA-A": {
+          "equivalent_GO_all31": false,
+          "equivalent_GO_reachable5": false
+        },
+        "Random": {
+          "equivalent_GO_all31": false,
+          "equivalent_GO_reachable5": false
+        },
+        "Uncertainty": {
+          "equivalent_GO_all31": false,
+          "equivalent_GO_reachable5": false
+        },
+        "DI": {
+          "equivalent_GO_all31": false,
+          "equivalent_GO_reachable5": false
+        }
+      }
+    },
+    {
+      "prior": "P2",
+      "controller": 2026081911,
+      "stream": 302,
+      "frozen_GO_distances": {
+        "ES": {
+          "equivalent_GO_all31": false,
+          "equivalent_GO_reachable5": false
+        },
+        "G": {
+          "equivalent_GO_all31": true,
+          "equivalent_GO_reachable5": true
+        },
+        "SEA-A": {
+          "equivalent_GO_all31": false,
+          "equivalent_GO_reachable5": false
+        },
+        "Random": {
+          "equivalent_GO_all31": false,
+          "equivalent_GO_reachable5": false
+        },
+        "Uncertainty": {
+          "equivalent_GO_all31": false,
+          "equivalent_GO_reachable5": false
+        },
+        "DI": {
+          "equivalent_GO_all31": false,
+          "equivalent_GO_reachable5": false
+        }
+      }
+    },
+    {
+      "prior": "P1",
+      "controller": 2026081912,
+      "stream": 301,
+      "frozen_GO_distances": {
+        "ES": {
+          "equivalent_GO_all31": false,
+          "equivalent_GO_reachable5": false
+        },
+        "G": {
+          "equivalent_GO_all31": false,
+          "equivalent_GO_reachable5": false
+        },
+        "SEA-A": {
+          "equivalent_GO_all31": false,
+          "equivalent_GO_reachable5": false
+        },
+        "Random": {
+          "equivalent_GO_all31": false,
+          "equivalent_GO_reachable5": false
+        },
+        "Uncertainty": {
+          "equivalent_GO_all31": false,
+          "equivalent_GO_reachable5": false
+        },
+        "DI": {
+          "equivalent_GO_all31": false,
+          "equivalent_GO_reachable5": false
+        }
+      }
+    },
+    {
+      "prior": "P1",
+      "controller": 2026081912,
+      "stream": 302,
+      "frozen_GO_distances": {
+        "ES": {
+          "equivalent_GO_all31": false,
+          "equivalent_GO_reachable5": false
+        },
+        "G": {
+          "equivalent_GO_all31": false,
+          "equivalent_GO_reachable5": false
+        },
+        "SEA-A": {
+          "equivalent_GO_all31": false,
+          "equivalent_GO_reachable5": false
+        },
+        "Random": {
+          "equivalent_GO_all31": false,
+          "equivalent_GO_reachable5": false
+        },
+        "Uncertainty": {
+          "equivalent_GO_all31": false,
+          "equivalent_GO_reachable5": false
+        },
+        "DI": {
+          "equivalent_GO_all31": false,
+          "equivalent_GO_reachable5": false
+        }
+      }
+    },
+    {
+      "prior": "P2",
+      "controller": 2026081912,
+      "stream": 301,
+      "frozen_GO_distances": {
+        "ES": {
+          "equivalent_GO_all31": false,
+          "equivalent_GO_reachable5": false
+        },
+        "G": {
+          "equivalent_GO_all31": true,
+          "equivalent_GO_reachable5": true
+        },
+        "SEA-A": {
+          "equivalent_GO_all31": false,
+          "equivalent_GO_reachable5": false
+        },
+        "Random": {
+          "equivalent_GO_all31": false,
+          "equivalent_GO_reachable5": false
+        },
+        "Uncertainty": {
+          "equivalent_GO_all31": false,
+          "equivalent_GO_reachable5": false
+        },
+        "DI": {
+          "equivalent_GO_all31": false,
+          "equivalent_GO_reachable5": false
+        }
+      }
+    },
+    {
+      "prior": "P2",
+      "controller": 2026081912,
+      "stream": 302,
+      "frozen_GO_distances": {
+        "ES": {
+          "equivalent_GO_all31": false,
+          "equivalent_GO_reachable5": false
+        },
+        "G": {
+          "equivalent_GO_all31": false,
+          "equivalent_GO_reachable5": false
+        },
+        "SEA-A": {
+          "equivalent_GO_all31": false,
+          "equivalent_GO_reachable5": false
+        },
+        "Random": {
+          "equivalent_GO_all31": false,
+          "equivalent_GO_reachable5": false
+        },
+        "Uncertainty": {
+          "equivalent_GO_all31": false,
+          "equivalent_GO_reachable5": false
+        },
+        "DI": {
+          "equivalent_GO_all31": false,
+          "equivalent_GO_reachable5": false
+        }
+      }
+    },
+    {
+      "prior": "P1",
+      "controller": 2026081913,
+      "stream": 301,
+      "frozen_GO_distances": {
+        "ES": {
+          "equivalent_GO_all31": false,
+          "equivalent_GO_reachable5": false
+        },
+        "G": {
+          "equivalent_GO_all31": true,
+          "equivalent_GO_reachable5": true
+        },
+        "SEA-A": {
+          "equivalent_GO_all31": false,
+          "equivalent_GO_reachable5": false
+        },
+        "Random": {
+          "equivalent_GO_all31": false,
+          "equivalent_GO_reachable5": false
+        },
+        "Uncertainty": {
+          "equivalent_GO_all31": false,
+          "equivalent_GO_reachable5": false
+        },
+        "DI": {
+          "equivalent_GO_all31": false,
+          "equivalent_GO_reachable5": false
+        }
+      }
+    },
+    {
+      "prior": "P1",
+      "controller": 2026081913,
+      "stream": 302,
+      "frozen_GO_distances": {
+        "ES": {
+          "equivalent_GO_all31": true,
+          "equivalent_GO_reachable5": true
+        },
+        "G": {
+          "equivalent_GO_all31": true,
+          "equivalent_GO_reachable5": true
+        },
+        "SEA-A": {
+          "equivalent_GO_all31": false,
+          "equivalent_GO_reachable5": false
+        },
+        "Random": {
+          "equivalent_GO_all31": false,
+          "equivalent_GO_reachable5": false
+        },
+        "Uncertainty": {
+          "equivalent_GO_all31": false,
+          "equivalent_GO_reachable5": false
+        },
+        "DI": {
+          "equivalent_GO_all31": false,
+          "equivalent_GO_reachable5": false
+        }
+      }
+    },
+    {
+      "prior": "P2",
+      "controller": 2026081913,
+      "stream": 301,
+      "frozen_GO_distances": {
+        "ES": {
+          "equivalent_GO_all31": false,
+          "equivalent_GO_reachable5": false
+        },
+        "G": {
+          "equivalent_GO_all31": true,
+          "equivalent_GO_reachable5": true
+        },
+        "SEA-A": {
+          "equivalent_GO_all31": false,
+          "equivalent_GO_reachable5": false
+        },
+        "Random": {
+          "equivalent_GO_all31": false,
+          "equivalent_GO_reachable5": false
+        },
+        "Uncertainty": {
+          "equivalent_GO_all31": false,
+          "equivalent_GO_reachable5": false
+        },
+        "DI": {
+          "equivalent_GO_all31": false,
+          "equivalent_GO_reachable5": false
+        }
+      }
+    },
+    {
+      "prior": "P2",
+      "controller": 2026081913,
+      "stream": 302,
+      "frozen_GO_distances": {
+        "ES": {
+          "equivalent_GO_all31": false,
+          "equivalent_GO_reachable5": false
+        },
+        "G": {
+          "equivalent_GO_all31": true,
+          "equivalent_GO_reachable5": true
+        },
+        "SEA-A": {
+          "equivalent_GO_all31": false,
+          "equivalent_GO_reachable5": false
+        },
+        "Random": {
+          "equivalent_GO_all31": false,
+          "equivalent_GO_reachable5": false
+        },
+        "Uncertainty": {
+          "equivalent_GO_all31": false,
+          "equivalent_GO_reachable5": false
+        },
+        "DI": {
+          "equivalent_GO_all31": false,
+          "equivalent_GO_reachable5": false
+        }
+      }
+    },
+    {
+      "prior": "P1",
+      "controller": 2026081914,
+      "stream": 301,
+      "frozen_GO_distances": {
+        "ES": {
+          "equivalent_GO_all31": false,
+          "equivalent_GO_reachable5": false
+        },
+        "G": {
+          "equivalent_GO_all31": true,
+          "equivalent_GO_reachable5": true
+        },
+        "SEA-A": {
+          "equivalent_GO_all31": false,
+          "equivalent_GO_reachable5": false
+        },
+        "Random": {
+          "equivalent_GO_all31": false,
+          "equivalent_GO_reachable5": false
+        },
+        "Uncertainty": {
+          "equivalent_GO_all31": false,
+          "equivalent_GO_reachable5": false
+        },
+        "DI": {
+          "equivalent_GO_all31": false,
+          "equivalent_GO_reachable5": false
+        }
+      }
+    },
+    {
+      "prior": "P1",
+      "controller": 2026081914,
+      "stream": 302,
+      "frozen_GO_distances": {
+        "ES": {
+          "equivalent_GO_all31": false,
+          "equivalent_GO_reachable5": false
+        },
+        "G": {
+          "equivalent_GO_all31": false,
+          "equivalent_GO_reachable5": false
+        },
+        "SEA-A": {
+          "equivalent_GO_all31": false,
+          "equivalent_GO_reachable5": false
+        },
+        "Random": {
+          "equivalent_GO_all31": false,
+          "equivalent_GO_reachable5": false
+        },
+        "Uncertainty": {
+          "equivalent_GO_all31": false,
+          "equivalent_GO_reachable5": false
+        },
+        "DI": {
+          "equivalent_GO_all31": false,
+          "equivalent_GO_reachable5": false
+        }
+      }
+    },
+    {
+      "prior": "P2",
+      "controller": 2026081914,
+      "stream": 301,
+      "frozen_GO_distances": {
+        "ES": {
+          "equivalent_GO_all31": false,
+          "equivalent_GO_reachable5": false
+        },
+        "G": {
+          "equivalent_GO_all31": true,
+          "equivalent_GO_reachable5": true
+        },
+        "SEA-A": {
+          "equivalent_GO_all31": false,
+          "equivalent_GO_reachable5": false
+        },
+        "Random": {
+          "equivalent_GO_all31": false,
+          "equivalent_GO_reachable5": false
+        },
+        "Uncertainty": {
+          "equivalent_GO_all31": false,
+          "equivalent_GO_reachable5": false
+        },
+        "DI": {
+          "equivalent_GO_all31": false,
+          "equivalent_GO_reachable5": false
+        }
+      }
+    },
+    {
+      "prior": "P2",
+      "controller": 2026081914,
+      "stream": 302,
+      "frozen_GO_distances": {
+        "ES": {
+          "equivalent_GO_all31": false,
+          "equivalent_GO_reachable5": false
+        },
+        "G": {
+          "equivalent_GO_all31": true,
+          "equivalent_GO_reachable5": true
+        },
+        "SEA-A": {
+          "equivalent_GO_all31": false,
+          "equivalent_GO_reachable5": false
+        },
+        "Random": {
+          "equivalent_GO_all31": false,
+          "equivalent_GO_reachable5": false
+        },
+        "Uncertainty": {
+          "equivalent_GO_all31": false,
+          "equivalent_GO_reachable5": false
+        },
+        "DI": {
+          "equivalent_GO_all31": false,
+          "equivalent_GO_reachable5": false
+        }
+      }
+    }
+  ],
+  "per_prior": {
+    "P1": {
+      "paired_R": {
+        "ES-N": {
+          "mean": -0.0915,
+          "exact_empirical_controller_bootstrap_95": [
+            -0.183,
+            0
+          ]
+        },
+        "G-N": {
+          "mean": 0,
+          "exact_empirical_controller_bootstrap_95": [
+            0,
+            0
+          ]
+        },
+        "SEA-A-N": {
+          "mean": -0.225,
+          "exact_empirical_controller_bootstrap_95": [
+            -0.39149999999999996,
+            -0.04474999999999999
+          ]
+        },
+        "Random-N": {
+          "mean": -0.173,
+          "exact_empirical_controller_bootstrap_95": [
+            -0.25875,
+            -0.05625
+          ]
+        },
+        "Uncertainty-N": {
+          "mean": -0.173,
+          "exact_empirical_controller_bootstrap_95": [
+            -0.25875,
+            -0.05625
+          ]
+        },
+        "DI-N": {
+          "mean": -0.173,
+          "exact_empirical_controller_bootstrap_95": [
+            -0.25875,
+            -0.05625
+          ]
+        },
+        "U-N": {
+          "mean": -0.254,
+          "exact_empirical_controller_bootstrap_95": [
+            -0.4145,
+            -0.06524999999999999
+          ]
+        }
+      }
+    },
+    "P2": {
+      "paired_R": {
+        "ES-N": {
+          "mean": 0.07824999999999999,
+          "exact_empirical_controller_bootstrap_95": [
+            0,
+            0.16724999999999998
+          ]
+        },
+        "G-N": {
+          "mean": 0.2945,
+          "exact_empirical_controller_bootstrap_95": [
+            0.20575,
+            0.347
+          ]
+        },
+        "SEA-A-N": {
+          "mean": -0.09075000000000001,
+          "exact_empirical_controller_bootstrap_95": [
+            -0.11300000000000002,
+            -0.06825
+          ]
+        },
+        "Random-N": {
+          "mean": 0,
+          "exact_empirical_controller_bootstrap_95": [
+            0,
+            0
+          ]
+        },
+        "Uncertainty-N": {
+          "mean": 0,
+          "exact_empirical_controller_bootstrap_95": [
+            0,
+            0
+          ]
+        },
+        "DI-N": {
+          "mean": 0,
+          "exact_empirical_controller_bootstrap_95": [
+            0,
+            0
+          ]
+        },
+        "U-N": {
+          "mean": -0.09075000000000001,
+          "exact_empirical_controller_bootstrap_95": [
+            -0.11300000000000002,
+            -0.06825
+          ]
+        }
+      }
+    }
+  }
+}

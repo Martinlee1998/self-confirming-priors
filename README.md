@@ -2,30 +2,48 @@
 
 Research code and data for *Self-Confirming Errors in LLM-Derived Priors for Reinforcement Learning in Open-Ended Games*.
 
-**Code and data: Yanqi Li.**
+Code author: Yanqi Li.
 
-A scheduler that mistakes an optional tool for a prerequisite may never request the goal that would expose its mistake. MEND studies this problem in Crafter by separating two roles: a frozen controller acts on a requested goal, and a scheduler updates its graph from the order in which achievements occur. The key question is not just whether a graph changes, but whether the change helps the controller on new worlds.
+A scheduler that mistakes an optional tool for a prerequisite may never request the goal that would expose its mistake. MEND studies this problem in Crafter by separating two roles: a frozen controller acts on a requested goal, and a scheduler updates its graph from achievement order. The experiments test whether a repaired graph improves behavior on new worlds.
 
-## Original five studies
+## Quickstart
 
-The [study map and data](data/README.md) cover target order, natural repair, order-informed exposure, frontier evidence seeking and a five-achievement projection of a language-model prior. The [implementation](code/README.md) includes the graph updates, target selection rules, frozen-policy runners and figure scripts. The [figure directory](figures/README.md) contains three selected figures.
-
-To reproduce the original results from a local checkout, run this command at the repository root with Python 3.10 or later:
+With Git and Python 3.10 or later:
 
 ```sh
+git clone https://github.com/Martinlee1998/self-confirming-priors.git
+cd self-confirming-priors
 python analysis/reproduce.py
+python revision/final/reproduce.py
 ```
 
-It verifies and unpacks the seven data archives included in the Git tree, reconstructs the five studies and comparator analyses, and checks the retained language-model projection. Results go to `outputs/reproduction/`. Only the Python standard library is needed; no game or model is run. Use `--unpack-only` to verify and extract the records without running the analyses.
+Both commands use only the Python standard library. The first verifies and unpacks the seven included data archives, recomputes the original five-study contrasts and comparator analyses, and checks the retained LLM projection and annotations. Results go to `outputs/reproduction/`; `--unpack-only` verifies and extracts the records without analysis. The second checks the final-revision records, including the 49-call registry, supplementary Tables S1/S2, the 160-world mechanism census, and exact controller-cluster intervals. It prints a JSON report without changing its inputs.
 
-## Revision experiments
+These are offline analyses of saved records: they do not run Crafter, train policies, or make model-provider calls. The final checks use saved aggregates and resampling units; they do not reconstruct every quantity from raw trajectories.
 
-The [revision guide](revision/README.md) maps the later experiments to their data: acquisition rules and training curricula, actual 22-achievement language-model proposals, missing or overlapping prerequisites, request timing, and timeout-triggered challenges. Compact results and Python source snapshots are included in Git. The larger trajectory and weight archives are separate release assets, listed in [the archive inventory](revision/assets.json); they must be obtained separately from the authors.
+For the repository's offline test suite, use Python 3.11 or later:
 
-For Table B.9, use the numerical-control archives: A/E for the proposal cohorts and B for controller competence. These fixed-width evaluations replace the earlier estimates on the same maps. Request-order (C) and timeout (D) results use their original records. The revision guide gives the offline commands and the requirements for optional policy execution.
+```sh
+python -m pip install -r code/requirements-checks.txt
+python scripts/check_repository.py
+```
 
-The [final-revision records](revision/final/README.md) add the nine uncertainty/bank summaries, complete 49-call registry, 160-world mechanism census, and data for supplementary Tables S1/S2. Check these included records without separate assets using `python revision/final/reproduce.py`. The guide distinguishes recomputation from saved aggregates/resampling units from raw-trajectory reproduction.
+## Find a result
 
-## Citation and attribution
+The [paper-to-code map](revision/PAPER_MAP.md) links final-paper figures and tables to their experimental banks, data, source files, and commands. Start there when reproducing a particular result.
 
-Use [CITATION.cff](CITATION.cff) to cite the code and data. [Third-party notices](THIRD_PARTY_NOTICES.md) credit the Crafter material used in the historical prompts.
+- [Original data](data/README.md): five controlled studies, historical comparator banks, LLM prior, and annotations.
+- [Experiment code](code/README.md): offline checks, optional policy execution, and figure generators.
+- [Revision experiments](revision/README.md): archive downloads and A/E, B, C, D, and round-three reductions.
+- [Final-revision records](revision/final/README.md): uncertainty summaries, call accounting, mechanism census, and supplementary tables.
+- [Figures](figures/README.md): the final MC20 matched comparison and three historical illustrations.
+
+## Larger evidence archives
+
+The nine ZIP archives are downloadable from [Release v1.2.0](https://github.com/Martinlee1998/self-confirming-priors/releases/tag/v1.2.0). The [revision guide](revision/README.md#download-the-evidence-archives) gives direct links and identifies which archive supports each comparison. File sizes and SHA-256 hashes are recorded in [revision/assets.json](revision/assets.json).
+
+For the final A/E and B estimates, use the **numerical-control** archives. C request-order and D timeout results use their original records. `revision/reproduce.py --suite all` runs only A/E, B, C, and D; MC20 (`--suite round3`) and the final-record checks above are separate. Policy rollouts also need the matching environment and weights; the four original controller checkpoints remain available on request.
+
+## Citation and licenses
+
+Use [CITATION.cff](CITATION.cff) to cite this repository. Original code and documentation are covered by the [MIT License](LICENSE); original research data are covered by [CC BY 4.0](DATA_LICENSE.md). Third-party material retains its own licenses; see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).

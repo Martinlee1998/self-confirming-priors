@@ -4,7 +4,8 @@ Author: Yanqi Li
 
 Run ``python code/run.py <experiment> --help`` for the original runner's
 arguments. Acquisition and evaluation require the four final checkpoints;
-merge, comparison analysis, and projection checks use retained records only.
+merge, comparison analysis, projection checks, and matched-figure use retained
+records only.
 """
 from __future__ import annotations
 
@@ -49,10 +50,16 @@ def configure_paths() -> None:
 
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("experiment", choices=tuple(RUNNERS) + ("figures",))
+    parser.add_argument("experiment", choices=tuple(RUNNERS) + ("figures", "matched-figure"))
     args = parser.parse_args(sys.argv[1:2])
     remaining = sys.argv[2:]
     configure_paths()
+    if args.experiment == "matched-figure":
+        subprocess.run(
+            [sys.executable, str(CODE / "figures_src" / "matched_comparison.py"), *remaining],
+            check=True,
+        )
+        return 0
     if args.experiment == "figures":
         if remaining:
             parser.error("figures does not take additional arguments")

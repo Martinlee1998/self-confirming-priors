@@ -4,32 +4,53 @@ The original five studies ask whether a frozen controller can produce enough evi
 
 ## Reproduce the results
 
-The Git tree contains [compact result summaries](results/), [source snapshots](code/), [final-revision records and checks](final/README.md), and an [inventory of the nine evidence archives](assets.json). The ZIPs are separate release assets, not included in Git; obtain the needed archives separately from the authors. They contain full records plus the weights and execution dependencies listed in their individual READMEs. Place them in a directory such as `../release_assets/`, next to the repository rather than inside it, or pass their actual location with `--assets-dir`.
+The [paper-to-code map](PAPER_MAP.md) identifies final-paper figures, tables, and experimental banks. The Git tree contains [compact result summaries](results/), [source snapshots](code/), [final-revision records and checks](final/README.md), and an [inventory of the nine evidence archives](assets.json). Larger records and selected weights are in [Release v1.2.0](https://github.com/Martinlee1998/self-confirming-priors/releases/tag/v1.2.0), not the Git tree. Their individual READMEs describe the contents and execution dependencies.
 
 From the repository root:
 
 ```sh
 python revision/reproduce.py --suite list
+python revision/download_assets.py
 python revision/reproduce.py --assets-dir ../release_assets --work-dir ../reproduction_revision --suite all
 ```
 
-`all` rebuilds the A/E, B, C and D results from saved records. For a single comparison, use `--suite ae`, `b`, `c`, or `d`; `round2` and `round3` cover selected earlier comparisons. Use a fresh work directory: the runner extracts each archive separately and saves a log for each command under `<suite>/logs/`. All suites run offline without training a policy, running Crafter, or contacting a language-model provider.
+The downloader fetches the four archives required by `all` into `../release_assets/` and verifies their sizes and SHA-256 hashes. Use `--dest` to choose another download directory and pass it to the reducer with `--assets-dir`. Existing files must match the manifest; the downloader does not overwrite a mismatched file.
+
+`all` rebuilds only the A/E, B, C and D results from saved records. For a single comparison, use `--suite ae`, `b`, `c`, or `d`. Use a fresh work directory: the runner extracts each archive separately and saves a log for each command under `<suite>/logs/`. The reducer runs offline without training a policy, running Crafter, or contacting a language-model provider. The downloader, unlike the reducer, needs network access.
+
+Final Figure 9 uses the separate MC20 matched-comparator bank, not the historical comparator plot:
+
+```sh
+python revision/download_assets.py --asset round3
+python revision/reproduce.py --assets-dir ../release_assets --work-dir ../reproduction_round3 --suite round3
+```
+
+`round3` rebuilds MC20 matched-comparator and natural-omission summaries. It does not rerun every round-three analysis. `round2` runs the selected offline replay supplied in that archive.
 
 For the final-paper additions already included in Git, run `python revision/final/reproduce.py`. This checks the complete call registry and recomputes supplementary Tables S1/S2, the 160-world mechanism census, and exact controller-cluster intervals. An optional NumPy mode repeats proposal/map bootstraps from saved resampling units. See the [scope and dependency details](final/README.md); the asset runner's `all` option does not include these separate final-record checks.
 
-## Which archive do I need?
+## Download the evidence archives
+
+The four archives below supply the current A/E, B, C and D reductions. For Table B.9 use the corrected numerical-control estimates, not the earlier A/E or B estimates.
 
 | Question | Evidence ZIP | What to use |
 | --- | --- | --- |
-| Does frontier evidence seeking add value after soft suggestions are treated as nonmandatory? | `Incremental_AE_numerical_control_20261120.zip` | Table B.9A: six proposals from six calls (A), then nine eligible proposals from twelve further calls (E). |
-| Which controllers recover a missing prerequisite, and what happens after the graph is frozen? | `Incremental_B_numerical_control_20261120.zip` | Table B.9B: matched controller, acquisition-budget and continuation comparisons; includes 14 neural checkpoints. |
-| Is it better to request a goal now or request its physical prerequisite first? | `Incremental_BC_native_20261120.zip` | C: paired native-start trajectories and direct-request development records. The B graph-acquisition estimates in this ZIP are historical. |
-| Does waiting for a timeout before challenging a blocked goal lead to repair? | `Incremental_D_timeout_20261120_portable.zip` | D: two timeout lengths, two reversals, matched ordinary acquisition and six frozen five-target policy exports. |
-| What changed when neural inference was held at a fixed batch width? | `Incremental_AE_native_20261120.zip` | Earlier A/E trajectories, protocol and returned proposal slots. Compare to the corrected A/E archive for the same grids. |
-| How do the acquisition rules compare on matched starts or on a branching graph? | `Round3_evidence_20261120.zip` | Matched scheduler comparisons, six individual proposals, overlapping blockers and the single-edge stone-placement intervention. |
-| Can a neural policy reach an achievement that an elicited graph blocks? | `Round2_evidence_20261119_release.zip` | Two original 22-target policy fits, teacher records, direct requests and tests of the historical mean graph. |
-| How do controller training, acquisition rules and scripted results vary across conditions? | `Extension_evidence_20261119_round2_complete.zip` | Curriculum and controller comparisons, ordinary-first challenges, individual proposals and stable-enumeration scripted rechecks. |
-| What did the first follow-ups test? | `Original_revision_evidence_Nov17.zip` | Earlier timeout and uniform-scheduler comparisons, additional acquisition streams, controller-training contrasts and historical language priors. |
+| Does frontier evidence seeking add value after soft suggestions are treated as nonmandatory? | [Incremental_AE_numerical_control_20261120.zip](https://github.com/Martinlee1998/self-confirming-priors/releases/download/v1.2.0/Incremental_AE_numerical_control_20261120.zip) | Table B.9A: six proposals from six calls (A), then nine eligible proposals from twelve further calls (E). |
+| Which controllers recover a missing prerequisite, and what happens after the graph is frozen? | [Incremental_B_numerical_control_20261120.zip](https://github.com/Martinlee1998/self-confirming-priors/releases/download/v1.2.0/Incremental_B_numerical_control_20261120.zip) | Table B.9B: matched controller, acquisition-budget and continuation comparisons; includes 14 neural checkpoints. |
+| Is it better to request a goal now or request its physical prerequisite first? | [Incremental_BC_native_20261120.zip](https://github.com/Martinlee1998/self-confirming-priors/releases/download/v1.2.0/Incremental_BC_native_20261120.zip) | C: paired native-start trajectories and direct-request development records. The B graph-acquisition estimates in this ZIP are historical. |
+| Does waiting for a timeout before challenging a blocked goal lead to repair? | [Incremental_D_timeout_20261120_portable.zip](https://github.com/Martinlee1998/self-confirming-priors/releases/download/v1.2.0/Incremental_D_timeout_20261120_portable.zip) | D: two timeout lengths, two reversals, matched ordinary acquisition and six frozen five-target policy exports. |
+
+The remaining archives supply MC20, branching and native-graph studies, training controls, and historical comparisons:
+
+| Evidence ZIP | Contents and status |
+| --- | --- |
+| [Round3_evidence_20261120.zip](https://github.com/Martinlee1998/self-confirming-priors/releases/download/v1.2.0/Round3_evidence_20261120.zip) | MC20 matched comparisons for final Figure 9, six individual proposals, overlapping blockers, and the single-edge stone-placement intervention. |
+| [Round2_evidence_20261119_release.zip](https://github.com/Martinlee1998/self-confirming-priors/releases/download/v1.2.0/Round2_evidence_20261119_release.zip) | Two original 22-target policy fits, teacher records, direct requests, and tests of the historical mean graph. |
+| [Extension_evidence_20261119_round2_complete.zip](https://github.com/Martinlee1998/self-confirming-priors/releases/download/v1.2.0/Extension_evidence_20261119_round2_complete.zip) | Curriculum and controller comparisons, ordinary-first challenges, individual proposals, and stable-enumeration scripted rechecks. |
+| [Original_revision_evidence_Nov17.zip](https://github.com/Martinlee1998/self-confirming-priors/releases/download/v1.2.0/Original_revision_evidence_Nov17.zip) | DT17/SU17 comparisons, ES17 acquisition streams, controller-training contrasts, and historical language priors. |
+| [Incremental_AE_native_20261120.zip](https://github.com/Martinlee1998/self-confirming-priors/releases/download/v1.2.0/Incremental_AE_native_20261120.zip) | Earlier A/E trajectories, protocol, and returned proposal slots. Its behavioral estimates are superseded by the numerical-control archive. |
+
+`python revision/download_assets.py --list` lists the inventory without downloading. Use `--all` to download all nine archives, or repeat `--asset <id>` to select particular entries. Downloading all nine does not expand the reducer's `--suite all` beyond A/E, B, C and D.
 
 For Table B.9 use the **numerical-control** archives. The earlier implementation could sample a different neural action when the number of rows evaluated together changed. A, E and B were repeated with inference fixed at 32 rows, using the same policies, proposals, streams and maps. The resulting estimates replace the corresponding earlier estimates; they are not independent replications. The direct-request development records, C request-order comparison and D timeout results are unchanged.
 
