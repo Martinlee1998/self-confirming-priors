@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "tag": "v1.3.0",
+  "assets": [
+    {
+      "id": "five_weights",
+      "filename": "Frozen_five_controllers.zip",
+      "bytes": 93960993,
+      "sha256": "69c03c5d1d36d0f46ed73fd0d63010a0db12b7a96f01fcd57be5057c7b953f19"
+    },
+    {
+      "id": "native_weights",
+      "filename": "Frozen_native_controllers.zip",
+      "bytes": 223511107,
+      "sha256": "9680be6602bb4aa758b88411eda764b6f452354fc0ef8a957dc80e5cc78bb455"
+    },
+    {
+      "id": "sensitivity_weights",
+      "filename": "Frozen_sensitivity_controllers.zip",
+      "bytes": 343816921,
+      "sha256": "406dcd24a3f2a25f12829389c5210b4c78253a63d83dcf4295487df35a3ef85e"
+    },
+    {
+      "id": "five_records",
+      "filename": "Five_target_records.zip",
+      "bytes": 28141836,
+      "sha256": "ef6704af256cd217763c9141359c31007ea8d004302f5a20e8d360304c106046"
+    },
+    {
+      "id": "five_platform",
+      "filename": "Five_target_platform_check.zip",
+      "bytes": 13443175,
+      "sha256": "93e806dd58aa9f23f2fa609160f915d4c5c7eb24e17c3a4ffd93558c9f3a41ac"
+    },
+    {
+      "id": "native_records",
+      "filename": "Native22_records.zip",
+      "bytes": 36297962,
+      "sha256": "e2ab5422ffcee8425d8e71c1f43bff39a18a1f90db9343f01a844f78a9fe16ac"
+    },
+    {
+      "id": "lookahead",
+      "filename": "Lookahead_records.zip",
+      "bytes": 3405867,
+      "sha256": "454d510692269d6bc257a5bde6f1db1c642162c1e6fe025c2b3a44a0e596c3a2"
+    }
+  ]
+}

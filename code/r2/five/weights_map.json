@@ -1,0 +1,46 @@
+{
+  "models": [
+    {
+      "actor": 2026081911,
+      "role": "canonical_original_PPO",
+      "original_sha256": "92ad99c0a8af59551b1fa38b0043b792c02c0b48a1ea16149f7fbe5ebc3b2426",
+      "behavior_sha256": "e65b13e40d46685139507d8e7cb5a7a1ea4d0936ce12692b17eeccfa0a53d677",
+      "tensors": 74
+    },
+    {
+      "actor": 2026081912,
+      "role": "canonical_original_PPO",
+      "original_sha256": "dd503bbe7c30a146ac98562e8721dcf9f9329a5c1960868c377c745f8f40486c",
+      "behavior_sha256": "e41f74a8516f65f011b6e669e8695ca96061345c4e375a4cb99d7316005d1301",
+      "tensors": 74
+    },
+    {
+      "actor": 2026081913,
+      "role": "canonical_original_PPO",
+      "original_sha256": "5a2c482d4efe181c053cf4fd99ace0fc2f29c80e01ef59229295843273f41b64",
+      "behavior_sha256": "4f8ce5287c49097da235e3af276cf4405d96b0a7915fc25b15f8e72748287bc4",
+      "tensors": 74
+    },
+    {
+      "actor": 2026081914,
+      "role": "canonical_original_PPO",
+      "original_sha256": "ed1bac9065e919e28e4a9c92bb52dc03213f3d2febf4987ac6714d99e0b93d92",
+      "behavior_sha256": "98fbf406dea146e4e12068a08a9ba64aab3fe154479e49e163f2fafccc5711a0",
+      "tensors": 74
+    },
+    {
+      "actor": 29001101,
+      "role": "canonical_fullmap_teacher_BC4000",
+      "original_sha256": "b7896c2e79671652d7f2ef036cf494eaebfcccf8e9556bc90a6cb574945b1217",
+      "behavior_sha256": "520dadba1c9f72a665c1bdf5f71e5ff2b6eeef09d1050e7d9e438f834bcd3832",
+      "tensors": 74
+    },
+    {
+      "actor": 29001102,
+      "role": "canonical_fullmap_teacher_BC4000",
+      "original_sha256": "0cdfab8b2bdbb047581ae301ed2c1b2964773d2ecdb3e4c2ebdd30aa9998a22a",
+      "behavior_sha256": "c52c77bcd725a9d4a56870dde971e17ff26b4368a125b882116fc076cf4d11cc",
+      "tensors": 74
+    }
+  ]
+}

@@ -1,10 +1,10 @@
-# Final paper to data and code
+# Data and code for the first revision (v1.2.0)
 
-This index uses the final manuscript's figure and table numbers. It distinguishes experimental banks from plotting filenames and gives the available offline check for each result. Commands run from the repository root; none below executes a policy or contacts an LLM provider.
+For the fixed-width experiments and the expanded graph tests, use the [v1.3.0 guide](../code/r2/README.md). This index keeps the figure and table numbering of v1.2.0. It distinguishes experimental banks from plotting filenames and gives the available offline check for each result. Commands run from the repository root; none below executes a policy or contacts an LLM provider.
 
 ## Included records and figures
 
-| Final-paper item | Bank or record | Data and source | Command and scope |
+| First revision | Bank or record | Data and source | Command and scope |
 | --- | --- | --- | --- |
 | Figure 4; Tables 3 and A.6 | Study 1; four historical controllers, streams 0/1 | [study1.tar.gz](../data/raw/study1.tar.gz), [study1.json](../data/summaries/study1.json); [original reducer](../analysis/reproduce.py), [figs_a.py](../code/figures_src/figs_a.py) | `python analysis/reproduce.py` checks the original contrasts. `python code/run.py figures` plots retained inputs. |
 | Figures 5–7; Tables 3 and B.1–B.5 | Studies 2/3; streams 0/1 | [study2.tar.gz](../data/raw/study2.tar.gz), [study3.tar.gz](../data/raw/study3.tar.gz), [summaries](../data/summaries/); [original reducer](../analysis/reproduce.py), [figure source](../code/figures_src/) | Original reducer for behavioral contrasts; `figures` for retained plots. This is not a fresh recalculation of every appendix bootstrap. |

@@ -413,8 +413,13 @@ def _final_checkpoint_model(*, checkpoint: Path, controller_seed: int, device: A
 
     import torch
 
+    if checkpoint.name == "ppo_latest.pt" and not checkpoint.exists():
+        checkpoint = checkpoint.with_name("behavior_weights.pt")
     if not checkpoint.is_file():
         raise FixedContrastError(f"final PPO checkpoint is unavailable: {checkpoint}")
+    if checkpoint.name == "behavior_weights.pt" or checkpoint.name.endswith("_behavior_weights.pt"):
+        from frozen_five import load
+        return load(checkpoint, controller_seed, device, require_ppo=True)
     payload = torch.load(checkpoint, map_location=device, weights_only=False)
     expected_steps = PPO_FINAL_ROLLOUTS * 16 * 256
     expected_optimizer_steps = PPO_FINAL_ROLLOUTS * PPO_MICROSTEPS_PER_ROLLOUT

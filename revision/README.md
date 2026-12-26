@@ -1,10 +1,12 @@
-# Revision experiments
+# First revision experiments (v1.2.0)
+
+See [the v1.3.0 guide](../code/r2/README.md) for the fixed-width replications and additional interventions.
 
 The original five studies ask whether a frozen controller can produce enough evidence to repair a reversed prerequisite. The revision tests how that answer changes with the controller’s training, the timing of a challenge, and the structure of a graph elicited from a language model. Tests of the 22-achievement graphs start from native game resets; the timeout comparison uses the five-achievement chain.
 
 ## Reproduce the results
 
-The [paper-to-code map](PAPER_MAP.md) identifies final-paper figures, tables, and experimental banks. The Git tree contains [compact result summaries](results/), [source snapshots](code/), [final-revision records and checks](final/README.md), and an [inventory of the nine evidence archives](assets.json). Larger records and selected weights are in [Release v1.2.0](https://github.com/Martinlee1998/self-confirming-priors/releases/tag/v1.2.0), not the Git tree. Their individual READMEs describe the contents and execution dependencies.
+The [paper-to-code map](PAPER_MAP.md) identifies first-revision figures, tables, and experimental banks. The Git tree contains [compact result summaries](results/), [source snapshots](code/), [final-revision records and checks](final/README.md), and an [inventory of the nine evidence archives](assets.json). Larger records and selected weights are in [Release v1.2.0](https://github.com/Martinlee1998/self-confirming-priors/releases/tag/v1.2.0), not the Git tree. Their individual READMEs describe the contents and execution dependencies.
 
 From the repository root:
 

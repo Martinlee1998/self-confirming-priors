@@ -1,7 +1,7 @@
 # Research data
 
 These records accompany *Self-Confirming Errors in LLM-Derived Priors for
-Reinforcement Learning in Open-Ended Games*. The five studies use frozen
+Reinforcement Learning in Crafter*. The five studies use frozen
 controllers in Crafter. Acquisition updates a private achievement graph;
 evaluation measures behavior after that graph has been frozen.
 

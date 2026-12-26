@@ -1,6 +1,6 @@
 # Self-confirming priors
 
-Research code and data for *Self-Confirming Errors in LLM-Derived Priors for Reinforcement Learning in Open-Ended Games*.
+Research code and data for *Self-Confirming Errors in LLM-Derived Priors for Reinforcement Learning in Crafter*.
 
 Code author: Yanqi Li.
 
@@ -30,7 +30,9 @@ python scripts/check_repository.py
 
 ## Find a result
 
-The [paper-to-code map](revision/PAPER_MAP.md) links final-paper figures and tables to their experimental banks, data, source files, and commands. Start there when reproducing a particular result.
+For the fixed-width replications, matched selectors, deeper reversals and 22-target graph interventions, start with the [rollout and analysis guide](code/r2/README.md). The original analyses below retain the results from their respective experiments.
+
+The [paper-to-code map](revision/PAPER_MAP.md) maps the original and first-revision results to their experimental banks, data, source files, and commands.
 
 - [Original data](data/README.md): five controlled studies, historical comparator banks, LLM prior, and annotations.
 - [Experiment code](code/README.md): offline checks, optional policy execution, and figure generators.
@@ -42,7 +44,9 @@ The [paper-to-code map](revision/PAPER_MAP.md) links final-paper figures and tab
 
 The nine ZIP archives are downloadable from [Release v1.2.0](https://github.com/Martinlee1998/self-confirming-priors/releases/tag/v1.2.0). The [revision guide](revision/README.md#download-the-evidence-archives) gives direct links and identifies which archive supports each comparison. File sizes and SHA-256 hashes are recorded in [revision/assets.json](revision/assets.json).
 
-For the final A/E and B estimates, use the **numerical-control** archives. C request-order and D timeout results use their original records. `revision/reproduce.py --suite all` runs only A/E, B, C, and D; MC20 (`--suite round3`) and the final-record checks above are separate. Policy rollouts also need the matching environment and weights; the four original controller checkpoints remain available on request.
+For the final A/E and B estimates, use the **numerical-control** archives. C request-order and D timeout results use their original records. `revision/reproduce.py --suite all` runs only A/E, B, C, and D; MC20 (`--suite round3`) and the final-record checks above are separate.
+
+**Frozen controllers.** [Release v1.3.0](https://github.com/Martinlee1998/self-confirming-priors/releases/tag/v1.3.0) provides compact inference weights for the six main five-target controllers, 14 native checkpoints and 22 training-sensitivity checkpoints, plus saved evaluation records. See the [loading and reproduction commands](code/r2/README.md). Training stages of the same policy are not independent replicates. The [full v1.2.0 archives](code/README.md#acquisition-and-evaluation) retain the source training and evaluation records.
 
 ## Citation and licenses
 

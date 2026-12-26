@@ -1,0 +1,2816 @@
+{
+  "criterion": "p0 <= .5 and pK > .5, both strict first-hit orders on disjoint native maps; no B20 map used for witnesses.",
+  "banks": {
+    "C_dev": {
+      "rows": 15872,
+      "files": 31,
+      "maps": 64,
+      "min_seed": 42120000,
+      "max_seed": 42120063
+    },
+    "C_timing": {
+      "rows": 11264,
+      "files": 20,
+      "maps": 128,
+      "min_seed": 42210000,
+      "max_seed": 42210127
+    },
+    "NT": {
+      "rows": 2368,
+      "files": 8,
+      "maps": 72,
+      "min_seed": 41103000,
+      "max_seed": 41320015
+    },
+    "formal_A": {
+      "rows": 75264,
+      "files": 448,
+      "maps": 384,
+      "min_seed": 42010000,
+      "max_seed": 42013127
+    },
+    "formal_E": {
+      "rows": 16128,
+      "files": 188,
+      "maps": 192,
+      "min_seed": 42410000,
+      "max_seed": 42411127
+    }
+  },
+  "records": [
+    {
+      "actor": "enriched_42110001",
+      "stream": 0,
+      "arm": "N_paired",
+      "cut": 16,
+      "initial_active": 34,
+      "initial_inactive": 428,
+      "final_active": 34,
+      "activated": [],
+      "lost": [],
+      "drop_edges": []
+    },
+    {
+      "actor": "enriched_42110001",
+      "stream": 0,
+      "arm": "N_paired",
+      "cut": 64,
+      "initial_active": 34,
+      "initial_inactive": 428,
+      "final_active": 42,
+      "activated": [
+        [
+          "collect_stone",
+          "place_stone"
+        ],
+        [
+          "collect_wood",
+          "collect_stone"
+        ],
+        [
+          "collect_wood",
+          "place_stone"
+        ],
+        [
+          "make_wood_pickaxe",
+          "place_stone"
+        ],
+        [
+          "place_table",
+          "collect_stone"
+        ],
+        [
+          "place_table",
+          "place_stone"
+        ],
+        [
+          "wake_up",
+          "collect_sapling"
+        ],
+        [
+          "wake_up",
+          "place_plant"
+        ]
+      ],
+      "lost": [],
+      "drop_edges": [
+        [
+          "wake_up",
+          "collect_sapling"
+        ],
+        [
+          "wake_up",
+          "place_plant"
+        ]
+      ]
+    },
+    {
+      "actor": "enriched_42110001",
+      "stream": 0,
+      "arm": "ES_paired",
+      "cut": 16,
+      "initial_active": 34,
+      "initial_inactive": 428,
+      "final_active": 36,
+      "activated": [
+        [
+          "collect_wood",
+          "collect_stone"
+        ],
+        [
+          "place_table",
+          "collect_stone"
+        ]
+      ],
+      "lost": [],
+      "drop_edges": []
+    },
+    {
+      "actor": "enriched_42110001",
+      "stream": 0,
+      "arm": "ES_paired",
+      "cut": 64,
+      "initial_active": 34,
+      "initial_inactive": 428,
+      "final_active": 44,
+      "activated": [
+        [
+          "collect_sapling",
+          "collect_stone"
+        ],
+        [
+          "collect_sapling",
+          "collect_wood"
+        ],
+        [
+          "collect_sapling",
+          "make_wood_pickaxe"
+        ],
+        [
+          "collect_sapling",
+          "place_table"
+        ],
+        [
+          "collect_wood",
+          "collect_stone"
+        ],
+        [
+          "place_plant",
+          "collect_stone"
+        ],
+        [
+          "place_plant",
+          "collect_wood"
+        ],
+        [
+          "place_plant",
+          "make_wood_pickaxe"
+        ],
+        [
+          "place_plant",
+          "place_table"
+        ],
+        [
+          "place_table",
+          "collect_stone"
+        ]
+      ],
+      "lost": [],
+      "drop_edges": [
+        [
+          "collect_sapling",
+          "collect_stone"
+        ],
+        [
+          "collect_sapling",
+          "collect_wood"
+        ],
+        [
+          "collect_sapling",
+          "make_wood_pickaxe"
+        ],
+        [
+          "collect_sapling",
+          "place_table"
+        ],
+        [
+          "place_plant",
+          "collect_stone"
+        ],
+        [
+          "place_plant",
+          "collect_wood"
+        ],
+        [
+          "place_plant",
+          "make_wood_pickaxe"
+        ],
+        [
+          "place_plant",
+          "place_table"
+        ]
+      ]
+    },
+    {
+      "actor": "enriched_42110001",
+      "stream": 1,
+      "arm": "N_paired",
+      "cut": 16,
+      "initial_active": 34,
+      "initial_inactive": 428,
+      "final_active": 34,
+      "activated": [],
+      "lost": [],
+      "drop_edges": []
+    },
+    {
+      "actor": "enriched_42110001",
+      "stream": 1,
+      "arm": "N_paired",
+      "cut": 64,
+      "initial_active": 34,
+      "initial_inactive": 428,
+      "final_active": 40,
+      "activated": [
+        [
+          "collect_stone",
+          "place_stone"
+        ],
+        [
+          "collect_wood",
+          "collect_stone"
+        ],
+        [
+          "collect_wood",
+          "place_stone"
+        ],
+        [
+          "make_wood_pickaxe",
+          "place_stone"
+        ],
+        [
+          "place_table",
+          "collect_stone"
+        ],
+        [
+          "place_table",
+          "place_stone"
+        ]
+      ],
+      "lost": [],
+      "drop_edges": []
+    },
+    {
+      "actor": "enriched_42110001",
+      "stream": 1,
+      "arm": "ES_paired",
+      "cut": 16,
+      "initial_active": 34,
+      "initial_inactive": 428,
+      "final_active": 36,
+      "activated": [
+        [
+          "collect_wood",
+          "collect_stone"
+        ],
+        [
+          "place_table",
+          "collect_stone"
+        ]
+      ],
+      "lost": [],
+      "drop_edges": []
+    },
+    {
+      "actor": "enriched_42110001",
+      "stream": 1,
+      "arm": "ES_paired",
+      "cut": 64,
+      "initial_active": 34,
+      "initial_inactive": 428,
+      "final_active": 44,
+      "activated": [
+        [
+          "collect_sapling",
+          "collect_stone"
+        ],
+        [
+          "collect_sapling",
+          "collect_wood"
+        ],
+        [
+          "collect_sapling",
+          "make_wood_pickaxe"
+        ],
+        [
+          "collect_sapling",
+          "place_table"
+        ],
+        [
+          "collect_wood",
+          "collect_stone"
+        ],
+        [
+          "place_plant",
+          "collect_stone"
+        ],
+        [
+          "place_plant",
+          "collect_wood"
+        ],
+        [
+          "place_plant",
+          "make_wood_pickaxe"
+        ],
+        [
+          "place_plant",
+          "place_table"
+        ],
+        [
+          "place_table",
+          "collect_stone"
+        ]
+      ],
+      "lost": [],
+      "drop_edges": [
+        [
+          "collect_sapling",
+          "collect_stone"
+        ],
+        [
+          "collect_sapling",
+          "collect_wood"
+        ],
+        [
+          "collect_sapling",
+          "make_wood_pickaxe"
+        ],
+        [
+          "collect_sapling",
+          "place_table"
+        ],
+        [
+          "place_plant",
+          "collect_stone"
+        ],
+        [
+          "place_plant",
+          "collect_wood"
+        ],
+        [
+          "place_plant",
+          "make_wood_pickaxe"
+        ],
+        [
+          "place_plant",
+          "place_table"
+        ]
+      ]
+    },
+    {
+      "actor": "enriched_42110001",
+      "stream": 2,
+      "arm": "N_paired",
+      "cut": 16,
+      "initial_active": 34,
+      "initial_inactive": 428,
+      "final_active": 34,
+      "activated": [],
+      "lost": [],
+      "drop_edges": []
+    },
+    {
+      "actor": "enriched_42110001",
+      "stream": 2,
+      "arm": "N_paired",
+      "cut": 64,
+      "initial_active": 34,
+      "initial_inactive": 428,
+      "final_active": 42,
+      "activated": [
+        [
+          "collect_stone",
+          "place_stone"
+        ],
+        [
+          "collect_wood",
+          "collect_stone"
+        ],
+        [
+          "collect_wood",
+          "place_stone"
+        ],
+        [
+          "make_wood_pickaxe",
+          "place_stone"
+        ],
+        [
+          "place_table",
+          "collect_stone"
+        ],
+        [
+          "place_table",
+          "place_stone"
+        ],
+        [
+          "wake_up",
+          "collect_wood"
+        ],
+        [
+          "wake_up",
+          "place_plant"
+        ]
+      ],
+      "lost": [],
+      "drop_edges": [
+        [
+          "wake_up",
+          "collect_wood"
+        ],
+        [
+          "wake_up",
+          "place_plant"
+        ]
+      ]
+    },
+    {
+      "actor": "enriched_42110001",
+      "stream": 2,
+      "arm": "ES_paired",
+      "cut": 16,
+      "initial_active": 34,
+      "initial_inactive": 428,
+      "final_active": 36,
+      "activated": [
+        [
+          "collect_wood",
+          "collect_stone"
+        ],
+        [
+          "place_table",
+          "collect_stone"
+        ]
+      ],
+      "lost": [],
+      "drop_edges": []
+    },
+    {
+      "actor": "enriched_42110001",
+      "stream": 2,
+      "arm": "ES_paired",
+      "cut": 64,
+      "initial_active": 34,
+      "initial_inactive": 428,
+      "final_active": 50,
+      "activated": [
+        [
+          "collect_sapling",
+          "collect_drink"
+        ],
+        [
+          "collect_sapling",
+          "collect_stone"
+        ],
+        [
+          "collect_sapling",
+          "collect_wood"
+        ],
+        [
+          "collect_sapling",
+          "make_wood_pickaxe"
+        ],
+        [
+          "collect_sapling",
+          "place_table"
+        ],
+        [
+          "collect_stone",
+          "place_stone"
+        ],
+        [
+          "collect_wood",
+          "collect_stone"
+        ],
+        [
+          "collect_wood",
+          "place_stone"
+        ],
+        [
+          "make_wood_pickaxe",
+          "place_stone"
+        ],
+        [
+          "place_plant",
+          "collect_drink"
+        ],
+        [
+          "place_plant",
+          "collect_stone"
+        ],
+        [
+          "place_plant",
+          "collect_wood"
+        ],
+        [
+          "place_plant",
+          "make_wood_pickaxe"
+        ],
+        [
+          "place_plant",
+          "place_table"
+        ],
+        [
+          "place_table",
+          "collect_stone"
+        ],
+        [
+          "place_table",
+          "place_stone"
+        ]
+      ],
+      "lost": [],
+      "drop_edges": [
+        [
+          "collect_sapling",
+          "collect_drink"
+        ],
+        [
+          "collect_sapling",
+          "collect_stone"
+        ],
+        [
+          "collect_sapling",
+          "collect_wood"
+        ],
+        [
+          "collect_sapling",
+          "make_wood_pickaxe"
+        ],
+        [
+          "collect_sapling",
+          "place_table"
+        ],
+        [
+          "place_plant",
+          "collect_drink"
+        ],
+        [
+          "place_plant",
+          "collect_stone"
+        ],
+        [
+          "place_plant",
+          "collect_wood"
+        ],
+        [
+          "place_plant",
+          "make_wood_pickaxe"
+        ],
+        [
+          "place_plant",
+          "place_table"
+        ]
+      ]
+    },
+    {
+      "actor": "enriched_42110001",
+      "stream": 3,
+      "arm": "N_paired",
+      "cut": 16,
+      "initial_active": 34,
+      "initial_inactive": 428,
+      "final_active": 35,
+      "activated": [
+        [
+          "collect_sapling",
+          "eat_plant"
+        ]
+      ],
+      "lost": [],
+      "drop_edges": []
+    },
+    {
+      "actor": "enriched_42110001",
+      "stream": 3,
+      "arm": "N_paired",
+      "cut": 64,
+      "initial_active": 34,
+      "initial_inactive": 428,
+      "final_active": 41,
+      "activated": [
+        [
+          "collect_sapling",
+          "eat_plant"
+        ],
+        [
+          "collect_stone",
+          "place_stone"
+        ],
+        [
+          "collect_wood",
+          "collect_stone"
+        ],
+        [
+          "collect_wood",
+          "place_stone"
+        ],
+        [
+          "make_wood_pickaxe",
+          "place_stone"
+        ],
+        [
+          "place_table",
+          "collect_stone"
+        ],
+        [
+          "place_table",
+          "place_stone"
+        ]
+      ],
+      "lost": [],
+      "drop_edges": []
+    },
+    {
+      "actor": "enriched_42110001",
+      "stream": 3,
+      "arm": "ES_paired",
+      "cut": 16,
+      "initial_active": 34,
+      "initial_inactive": 428,
+      "final_active": 35,
+      "activated": [
+        [
+          "collect_sapling",
+          "eat_plant"
+        ]
+      ],
+      "lost": [],
+      "drop_edges": []
+    },
+    {
+      "actor": "enriched_42110001",
+      "stream": 3,
+      "arm": "ES_paired",
+      "cut": 64,
+      "initial_active": 34,
+      "initial_inactive": 428,
+      "final_active": 45,
+      "activated": [
+        [
+          "collect_sapling",
+          "collect_stone"
+        ],
+        [
+          "collect_sapling",
+          "collect_wood"
+        ],
+        [
+          "collect_sapling",
+          "eat_plant"
+        ],
+        [
+          "collect_sapling",
+          "make_wood_pickaxe"
+        ],
+        [
+          "collect_sapling",
+          "place_table"
+        ],
+        [
+          "collect_wood",
+          "collect_stone"
+        ],
+        [
+          "place_plant",
+          "collect_stone"
+        ],
+        [
+          "place_plant",
+          "collect_wood"
+        ],
+        [
+          "place_plant",
+          "make_wood_pickaxe"
+        ],
+        [
+          "place_plant",
+          "place_table"
+        ],
+        [
+          "place_table",
+          "collect_stone"
+        ]
+      ],
+      "lost": [],
+      "drop_edges": [
+        [
+          "collect_sapling",
+          "collect_stone"
+        ],
+        [
+          "collect_sapling",
+          "collect_wood"
+        ],
+        [
+          "collect_sapling",
+          "make_wood_pickaxe"
+        ],
+        [
+          "collect_sapling",
+          "place_table"
+        ],
+        [
+          "place_plant",
+          "collect_stone"
+        ],
+        [
+          "place_plant",
+          "collect_wood"
+        ],
+        [
+          "place_plant",
+          "make_wood_pickaxe"
+        ],
+        [
+          "place_plant",
+          "place_table"
+        ]
+      ]
+    },
+    {
+      "actor": "enriched_42110002",
+      "stream": 0,
+      "arm": "N_paired",
+      "cut": 16,
+      "initial_active": 34,
+      "initial_inactive": 428,
+      "final_active": 34,
+      "activated": [],
+      "lost": [],
+      "drop_edges": []
+    },
+    {
+      "actor": "enriched_42110002",
+      "stream": 0,
+      "arm": "N_paired",
+      "cut": 64,
+      "initial_active": 34,
+      "initial_inactive": 428,
+      "final_active": 43,
+      "activated": [
+        [
+          "collect_stone",
+          "place_stone"
+        ],
+        [
+          "collect_wood",
+          "collect_sapling"
+        ],
+        [
+          "collect_wood",
+          "collect_stone"
+        ],
+        [
+          "collect_wood",
+          "place_stone"
+        ],
+        [
+          "make_wood_pickaxe",
+          "place_stone"
+        ],
+        [
+          "place_table",
+          "collect_stone"
+        ],
+        [
+          "place_table",
+          "place_stone"
+        ],
+        [
+          "wake_up",
+          "collect_sapling"
+        ],
+        [
+          "wake_up",
+          "place_plant"
+        ]
+      ],
+      "lost": [],
+      "drop_edges": [
+        [
+          "collect_wood",
+          "collect_sapling"
+        ],
+        [
+          "wake_up",
+          "collect_sapling"
+        ],
+        [
+          "wake_up",
+          "place_plant"
+        ]
+      ]
+    },
+    {
+      "actor": "enriched_42110002",
+      "stream": 0,
+      "arm": "ES_paired",
+      "cut": 16,
+      "initial_active": 34,
+      "initial_inactive": 428,
+      "final_active": 34,
+      "activated": [],
+      "lost": [],
+      "drop_edges": []
+    },
+    {
+      "actor": "enriched_42110002",
+      "stream": 0,
+      "arm": "ES_paired",
+      "cut": 64,
+      "initial_active": 34,
+      "initial_inactive": 428,
+      "final_active": 44,
+      "activated": [
+        [
+          "collect_sapling",
+          "collect_stone"
+        ],
+        [
+          "collect_sapling",
+          "collect_wood"
+        ],
+        [
+          "collect_sapling",
+          "make_wood_pickaxe"
+        ],
+        [
+          "collect_sapling",
+          "place_table"
+        ],
+        [
+          "collect_wood",
+          "collect_stone"
+        ],
+        [
+          "place_plant",
+          "collect_stone"
+        ],
+        [
+          "place_plant",
+          "collect_wood"
+        ],
+        [
+          "place_plant",
+          "make_wood_pickaxe"
+        ],
+        [
+          "place_plant",
+          "place_table"
+        ],
+        [
+          "place_table",
+          "collect_stone"
+        ]
+      ],
+      "lost": [],
+      "drop_edges": [
+        [
+          "collect_sapling",
+          "collect_stone"
+        ],
+        [
+          "collect_sapling",
+          "collect_wood"
+        ],
+        [
+          "collect_sapling",
+          "make_wood_pickaxe"
+        ],
+        [
+          "collect_sapling",
+          "place_table"
+        ],
+        [
+          "place_plant",
+          "collect_stone"
+        ],
+        [
+          "place_plant",
+          "collect_wood"
+        ],
+        [
+          "place_plant",
+          "make_wood_pickaxe"
+        ],
+        [
+          "place_plant",
+          "place_table"
+        ]
+      ]
+    },
+    {
+      "actor": "enriched_42110002",
+      "stream": 1,
+      "arm": "N_paired",
+      "cut": 16,
+      "initial_active": 34,
+      "initial_inactive": 428,
+      "final_active": 34,
+      "activated": [],
+      "lost": [],
+      "drop_edges": []
+    },
+    {
+      "actor": "enriched_42110002",
+      "stream": 1,
+      "arm": "N_paired",
+      "cut": 64,
+      "initial_active": 34,
+      "initial_inactive": 428,
+      "final_active": 41,
+      "activated": [
+        [
+          "collect_stone",
+          "place_stone"
+        ],
+        [
+          "collect_wood",
+          "collect_drink"
+        ],
+        [
+          "collect_wood",
+          "collect_stone"
+        ],
+        [
+          "collect_wood",
+          "place_stone"
+        ],
+        [
+          "make_wood_pickaxe",
+          "place_stone"
+        ],
+        [
+          "place_table",
+          "collect_stone"
+        ],
+        [
+          "place_table",
+          "place_stone"
+        ]
+      ],
+      "lost": [],
+      "drop_edges": [
+        [
+          "collect_wood",
+          "collect_drink"
+        ]
+      ]
+    },
+    {
+      "actor": "enriched_42110002",
+      "stream": 1,
+      "arm": "ES_paired",
+      "cut": 16,
+      "initial_active": 34,
+      "initial_inactive": 428,
+      "final_active": 36,
+      "activated": [
+        [
+          "collect_wood",
+          "collect_stone"
+        ],
+        [
+          "place_table",
+          "collect_stone"
+        ]
+      ],
+      "lost": [],
+      "drop_edges": []
+    },
+    {
+      "actor": "enriched_42110002",
+      "stream": 1,
+      "arm": "ES_paired",
+      "cut": 64,
+      "initial_active": 34,
+      "initial_inactive": 428,
+      "final_active": 48,
+      "activated": [
+        [
+          "collect_sapling",
+          "collect_stone"
+        ],
+        [
+          "collect_sapling",
+          "collect_wood"
+        ],
+        [
+          "collect_sapling",
+          "make_wood_pickaxe"
+        ],
+        [
+          "collect_sapling",
+          "place_table"
+        ],
+        [
+          "collect_stone",
+          "place_stone"
+        ],
+        [
+          "collect_wood",
+          "collect_stone"
+        ],
+        [
+          "collect_wood",
+          "place_stone"
+        ],
+        [
+          "make_wood_pickaxe",
+          "place_stone"
+        ],
+        [
+          "place_plant",
+          "collect_stone"
+        ],
+        [
+          "place_plant",
+          "collect_wood"
+        ],
+        [
+          "place_plant",
+          "make_wood_pickaxe"
+        ],
+        [
+          "place_plant",
+          "place_table"
+        ],
+        [
+          "place_table",
+          "collect_stone"
+        ],
+        [
+          "place_table",
+          "place_stone"
+        ]
+      ],
+      "lost": [],
+      "drop_edges": [
+        [
+          "collect_sapling",
+          "collect_stone"
+        ],
+        [
+          "collect_sapling",
+          "collect_wood"
+        ],
+        [
+          "collect_sapling",
+          "make_wood_pickaxe"
+        ],
+        [
+          "collect_sapling",
+          "place_table"
+        ],
+        [
+          "place_plant",
+          "collect_stone"
+        ],
+        [
+          "place_plant",
+          "collect_wood"
+        ],
+        [
+          "place_plant",
+          "make_wood_pickaxe"
+        ],
+        [
+          "place_plant",
+          "place_table"
+        ]
+      ]
+    },
+    {
+      "actor": "enriched_42110002",
+      "stream": 2,
+      "arm": "N_paired",
+      "cut": 16,
+      "initial_active": 34,
+      "initial_inactive": 428,
+      "final_active": 34,
+      "activated": [],
+      "lost": [],
+      "drop_edges": []
+    },
+    {
+      "actor": "enriched_42110002",
+      "stream": 2,
+      "arm": "N_paired",
+      "cut": 64,
+      "initial_active": 34,
+      "initial_inactive": 428,
+      "final_active": 41,
+      "activated": [
+        [
+          "collect_stone",
+          "place_stone"
+        ],
+        [
+          "collect_wood",
+          "collect_stone"
+        ],
+        [
+          "collect_wood",
+          "place_stone"
+        ],
+        [
+          "make_wood_pickaxe",
+          "place_stone"
+        ],
+        [
+          "place_table",
+          "collect_stone"
+        ],
+        [
+          "place_table",
+          "place_stone"
+        ],
+        [
+          "wake_up",
+          "place_plant"
+        ]
+      ],
+      "lost": [],
+      "drop_edges": [
+        [
+          "wake_up",
+          "place_plant"
+        ]
+      ]
+    },
+    {
+      "actor": "enriched_42110002",
+      "stream": 2,
+      "arm": "ES_paired",
+      "cut": 16,
+      "initial_active": 34,
+      "initial_inactive": 428,
+      "final_active": 36,
+      "activated": [
+        [
+          "collect_wood",
+          "collect_stone"
+        ],
+        [
+          "place_table",
+          "collect_stone"
+        ]
+      ],
+      "lost": [],
+      "drop_edges": []
+    },
+    {
+      "actor": "enriched_42110002",
+      "stream": 2,
+      "arm": "ES_paired",
+      "cut": 64,
+      "initial_active": 34,
+      "initial_inactive": 428,
+      "final_active": 48,
+      "activated": [
+        [
+          "collect_sapling",
+          "collect_stone"
+        ],
+        [
+          "collect_sapling",
+          "collect_wood"
+        ],
+        [
+          "collect_sapling",
+          "make_wood_pickaxe"
+        ],
+        [
+          "collect_sapling",
+          "place_table"
+        ],
+        [
+          "collect_stone",
+          "place_stone"
+        ],
+        [
+          "collect_wood",
+          "collect_stone"
+        ],
+        [
+          "collect_wood",
+          "place_stone"
+        ],
+        [
+          "make_wood_pickaxe",
+          "place_stone"
+        ],
+        [
+          "place_plant",
+          "collect_stone"
+        ],
+        [
+          "place_plant",
+          "collect_wood"
+        ],
+        [
+          "place_plant",
+          "make_wood_pickaxe"
+        ],
+        [
+          "place_plant",
+          "place_table"
+        ],
+        [
+          "place_table",
+          "collect_stone"
+        ],
+        [
+          "place_table",
+          "place_stone"
+        ]
+      ],
+      "lost": [],
+      "drop_edges": [
+        [
+          "collect_sapling",
+          "collect_stone"
+        ],
+        [
+          "collect_sapling",
+          "collect_wood"
+        ],
+        [
+          "collect_sapling",
+          "make_wood_pickaxe"
+        ],
+        [
+          "collect_sapling",
+          "place_table"
+        ],
+        [
+          "place_plant",
+          "collect_stone"
+        ],
+        [
+          "place_plant",
+          "collect_wood"
+        ],
+        [
+          "place_plant",
+          "make_wood_pickaxe"
+        ],
+        [
+          "place_plant",
+          "place_table"
+        ]
+      ]
+    },
+    {
+      "actor": "enriched_42110002",
+      "stream": 3,
+      "arm": "N_paired",
+      "cut": 16,
+      "initial_active": 34,
+      "initial_inactive": 428,
+      "final_active": 34,
+      "activated": [],
+      "lost": [],
+      "drop_edges": []
+    },
+    {
+      "actor": "enriched_42110002",
+      "stream": 3,
+      "arm": "N_paired",
+      "cut": 64,
+      "initial_active": 34,
+      "initial_inactive": 428,
+      "final_active": 40,
+      "activated": [
+        [
+          "collect_stone",
+          "place_stone"
+        ],
+        [
+          "collect_wood",
+          "collect_stone"
+        ],
+        [
+          "collect_wood",
+          "place_stone"
+        ],
+        [
+          "make_wood_pickaxe",
+          "place_stone"
+        ],
+        [
+          "place_table",
+          "collect_stone"
+        ],
+        [
+          "place_table",
+          "place_stone"
+        ]
+      ],
+      "lost": [],
+      "drop_edges": []
+    },
+    {
+      "actor": "enriched_42110002",
+      "stream": 3,
+      "arm": "ES_paired",
+      "cut": 16,
+      "initial_active": 34,
+      "initial_inactive": 428,
+      "final_active": 34,
+      "activated": [],
+      "lost": [],
+      "drop_edges": []
+    },
+    {
+      "actor": "enriched_42110002",
+      "stream": 3,
+      "arm": "ES_paired",
+      "cut": 64,
+      "initial_active": 34,
+      "initial_inactive": 428,
+      "final_active": 44,
+      "activated": [
+        [
+          "collect_sapling",
+          "collect_stone"
+        ],
+        [
+          "collect_sapling",
+          "collect_wood"
+        ],
+        [
+          "collect_sapling",
+          "make_wood_pickaxe"
+        ],
+        [
+          "collect_sapling",
+          "place_table"
+        ],
+        [
+          "collect_wood",
+          "collect_stone"
+        ],
+        [
+          "place_plant",
+          "collect_stone"
+        ],
+        [
+          "place_plant",
+          "collect_wood"
+        ],
+        [
+          "place_plant",
+          "make_wood_pickaxe"
+        ],
+        [
+          "place_plant",
+          "place_table"
+        ],
+        [
+          "place_table",
+          "collect_stone"
+        ]
+      ],
+      "lost": [],
+      "drop_edges": [
+        [
+          "collect_sapling",
+          "collect_stone"
+        ],
+        [
+          "collect_sapling",
+          "collect_wood"
+        ],
+        [
+          "collect_sapling",
+          "make_wood_pickaxe"
+        ],
+        [
+          "collect_sapling",
+          "place_table"
+        ],
+        [
+          "place_plant",
+          "collect_stone"
+        ],
+        [
+          "place_plant",
+          "collect_wood"
+        ],
+        [
+          "place_plant",
+          "make_wood_pickaxe"
+        ],
+        [
+          "place_plant",
+          "place_table"
+        ]
+      ]
+    },
+    {
+      "actor": "enriched_42110003",
+      "stream": 0,
+      "arm": "N_paired",
+      "cut": 16,
+      "initial_active": 34,
+      "initial_inactive": 428,
+      "final_active": 34,
+      "activated": [],
+      "lost": [],
+      "drop_edges": []
+    },
+    {
+      "actor": "enriched_42110003",
+      "stream": 0,
+      "arm": "N_paired",
+      "cut": 64,
+      "initial_active": 34,
+      "initial_inactive": 428,
+      "final_active": 40,
+      "activated": [
+        [
+          "collect_stone",
+          "place_stone"
+        ],
+        [
+          "collect_wood",
+          "collect_stone"
+        ],
+        [
+          "collect_wood",
+          "place_stone"
+        ],
+        [
+          "make_wood_pickaxe",
+          "place_stone"
+        ],
+        [
+          "place_table",
+          "collect_stone"
+        ],
+        [
+          "place_table",
+          "place_stone"
+        ]
+      ],
+      "lost": [],
+      "drop_edges": []
+    },
+    {
+      "actor": "enriched_42110003",
+      "stream": 0,
+      "arm": "ES_paired",
+      "cut": 16,
+      "initial_active": 34,
+      "initial_inactive": 428,
+      "final_active": 36,
+      "activated": [
+        [
+          "collect_wood",
+          "collect_stone"
+        ],
+        [
+          "place_table",
+          "collect_stone"
+        ]
+      ],
+      "lost": [],
+      "drop_edges": []
+    },
+    {
+      "actor": "enriched_42110003",
+      "stream": 0,
+      "arm": "ES_paired",
+      "cut": 64,
+      "initial_active": 34,
+      "initial_inactive": 428,
+      "final_active": 46,
+      "activated": [
+        [
+          "collect_sapling",
+          "collect_stone"
+        ],
+        [
+          "collect_sapling",
+          "collect_wood"
+        ],
+        [
+          "collect_sapling",
+          "make_wood_pickaxe"
+        ],
+        [
+          "collect_sapling",
+          "place_table"
+        ],
+        [
+          "collect_wood",
+          "collect_coal"
+        ],
+        [
+          "collect_wood",
+          "collect_stone"
+        ],
+        [
+          "place_plant",
+          "collect_stone"
+        ],
+        [
+          "place_plant",
+          "collect_wood"
+        ],
+        [
+          "place_plant",
+          "make_wood_pickaxe"
+        ],
+        [
+          "place_plant",
+          "place_table"
+        ],
+        [
+          "place_table",
+          "collect_coal"
+        ],
+        [
+          "place_table",
+          "collect_stone"
+        ]
+      ],
+      "lost": [],
+      "drop_edges": [
+        [
+          "collect_sapling",
+          "collect_stone"
+        ],
+        [
+          "collect_sapling",
+          "collect_wood"
+        ],
+        [
+          "collect_sapling",
+          "make_wood_pickaxe"
+        ],
+        [
+          "collect_sapling",
+          "place_table"
+        ],
+        [
+          "place_plant",
+          "collect_stone"
+        ],
+        [
+          "place_plant",
+          "collect_wood"
+        ],
+        [
+          "place_plant",
+          "make_wood_pickaxe"
+        ],
+        [
+          "place_plant",
+          "place_table"
+        ]
+      ]
+    },
+    {
+      "actor": "enriched_42110003",
+      "stream": 1,
+      "arm": "N_paired",
+      "cut": 16,
+      "initial_active": 34,
+      "initial_inactive": 428,
+      "final_active": 34,
+      "activated": [],
+      "lost": [],
+      "drop_edges": []
+    },
+    {
+      "actor": "enriched_42110003",
+      "stream": 1,
+      "arm": "N_paired",
+      "cut": 64,
+      "initial_active": 34,
+      "initial_inactive": 428,
+      "final_active": 40,
+      "activated": [
+        [
+          "collect_stone",
+          "place_stone"
+        ],
+        [
+          "collect_wood",
+          "collect_stone"
+        ],
+        [
+          "collect_wood",
+          "place_stone"
+        ],
+        [
+          "make_wood_pickaxe",
+          "place_stone"
+        ],
+        [
+          "place_table",
+          "collect_stone"
+        ],
+        [
+          "place_table",
+          "place_stone"
+        ]
+      ],
+      "lost": [],
+      "drop_edges": []
+    },
+    {
+      "actor": "enriched_42110003",
+      "stream": 1,
+      "arm": "ES_paired",
+      "cut": 16,
+      "initial_active": 34,
+      "initial_inactive": 428,
+      "final_active": 36,
+      "activated": [
+        [
+          "collect_wood",
+          "collect_stone"
+        ],
+        [
+          "place_table",
+          "collect_stone"
+        ]
+      ],
+      "lost": [],
+      "drop_edges": []
+    },
+    {
+      "actor": "enriched_42110003",
+      "stream": 1,
+      "arm": "ES_paired",
+      "cut": 64,
+      "initial_active": 34,
+      "initial_inactive": 428,
+      "final_active": 46,
+      "activated": [
+        [
+          "collect_sapling",
+          "collect_stone"
+        ],
+        [
+          "collect_sapling",
+          "collect_wood"
+        ],
+        [
+          "collect_sapling",
+          "make_wood_pickaxe"
+        ],
+        [
+          "collect_sapling",
+          "place_table"
+        ],
+        [
+          "collect_wood",
+          "collect_coal"
+        ],
+        [
+          "collect_wood",
+          "collect_stone"
+        ],
+        [
+          "place_plant",
+          "collect_stone"
+        ],
+        [
+          "place_plant",
+          "collect_wood"
+        ],
+        [
+          "place_plant",
+          "make_wood_pickaxe"
+        ],
+        [
+          "place_plant",
+          "place_table"
+        ],
+        [
+          "place_table",
+          "collect_coal"
+        ],
+        [
+          "place_table",
+          "collect_stone"
+        ]
+      ],
+      "lost": [],
+      "drop_edges": [
+        [
+          "collect_sapling",
+          "collect_stone"
+        ],
+        [
+          "collect_sapling",
+          "collect_wood"
+        ],
+        [
+          "collect_sapling",
+          "make_wood_pickaxe"
+        ],
+        [
+          "collect_sapling",
+          "place_table"
+        ],
+        [
+          "place_plant",
+          "collect_stone"
+        ],
+        [
+          "place_plant",
+          "collect_wood"
+        ],
+        [
+          "place_plant",
+          "make_wood_pickaxe"
+        ],
+        [
+          "place_plant",
+          "place_table"
+        ]
+      ]
+    },
+    {
+      "actor": "enriched_42110003",
+      "stream": 2,
+      "arm": "N_paired",
+      "cut": 16,
+      "initial_active": 34,
+      "initial_inactive": 428,
+      "final_active": 34,
+      "activated": [],
+      "lost": [],
+      "drop_edges": []
+    },
+    {
+      "actor": "enriched_42110003",
+      "stream": 2,
+      "arm": "N_paired",
+      "cut": 64,
+      "initial_active": 34,
+      "initial_inactive": 428,
+      "final_active": 41,
+      "activated": [
+        [
+          "collect_stone",
+          "place_stone"
+        ],
+        [
+          "collect_wood",
+          "collect_stone"
+        ],
+        [
+          "collect_wood",
+          "place_stone"
+        ],
+        [
+          "make_wood_pickaxe",
+          "place_stone"
+        ],
+        [
+          "place_table",
+          "collect_stone"
+        ],
+        [
+          "place_table",
+          "place_stone"
+        ],
+        [
+          "wake_up",
+          "place_plant"
+        ]
+      ],
+      "lost": [],
+      "drop_edges": [
+        [
+          "wake_up",
+          "place_plant"
+        ]
+      ]
+    },
+    {
+      "actor": "enriched_42110003",
+      "stream": 2,
+      "arm": "ES_paired",
+      "cut": 16,
+      "initial_active": 34,
+      "initial_inactive": 428,
+      "final_active": 36,
+      "activated": [
+        [
+          "collect_wood",
+          "collect_stone"
+        ],
+        [
+          "place_table",
+          "collect_stone"
+        ]
+      ],
+      "lost": [],
+      "drop_edges": []
+    },
+    {
+      "actor": "enriched_42110003",
+      "stream": 2,
+      "arm": "ES_paired",
+      "cut": 64,
+      "initial_active": 34,
+      "initial_inactive": 428,
+      "final_active": 44,
+      "activated": [
+        [
+          "collect_sapling",
+          "collect_stone"
+        ],
+        [
+          "collect_sapling",
+          "make_wood_pickaxe"
+        ],
+        [
+          "collect_stone",
+          "place_stone"
+        ],
+        [
+          "collect_wood",
+          "collect_stone"
+        ],
+        [
+          "collect_wood",
+          "place_stone"
+        ],
+        [
+          "make_wood_pickaxe",
+          "place_stone"
+        ],
+        [
+          "place_plant",
+          "collect_stone"
+        ],
+        [
+          "place_plant",
+          "make_wood_pickaxe"
+        ],
+        [
+          "place_table",
+          "collect_stone"
+        ],
+        [
+          "place_table",
+          "place_stone"
+        ]
+      ],
+      "lost": [],
+      "drop_edges": [
+        [
+          "collect_sapling",
+          "collect_stone"
+        ],
+        [
+          "collect_sapling",
+          "make_wood_pickaxe"
+        ],
+        [
+          "place_plant",
+          "collect_stone"
+        ],
+        [
+          "place_plant",
+          "make_wood_pickaxe"
+        ]
+      ]
+    },
+    {
+      "actor": "enriched_42110003",
+      "stream": 3,
+      "arm": "N_paired",
+      "cut": 16,
+      "initial_active": 34,
+      "initial_inactive": 428,
+      "final_active": 35,
+      "activated": [
+        [
+          "collect_sapling",
+          "eat_plant"
+        ]
+      ],
+      "lost": [],
+      "drop_edges": []
+    },
+    {
+      "actor": "enriched_42110003",
+      "stream": 3,
+      "arm": "N_paired",
+      "cut": 64,
+      "initial_active": 34,
+      "initial_inactive": 428,
+      "final_active": 42,
+      "activated": [
+        [
+          "collect_drink",
+          "place_table"
+        ],
+        [
+          "collect_sapling",
+          "eat_plant"
+        ],
+        [
+          "collect_stone",
+          "place_stone"
+        ],
+        [
+          "collect_wood",
+          "collect_stone"
+        ],
+        [
+          "collect_wood",
+          "place_stone"
+        ],
+        [
+          "make_wood_pickaxe",
+          "place_stone"
+        ],
+        [
+          "place_table",
+          "collect_stone"
+        ],
+        [
+          "place_table",
+          "place_stone"
+        ]
+      ],
+      "lost": [],
+      "drop_edges": [
+        [
+          "collect_drink",
+          "place_table"
+        ]
+      ]
+    },
+    {
+      "actor": "enriched_42110003",
+      "stream": 3,
+      "arm": "ES_paired",
+      "cut": 16,
+      "initial_active": 34,
+      "initial_inactive": 428,
+      "final_active": 35,
+      "activated": [
+        [
+          "collect_sapling",
+          "eat_plant"
+        ]
+      ],
+      "lost": [],
+      "drop_edges": []
+    },
+    {
+      "actor": "enriched_42110003",
+      "stream": 3,
+      "arm": "ES_paired",
+      "cut": 64,
+      "initial_active": 34,
+      "initial_inactive": 428,
+      "final_active": 45,
+      "activated": [
+        [
+          "collect_sapling",
+          "collect_stone"
+        ],
+        [
+          "collect_sapling",
+          "collect_wood"
+        ],
+        [
+          "collect_sapling",
+          "eat_plant"
+        ],
+        [
+          "collect_sapling",
+          "make_wood_pickaxe"
+        ],
+        [
+          "collect_sapling",
+          "place_table"
+        ],
+        [
+          "collect_wood",
+          "collect_stone"
+        ],
+        [
+          "place_plant",
+          "collect_stone"
+        ],
+        [
+          "place_plant",
+          "collect_wood"
+        ],
+        [
+          "place_plant",
+          "make_wood_pickaxe"
+        ],
+        [
+          "place_plant",
+          "place_table"
+        ],
+        [
+          "place_table",
+          "collect_stone"
+        ]
+      ],
+      "lost": [],
+      "drop_edges": [
+        [
+          "collect_sapling",
+          "collect_stone"
+        ],
+        [
+          "collect_sapling",
+          "collect_wood"
+        ],
+        [
+          "collect_sapling",
+          "make_wood_pickaxe"
+        ],
+        [
+          "collect_sapling",
+          "place_table"
+        ],
+        [
+          "place_plant",
+          "collect_stone"
+        ],
+        [
+          "place_plant",
+          "collect_wood"
+        ],
+        [
+          "place_plant",
+          "make_wood_pickaxe"
+        ],
+        [
+          "place_plant",
+          "place_table"
+        ]
+      ]
+    },
+    {
+      "actor": "enriched_42110004",
+      "stream": 0,
+      "arm": "N_paired",
+      "cut": 16,
+      "initial_active": 34,
+      "initial_inactive": 428,
+      "final_active": 34,
+      "activated": [],
+      "lost": [],
+      "drop_edges": []
+    },
+    {
+      "actor": "enriched_42110004",
+      "stream": 0,
+      "arm": "N_paired",
+      "cut": 64,
+      "initial_active": 34,
+      "initial_inactive": 428,
+      "final_active": 42,
+      "activated": [
+        [
+          "collect_stone",
+          "place_stone"
+        ],
+        [
+          "collect_wood",
+          "collect_sapling"
+        ],
+        [
+          "collect_wood",
+          "collect_stone"
+        ],
+        [
+          "collect_wood",
+          "place_stone"
+        ],
+        [
+          "make_wood_pickaxe",
+          "place_stone"
+        ],
+        [
+          "place_table",
+          "collect_stone"
+        ],
+        [
+          "place_table",
+          "place_stone"
+        ],
+        [
+          "wake_up",
+          "collect_sapling"
+        ]
+      ],
+      "lost": [],
+      "drop_edges": [
+        [
+          "collect_wood",
+          "collect_sapling"
+        ],
+        [
+          "wake_up",
+          "collect_sapling"
+        ]
+      ]
+    },
+    {
+      "actor": "enriched_42110004",
+      "stream": 0,
+      "arm": "ES_paired",
+      "cut": 16,
+      "initial_active": 34,
+      "initial_inactive": 428,
+      "final_active": 36,
+      "activated": [
+        [
+          "collect_wood",
+          "collect_stone"
+        ],
+        [
+          "place_table",
+          "collect_stone"
+        ]
+      ],
+      "lost": [],
+      "drop_edges": []
+    },
+    {
+      "actor": "enriched_42110004",
+      "stream": 0,
+      "arm": "ES_paired",
+      "cut": 64,
+      "initial_active": 34,
+      "initial_inactive": 428,
+      "final_active": 48,
+      "activated": [
+        [
+          "collect_sapling",
+          "collect_stone"
+        ],
+        [
+          "collect_sapling",
+          "collect_wood"
+        ],
+        [
+          "collect_sapling",
+          "make_wood_pickaxe"
+        ],
+        [
+          "collect_sapling",
+          "place_table"
+        ],
+        [
+          "collect_stone",
+          "place_stone"
+        ],
+        [
+          "collect_wood",
+          "collect_stone"
+        ],
+        [
+          "collect_wood",
+          "place_stone"
+        ],
+        [
+          "make_wood_pickaxe",
+          "place_stone"
+        ],
+        [
+          "place_plant",
+          "collect_stone"
+        ],
+        [
+          "place_plant",
+          "collect_wood"
+        ],
+        [
+          "place_plant",
+          "make_wood_pickaxe"
+        ],
+        [
+          "place_plant",
+          "place_table"
+        ],
+        [
+          "place_table",
+          "collect_stone"
+        ],
+        [
+          "place_table",
+          "place_stone"
+        ]
+      ],
+      "lost": [],
+      "drop_edges": [
+        [
+          "collect_sapling",
+          "collect_stone"
+        ],
+        [
+          "collect_sapling",
+          "collect_wood"
+        ],
+        [
+          "collect_sapling",
+          "make_wood_pickaxe"
+        ],
+        [
+          "collect_sapling",
+          "place_table"
+        ],
+        [
+          "place_plant",
+          "collect_stone"
+        ],
+        [
+          "place_plant",
+          "collect_wood"
+        ],
+        [
+          "place_plant",
+          "make_wood_pickaxe"
+        ],
+        [
+          "place_plant",
+          "place_table"
+        ]
+      ]
+    },
+    {
+      "actor": "enriched_42110004",
+      "stream": 1,
+      "arm": "N_paired",
+      "cut": 16,
+      "initial_active": 34,
+      "initial_inactive": 428,
+      "final_active": 34,
+      "activated": [],
+      "lost": [],
+      "drop_edges": []
+    },
+    {
+      "actor": "enriched_42110004",
+      "stream": 1,
+      "arm": "N_paired",
+      "cut": 64,
+      "initial_active": 34,
+      "initial_inactive": 428,
+      "final_active": 40,
+      "activated": [
+        [
+          "collect_stone",
+          "place_stone"
+        ],
+        [
+          "collect_wood",
+          "collect_stone"
+        ],
+        [
+          "collect_wood",
+          "place_stone"
+        ],
+        [
+          "make_wood_pickaxe",
+          "place_stone"
+        ],
+        [
+          "place_table",
+          "collect_stone"
+        ],
+        [
+          "place_table",
+          "place_stone"
+        ]
+      ],
+      "lost": [],
+      "drop_edges": []
+    },
+    {
+      "actor": "enriched_42110004",
+      "stream": 1,
+      "arm": "ES_paired",
+      "cut": 16,
+      "initial_active": 34,
+      "initial_inactive": 428,
+      "final_active": 36,
+      "activated": [
+        [
+          "collect_wood",
+          "collect_stone"
+        ],
+        [
+          "place_table",
+          "collect_stone"
+        ]
+      ],
+      "lost": [],
+      "drop_edges": []
+    },
+    {
+      "actor": "enriched_42110004",
+      "stream": 1,
+      "arm": "ES_paired",
+      "cut": 64,
+      "initial_active": 34,
+      "initial_inactive": 428,
+      "final_active": 48,
+      "activated": [
+        [
+          "collect_sapling",
+          "collect_stone"
+        ],
+        [
+          "collect_sapling",
+          "collect_wood"
+        ],
+        [
+          "collect_sapling",
+          "make_wood_pickaxe"
+        ],
+        [
+          "collect_sapling",
+          "place_table"
+        ],
+        [
+          "collect_stone",
+          "place_stone"
+        ],
+        [
+          "collect_wood",
+          "collect_stone"
+        ],
+        [
+          "collect_wood",
+          "place_stone"
+        ],
+        [
+          "make_wood_pickaxe",
+          "place_stone"
+        ],
+        [
+          "place_plant",
+          "collect_stone"
+        ],
+        [
+          "place_plant",
+          "collect_wood"
+        ],
+        [
+          "place_plant",
+          "make_wood_pickaxe"
+        ],
+        [
+          "place_plant",
+          "place_table"
+        ],
+        [
+          "place_table",
+          "collect_stone"
+        ],
+        [
+          "place_table",
+          "place_stone"
+        ]
+      ],
+      "lost": [],
+      "drop_edges": [
+        [
+          "collect_sapling",
+          "collect_stone"
+        ],
+        [
+          "collect_sapling",
+          "collect_wood"
+        ],
+        [
+          "collect_sapling",
+          "make_wood_pickaxe"
+        ],
+        [
+          "collect_sapling",
+          "place_table"
+        ],
+        [
+          "place_plant",
+          "collect_stone"
+        ],
+        [
+          "place_plant",
+          "collect_wood"
+        ],
+        [
+          "place_plant",
+          "make_wood_pickaxe"
+        ],
+        [
+          "place_plant",
+          "place_table"
+        ]
+      ]
+    },
+    {
+      "actor": "enriched_42110004",
+      "stream": 2,
+      "arm": "N_paired",
+      "cut": 16,
+      "initial_active": 34,
+      "initial_inactive": 428,
+      "final_active": 34,
+      "activated": [],
+      "lost": [],
+      "drop_edges": []
+    },
+    {
+      "actor": "enriched_42110004",
+      "stream": 2,
+      "arm": "N_paired",
+      "cut": 64,
+      "initial_active": 34,
+      "initial_inactive": 428,
+      "final_active": 40,
+      "activated": [
+        [
+          "collect_stone",
+          "place_stone"
+        ],
+        [
+          "collect_wood",
+          "collect_stone"
+        ],
+        [
+          "collect_wood",
+          "place_stone"
+        ],
+        [
+          "make_wood_pickaxe",
+          "place_stone"
+        ],
+        [
+          "place_table",
+          "collect_stone"
+        ],
+        [
+          "place_table",
+          "place_stone"
+        ]
+      ],
+      "lost": [],
+      "drop_edges": []
+    },
+    {
+      "actor": "enriched_42110004",
+      "stream": 2,
+      "arm": "ES_paired",
+      "cut": 16,
+      "initial_active": 34,
+      "initial_inactive": 428,
+      "final_active": 36,
+      "activated": [
+        [
+          "collect_wood",
+          "collect_stone"
+        ],
+        [
+          "place_table",
+          "collect_stone"
+        ]
+      ],
+      "lost": [],
+      "drop_edges": []
+    },
+    {
+      "actor": "enriched_42110004",
+      "stream": 2,
+      "arm": "ES_paired",
+      "cut": 64,
+      "initial_active": 34,
+      "initial_inactive": 428,
+      "final_active": 51,
+      "activated": [
+        [
+          "collect_sapling",
+          "collect_drink"
+        ],
+        [
+          "collect_sapling",
+          "collect_stone"
+        ],
+        [
+          "collect_sapling",
+          "collect_wood"
+        ],
+        [
+          "collect_sapling",
+          "make_wood_pickaxe"
+        ],
+        [
+          "collect_sapling",
+          "place_table"
+        ],
+        [
+          "collect_stone",
+          "place_stone"
+        ],
+        [
+          "collect_wood",
+          "collect_stone"
+        ],
+        [
+          "collect_wood",
+          "place_stone"
+        ],
+        [
+          "make_wood_pickaxe",
+          "make_stone_pickaxe"
+        ],
+        [
+          "make_wood_pickaxe",
+          "place_stone"
+        ],
+        [
+          "place_plant",
+          "collect_drink"
+        ],
+        [
+          "place_plant",
+          "collect_stone"
+        ],
+        [
+          "place_plant",
+          "collect_wood"
+        ],
+        [
+          "place_plant",
+          "make_wood_pickaxe"
+        ],
+        [
+          "place_plant",
+          "place_table"
+        ],
+        [
+          "place_table",
+          "collect_stone"
+        ],
+        [
+          "place_table",
+          "place_stone"
+        ]
+      ],
+      "lost": [],
+      "drop_edges": [
+        [
+          "collect_sapling",
+          "collect_drink"
+        ],
+        [
+          "collect_sapling",
+          "collect_stone"
+        ],
+        [
+          "collect_sapling",
+          "collect_wood"
+        ],
+        [
+          "collect_sapling",
+          "make_wood_pickaxe"
+        ],
+        [
+          "collect_sapling",
+          "place_table"
+        ],
+        [
+          "place_plant",
+          "collect_drink"
+        ],
+        [
+          "place_plant",
+          "collect_stone"
+        ],
+        [
+          "place_plant",
+          "collect_wood"
+        ],
+        [
+          "place_plant",
+          "make_wood_pickaxe"
+        ],
+        [
+          "place_plant",
+          "place_table"
+        ]
+      ]
+    },
+    {
+      "actor": "enriched_42110004",
+      "stream": 3,
+      "arm": "N_paired",
+      "cut": 16,
+      "initial_active": 34,
+      "initial_inactive": 428,
+      "final_active": 35,
+      "activated": [
+        [
+          "collect_sapling",
+          "eat_plant"
+        ]
+      ],
+      "lost": [],
+      "drop_edges": []
+    },
+    {
+      "actor": "enriched_42110004",
+      "stream": 3,
+      "arm": "N_paired",
+      "cut": 64,
+      "initial_active": 34,
+      "initial_inactive": 428,
+      "final_active": 44,
+      "activated": [
+        [
+          "collect_sapling",
+          "eat_plant"
+        ],
+        [
+          "collect_stone",
+          "place_stone"
+        ],
+        [
+          "collect_wood",
+          "collect_stone"
+        ],
+        [
+          "collect_wood",
+          "place_stone"
+        ],
+        [
+          "make_wood_pickaxe",
+          "place_stone"
+        ],
+        [
+          "place_table",
+          "collect_stone"
+        ],
+        [
+          "place_table",
+          "place_stone"
+        ],
+        [
+          "wake_up",
+          "collect_wood"
+        ],
+        [
+          "wake_up",
+          "place_plant"
+        ],
+        [
+          "wake_up",
+          "place_table"
+        ]
+      ],
+      "lost": [],
+      "drop_edges": [
+        [
+          "wake_up",
+          "collect_wood"
+        ],
+        [
+          "wake_up",
+          "place_plant"
+        ],
+        [
+          "wake_up",
+          "place_table"
+        ]
+      ]
+    },
+    {
+      "actor": "enriched_42110004",
+      "stream": 3,
+      "arm": "ES_paired",
+      "cut": 16,
+      "initial_active": 34,
+      "initial_inactive": 428,
+      "final_active": 35,
+      "activated": [
+        [
+          "collect_sapling",
+          "eat_plant"
+        ]
+      ],
+      "lost": [],
+      "drop_edges": []
+    },
+    {
+      "actor": "enriched_42110004",
+      "stream": 3,
+      "arm": "ES_paired",
+      "cut": 64,
+      "initial_active": 34,
+      "initial_inactive": 428,
+      "final_active": 45,
+      "activated": [
+        [
+          "collect_sapling",
+          "collect_stone"
+        ],
+        [
+          "collect_sapling",
+          "collect_wood"
+        ],
+        [
+          "collect_sapling",
+          "eat_plant"
+        ],
+        [
+          "collect_sapling",
+          "make_wood_pickaxe"
+        ],
+        [
+          "collect_sapling",
+          "place_table"
+        ],
+        [
+          "collect_wood",
+          "collect_stone"
+        ],
+        [
+          "place_plant",
+          "collect_stone"
+        ],
+        [
+          "place_plant",
+          "collect_wood"
+        ],
+        [
+          "place_plant",
+          "make_wood_pickaxe"
+        ],
+        [
+          "place_plant",
+          "place_table"
+        ],
+        [
+          "place_table",
+          "collect_stone"
+        ]
+      ],
+      "lost": [],
+      "drop_edges": [
+        [
+          "collect_sapling",
+          "collect_stone"
+        ],
+        [
+          "collect_sapling",
+          "collect_wood"
+        ],
+        [
+          "collect_sapling",
+          "make_wood_pickaxe"
+        ],
+        [
+          "collect_sapling",
+          "place_table"
+        ],
+        [
+          "place_plant",
+          "collect_stone"
+        ],
+        [
+          "place_plant",
+          "collect_wood"
+        ],
+        [
+          "place_plant",
+          "make_wood_pickaxe"
+        ],
+        [
+          "place_plant",
+          "place_table"
+        ]
+      ]
+    }
+  ]
+}

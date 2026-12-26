@@ -1,0 +1,72 @@
+{
+  "archived_42110001/checkpoint_20000.pt": {
+    "source": "Incremental_B_numerical_control_20261120.zip",
+    "member": "experiments/capacity/archived_42110001/checkpoint_20000.pt",
+    "sha256": "fa7b20d0b842503380a8617d67b03a6539ed3ff2929d77a54845045c1fedc3ef"
+  },
+  "archived_42110002/checkpoint_20000.pt": {
+    "source": "Incremental_B_numerical_control_20261120.zip",
+    "member": "experiments/capacity/archived_42110002/checkpoint_20000.pt",
+    "sha256": "c06f00710a3ca8936de4bf2f92af014eeeb390ec10cc4dc79634410828f6fcb1"
+  },
+  "continued_42110001/checkpoint_40000.pt": {
+    "source": "Incremental_B_numerical_control_20261120.zip",
+    "member": "experiments/capacity/continued_42110001/checkpoint_40000.pt",
+    "sha256": "0e08bdfcd0885379eba988b750ba1376219d5ac00563f5d1a31f57f17b563676"
+  },
+  "continued_42110002/checkpoint_40000.pt": {
+    "source": "Incremental_B_numerical_control_20261120.zip",
+    "member": "experiments/capacity/continued_42110002/checkpoint_40000.pt",
+    "sha256": "a24f4a1c403f2d2aa1840d5c8be85bed8487bff3f7ba87e2a5620bf3a90c2ad5"
+  },
+  "continued_42110003/checkpoint_40000.pt": {
+    "source": "Incremental_B_numerical_control_20261120.zip",
+    "member": "experiments/capacity/continued_42110003/checkpoint_40000.pt",
+    "sha256": "acf55a40a7fe9b3b5561ca26fc0c9d3f18749a72ffa8962da7892d4f8920b23d"
+  },
+  "continued_42110004/checkpoint_40000.pt": {
+    "source": "Incremental_B_numerical_control_20261120.zip",
+    "member": "experiments/capacity/continued_42110004/checkpoint_40000.pt",
+    "sha256": "58a86e8c1e91bfd8ee0b93466d006d146ecc6768ee8817d40722f383ed5f5ee7"
+  },
+  "enriched512_42110001/checkpoint_20000.pt": {
+    "source": "Incremental_B_numerical_control_20261120.zip",
+    "member": "experiments/capacity/enriched512_42110001/checkpoint_20000.pt",
+    "sha256": "cbc66537f248a94fb525af7bdee9030a0037c089536ef87880078ec874ac0239"
+  },
+  "enriched512_42110002/checkpoint_20000.pt": {
+    "source": "Incremental_B_numerical_control_20261120.zip",
+    "member": "experiments/capacity/enriched512_42110002/checkpoint_20000.pt",
+    "sha256": "447a9a46f45e958c05781c34221db63808c733e72fa71a57f738ef99bb567156"
+  },
+  "enriched_42110001/checkpoint_20000.pt": {
+    "source": "Incremental_B_numerical_control_20261120.zip",
+    "member": "experiments/capacity/enriched_42110001/checkpoint_20000.pt",
+    "sha256": "343790965be92ac4986927237e7664e4b158fb6af3b049ecabcce7c24abc2c93"
+  },
+  "enriched_42110002/checkpoint_20000.pt": {
+    "source": "Incremental_B_numerical_control_20261120.zip",
+    "member": "experiments/capacity/enriched_42110002/checkpoint_20000.pt",
+    "sha256": "0c6a6fe89c9cd323cb3bc6418bffde0cc381d238ea6d75c6bcce23274fdcf80b"
+  },
+  "enriched_42110003/checkpoint_20000.pt": {
+    "source": "Incremental_B_numerical_control_20261120.zip",
+    "member": "experiments/capacity/enriched_42110003/checkpoint_20000.pt",
+    "sha256": "556e019fb288f21ae57097f5ca831c8f73687768909c48044b623c6cd8565915"
+  },
+  "enriched_42110004/checkpoint_20000.pt": {
+    "source": "Incremental_B_numerical_control_20261120.zip",
+    "member": "experiments/capacity/enriched_42110004/checkpoint_20000.pt",
+    "sha256": "74526cfe54fbe34f23622349ac3ce33582fed0c2ad75d89e9476e4a273c7ff76"
+  },
+  "controller_41101001/checkpoint.pt": {
+    "source": "Incremental_B_numerical_control_20261120.zip",
+    "member": "runtime/compute/controller_41101001/checkpoint.pt",
+    "sha256": "dc838fcd782311d5111bc67a0d8efea4cf1a62a16a57ca61f851c132a1837ff4"
+  },
+  "controller_41101002/checkpoint.pt": {
+    "source": "Incremental_B_numerical_control_20261120.zip",
+    "member": "runtime/compute/controller_41101002/checkpoint.pt",
+    "sha256": "eb422f817f904cc76ea006272ab7bc39321193c5d2590955be1f650c83d2912b"
+  }
+}

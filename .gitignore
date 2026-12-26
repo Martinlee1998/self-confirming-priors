@@ -14,6 +14,14 @@ reproduction_revision/
 *.safetensors
 outputs/
 code/generated_figures/
+code/r2/five/results/
+code/r2/five/platform/
+/platform_comparison.json
+code/r2/five/width1/
+code/r2/five/analysis/
+code/r2/native22/rerun/
+code/r2/native22/rerun-summary/
+code/r2/native22/smoke/
 *.log
 .DS_Store
 Thumbs.db

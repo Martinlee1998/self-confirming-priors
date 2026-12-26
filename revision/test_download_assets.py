@@ -20,6 +20,26 @@ class DownloadTests(unittest.TestCase):
                  'sha256': hashlib.sha256(payload).hexdigest()}
         return path, asset
 
+    def test_r2_release_selection(self):
+        with tempfile.TemporaryDirectory() as d, patch.object(MODULE, 'download') as get:
+            with patch.object(MODULE.sys, 'argv', ['download_assets.py', '--r2', '--dest', d]):
+                MODULE.main()
+            self.assertEqual({call.args[0]['id'] for call in get.call_args_list},
+                             {'five_weights', 'native_weights', 'sensitivity_weights',
+                              'five_platform', 'five_records', 'native_records', 'lookahead'})
+            self.assertEqual(get.call_count, 7)
+            self.assertTrue(all(c.args[2].endswith('/v1.3.0/') for c in get.call_args_list))
+
+    def test_specific_ids_keep_original_release(self):
+        with tempfile.TemporaryDirectory() as d, patch.object(MODULE, 'download') as get:
+            args = ['download_assets.py', '--asset', 'five_weights', '--asset', 'ae_corrected',
+                    '--asset', 'five_weights', '--dest', d]
+            with patch.object(MODULE.sys, 'argv', args):
+                MODULE.main()
+            self.assertEqual(get.call_count, 2)
+            self.assertTrue(get.call_args_list[0].args[2].endswith('/v1.3.0/'))
+            self.assertTrue(get.call_args_list[1].args[2].endswith('/v1.2.0/'))
+
     def test_existing_verified_archive_needs_no_network(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
