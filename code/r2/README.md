@@ -19,6 +19,14 @@ The first two packages contain the six five-target and 14 native checkpoints. Th
 
 For CPU analysis of the five-target records, extract `Five_target_records.zip` at the repository root. Then follow [the analysis guide](five/ANALYSIS.md). Native records have different extraction paths; see below.
 
+To compare the two deeper reversals directly from the ZIP, run:
+
+```bash
+python -B code/r2/five/deep_swap_progress.py ../release_assets/Five_target_records.zip
+```
+
+For each reversal, the script pairs the correct order (O) with the fixed reversed order (F) on 800 tests. The same 200 maps are reused across four PPO fits. `R_changed` counts pairs with different progress; `Mean_R(O-F)` uses the unrounded scores.
+
 ## Five targets
 
 Start in the repository root under Linux or WSL with a CUDA device and the [rollout dependencies](../requirements-rollout.txt). The experiments used Python 3.10, PyTorch 2.13.0+cu130 and one numerical thread per worker. Keep the v1.2.0 ZIPs in a sibling directory, `../release_assets`.
@@ -90,11 +98,14 @@ To analyze saved runs, extract `Native22_records.zip` to `outputs/r2/` and keep 
 ```bash
 python revision/download_assets.py --asset ae_corrected --asset b_corrected
 python -B code/r2/native22/reduce22.py --records outputs/r2/native22 --edges outputs/r2/edge_audit/intervention_edges.json --evidence ../release_assets --out outputs/r2/analysis
+python -B code/r2/native22/placement_breakdown.py outputs/r2/analysis
 python -B code/r2/native22/check22.py --results outputs/r2/analysis --independent outputs/r2/edge_audit/native22_independent.json
 python -B code/r2/native22/reduce_x.py --native ../release_assets/Native22_records.zip --x ../release_assets/Lookahead_records.zip --out outputs/r2/analysis/paired_check.json
 ```
 
-The [witness reconstruction](edge_audit/reproduction.md) uses separate archived trajectories to test proposed orders. Its larger input set is not needed to run the two checks above.
+`placement_breakdown.py` reports G minus fixed coverage by controller and proposal in each cohort. It groups placement counts by whether the unedited graph required stone before placement. For each group it reports successes on matched maps before editing, after resetting the stone score and after resetting all four incoming placement scores.
+
+The [witness reconstruction](edge_audit/reproduction.md) uses separate archived trajectories to test proposed orders. Its larger input set is not needed for these reductions.
 
 The last reduction reads both ZIPs directly. It compares one-step scheduling with and without newly activated, independently falsified edges in the same learned graphs. To regenerate the edited trajectories, first extract the native records as above. Set `AE` and `B` to the **extracted** numerical-control directories as described in the [native rollout guide](native22/portable/README.md). From the repository root run:
 
