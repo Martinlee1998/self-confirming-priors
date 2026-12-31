@@ -30,6 +30,16 @@ class DownloadTests(unittest.TestCase):
             self.assertEqual(get.call_count, 7)
             self.assertTrue(all(c.args[2].endswith('/v1.3.0/') for c in get.call_args_list))
 
+    def test_replication_release_selection(self):
+        with tempfile.TemporaryDirectory() as d, patch.object(MODULE, 'download') as get:
+            with patch.object(MODULE.sys, 'argv', ['download_assets.py', '--replication', '--dest', d]):
+                MODULE.main()
+            self.assertEqual({c.args[0]['id'] for c in get.call_args_list},
+                             {'replication_weights', 'demonstrations', 'imitation_records',
+                              'crossed_records', 'stage_records', 'opening_records'})
+            self.assertEqual(get.call_count, 6)
+            self.assertTrue(all(c.args[2].endswith('/v1.4.0/') for c in get.call_args_list))
+
     def test_specific_ids_keep_original_release(self):
         with tempfile.TemporaryDirectory() as d, patch.object(MODULE, 'download') as get:
             args = ['download_assets.py', '--asset', 'five_weights', '--asset', 'ae_corrected',

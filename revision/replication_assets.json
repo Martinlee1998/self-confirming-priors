@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "tag": "v1.4.0",
+  "assets": [
+    {
+      "id": "replication_weights",
+      "filename": "Replication_weights.zip",
+      "bytes": 253837658,
+      "sha256": "9b097399e695ca09e87286a21dd420f6210bdcacd20310a620c59487d896ff13"
+    },
+    {
+      "id": "demonstrations",
+      "filename": "Replication_demonstrations.zip",
+      "bytes": 24170597,
+      "sha256": "ce0b434bf957015cb27a5d08bb29c0c65259e7b6ed22a937887fc033b9bcce4e"
+    },
+    {
+      "id": "imitation_records",
+      "filename": "Imitation_records.zip",
+      "bytes": 8435444,
+      "sha256": "18bb35e0f5cbf1c88f33c9e368b5d1758ce1f668d148a939add0cc73c5ecf7e7"
+    },
+    {
+      "id": "crossed_records",
+      "filename": "Crossed_validation.zip",
+      "bytes": 194700875,
+      "sha256": "3964c4b4c1b26a16e1bfb5b633d2a46c93e96fbe962a07ab53ce016a72d51b2c"
+    },
+    {
+      "id": "opening_records",
+      "filename": "Opening_switch.zip",
+      "bytes": 11278573,
+      "sha256": "7dac207fb41bc74e08a426a1189de5a8da2bccf148e626a1aac0969b564fa03c"
+    },
+    {
+      "id": "stage_records",
+      "filename": "Training_stages.zip",
+      "bytes": 195146160,
+      "sha256": "ce515cff6a44f8e820c66080e316e236abaf026915925065cb6df497340ff879"
+    }
+  ]
+}

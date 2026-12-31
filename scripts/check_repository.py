@@ -43,7 +43,9 @@ def static_checks():
         if path.suffix == '.py':
             ast.parse(path.read_text(encoding='utf-8-sig'), filename=str(relative))
     docs = [ROOT / name for name in ('README.md', 'code/README.md',
-            'code/r2/README.md', 'code/r2/five/ANALYSIS.md', 'code/r2/native22/portable/README.md',
+            'code/r2/README.md', 'code/r2/replication/README.md',
+            'code/r2/replication/teacher_coverage_extension/RUN.md',
+            'code/r2/replication/recipe_audit/README.md', 'code/r2/five/ANALYSIS.md', 'code/r2/native22/portable/README.md',
             'data/README.md', 'figures/README.md', 'revision/README.md',
             'revision/final/README.md', 'revision/PAPER_MAP.md', 'DATA_LICENSE.md')]
     for doc in docs:

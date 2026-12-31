@@ -46,6 +46,8 @@ The nine ZIP archives are downloadable from [Release v1.2.0](https://github.com/
 
 For the final A/E and B estimates, use the **numerical-control** archives. C request-order and D timeout results use their original records. `revision/reproduce.py --suite all` runs only A/E, B, C, and D; MC20 (`--suite round3`) and the final-record checks above are separate.
 
+**Replication across trained policies.** [Release v1.4.0](https://github.com/Martinlee1998/self-confirming-priors/releases/tag/v1.4.0) adds four five-target and eight 22-target fits, intermediate checkpoints on four existing training paths, teacher demonstrations and 350,336 episode records. The [replication guide](code/r2/replication/README.md) covers paired map banks, direct prerequisites, training stages and the first-versus-later request intervention. The new comparisons keep the earlier cohorts separate.
+
 **Frozen controllers.** [Release v1.3.0](https://github.com/Martinlee1998/self-confirming-priors/releases/tag/v1.3.0) provides compact inference weights for the six main five-target controllers, 14 native checkpoints and 22 training-sensitivity checkpoints, plus saved evaluation records. See the [loading and reproduction commands](code/r2/README.md). Training stages of the same policy are not independent replicates. The [full v1.2.0 archives](code/README.md#acquisition-and-evaluation) retain the source training and evaluation records.
 
 ## Citation and licenses

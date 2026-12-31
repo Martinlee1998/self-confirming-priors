@@ -2,6 +2,8 @@
 
 The five-target runs separate a change in numerical execution from a change in the selector. The 22-target runs test a delayed first challenge, edit frozen graphs and change how the scheduler chooses among available targets. No training or LLM calls are required.
 
+For the additional policies, crossed map banks, challenge audit and opening switch, see the [v1.4.0 replication guide](replication/README.md). The commands below refer to the original panels.
+
 ## Frozen controllers and recorded episodes
 
 Download the ZIPs from [v1.3.0](https://github.com/Martinlee1998/self-confirming-priors/releases/tag/v1.3.0) into `../release_assets` relative to the repository root. From the repository root, `python revision/download_assets.py --r2` downloads and verifies all seven archives. For just the six five-target policies, use `python revision/download_assets.py --asset five_weights`. The optional `--list` flag prints archive IDs and sizes.
