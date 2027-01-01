@@ -2,6 +2,8 @@
 
 For the fixed-width experiments and the expanded graph tests, use the [v1.3.0 guide](../code/r2/README.md). This index keeps the figure and table numbering of v1.2.0. It distinguishes experimental banks from plotting filenames and gives the available offline check for each result. Commands run from the repository root; none below executes a policy or contacts an LLM provider.
 
+The [v1.5.0 guide](../code/r2/interventions/README.md) maps challenge timing and caps to `five/timing`, the frozen eligibility and ranking tests to `native22/channels` and `native22/request2`, and deployment on independent controllers to `native22/transfer` and `native22/edge` in the supplementary records.
+
 ## Included records and figures
 
 | First revision | Bank or record | Data and source | Command and scope |

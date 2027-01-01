@@ -2,6 +2,8 @@
 
 The five-target runs separate a change in numerical execution from a change in the selector. The 22-target runs test a delayed first challenge, edit frozen graphs and change how the scheduler chooses among available targets. No training or LLM calls are required.
 
+For fixed-history substitutions, per-world challenge limits and transfer to new controllers, see the [v1.5.0 guide](interventions/README.md).
+
 For the additional policies, crossed map banks, challenge audit and opening switch, see the [v1.4.0 replication guide](replication/README.md). The commands below refer to the original panels.
 
 ## Frozen controllers and recorded episodes

@@ -18,6 +18,13 @@ SELECTOR = ('code/experiments/alpagd_rl/formal_20260810/'
             'pc3_v18_discriminating_selector_baselines/test_selector_rules.py')
 TEST_FILES = ('code/tests/test_provider.py', 'revision/test_reproduce.py',
               'revision/final/test_reproduce.py', 'revision/test_download_assets.py')
+INTERVENTION_TESTS = (
+    ('timing/test_timing.py', '--five', 'code/r2/five'),
+    ('channels/test_channels.py',),
+    ('request2/test_request2.py',),
+    ('transfer/test_transfer.py',),
+    ('transfer/test_edge.py',),
+)
 
 
 def tracked_files():
@@ -44,6 +51,7 @@ def static_checks():
             ast.parse(path.read_text(encoding='utf-8-sig'), filename=str(relative))
     docs = [ROOT / name for name in ('README.md', 'code/README.md',
             'code/r2/README.md', 'code/r2/replication/README.md',
+            'code/r2/interventions/README.md', 'code/r2/interventions/opportunity/README.md',
             'code/r2/replication/teacher_coverage_extension/RUN.md',
             'code/r2/replication/recipe_audit/README.md', 'code/r2/five/ANALYSIS.md', 'code/r2/native22/portable/README.md',
             'data/README.md', 'figures/README.md', 'revision/README.md',
@@ -80,6 +88,9 @@ def unit_checks():
         suite.addTest(unittest.FunctionTestCase(getattr(module, name)))
     if not unittest.TextTestRunner(verbosity=2).run(suite).wasSuccessful():
         raise SystemExit(1)
+    for script, *args in INTERVENTION_TESTS:
+        path = ROOT / 'code/r2/interventions' / script
+        subprocess.run([sys.executable, '-B', str(path), *args], cwd=ROOT, check=True)
 
 
 def main():

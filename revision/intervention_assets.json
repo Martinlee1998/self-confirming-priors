@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "tag": "v1.5.0",
+  "assets": [
+    {
+      "id": "history_records",
+      "filename": "History_and_budget.zip",
+      "bytes": 37017259,
+      "sha256": "1c14379b0dd8ff318d362b1046949aede9249a806faca9d7ec3648825e21d82e"
+    },
+    {
+      "id": "channel_records",
+      "filename": "Graph_channels.zip",
+      "bytes": 16566086,
+      "sha256": "ff9a735348fd05f584ca944c2ce3b243e181a601daac198e43a27b502c5e7919"
+    },
+    {
+      "id": "request2_records",
+      "filename": "Second_request.zip",
+      "bytes": 8472425,
+      "sha256": "6984edaaedb0b19f2494a6a169b99f8674f653de7dda8ae39336e6c1bb577ad1"
+    },
+    {
+      "id": "transfer_weights",
+      "filename": "Transfer_weights.zip",
+      "bytes": 317343384,
+      "sha256": "c6bcdaa3a307a9e0c83fff494902b1a4e59c45db70923f621319d8963474f4fd"
+    },
+    {
+      "id": "transfer_records",
+      "filename": "Transfer_evaluation.zip",
+      "bytes": 170850514,
+      "sha256": "9c9b86c11ee26e8fc9780ec3a01986d3ab6cf27c778e74e59eaf0fdd1c6bf469"
+    }
+  ]
+}

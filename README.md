@@ -30,6 +30,8 @@ python scripts/check_repository.py
 
 ## Find a result
 
+For the effects of the first request, subsequent challenges and the cap per world, see the [timing and scheduling guide](code/r2/interventions/README.md). It also covers the eligibility and ranking tests on 22 achievements, graph transfer and the single-edge experiment.
+
 For the fixed-width replications, matched selectors, deeper reversals and 22-target graph interventions, start with the [rollout and analysis guide](code/r2/README.md). The original analyses below retain the results from their respective experiments.
 
 The [paper-to-code map](revision/PAPER_MAP.md) maps the original and first-revision results to their experimental banks, data, source files, and commands.
@@ -45,6 +47,8 @@ The [paper-to-code map](revision/PAPER_MAP.md) maps the original and first-revis
 The nine ZIP archives are downloadable from [Release v1.2.0](https://github.com/Martinlee1998/self-confirming-priors/releases/tag/v1.2.0). The [revision guide](revision/README.md#download-the-evidence-archives) gives direct links and identifies which archive supports each comparison. File sizes and SHA-256 hashes are recorded in [revision/assets.json](revision/assets.json).
 
 For the final A/E and B estimates, use the **numerical-control** archives. C request-order and D timeout results use their original records. `revision/reproduce.py --suite all` runs only A/E, B, C, and D; MC20 (`--suite round3`) and the final-record checks above are separate.
+
+**Challenge timing and transfer.** [Release v1.5.0](https://github.com/Martinlee1998/self-confirming-priors/releases/tag/v1.5.0) includes four archives of trajectories and one archive of inference weights. Four new five-target policies share a demonstration set; eight new 22-target policies act on the same 16 graph pairs. The [commands](code/r2/interventions/README.md) distinguish fixed-history replays from new rounds of acquisition.
 
 **Replication across trained policies.** [Release v1.4.0](https://github.com/Martinlee1998/self-confirming-priors/releases/tag/v1.4.0) adds four five-target and eight 22-target fits, intermediate checkpoints on four existing training paths, teacher demonstrations and 350,336 episode records. The [replication guide](code/r2/replication/README.md) covers paired map banks, direct prerequisites, training stages and the first-versus-later request intervention. The new comparisons keep the earlier cohorts separate.
 
